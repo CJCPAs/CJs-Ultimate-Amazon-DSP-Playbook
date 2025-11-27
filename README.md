@@ -1,39 +1,83 @@
 # CJ's Ultimate Amazon DSP Playbook
 
-**The Definitive Open-Source Guide for Amazon DSP Owners**
+## The Definitive Open-Source Guide for Amazon DSP Owners
 
-Welcome to the most comprehensive resource for Amazon Delivery Service Partner (DSP) owners. This playbook covers everything you need to know to start, operate, scale, and exit a successful Amazon DSP business.
+Welcome to the most comprehensive resource for Amazon Delivery Service Partner (DSP) owners. This playbook covers everything you need to know to **start, operate, scale, and exit** a successful Amazon DSP business.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
+[![Version](https://img.shields.io/badge/version-1.1.0-blue.svg)](./CHANGELOG.md)
 
-## 📋 Table of Contents
+---
 
-1. [Introduction](#introduction)
-2. [Business Formation & Legal Structure](./docs/01-business-formation.md)
-3. [Financing & Capital Requirements](./docs/02-financing.md)
-4. [Scorecard Mastery & Metrics](./docs/03-scorecard-mastery.md)
-5. [Route Optimization](./docs/04-route-optimization.md)
-6. [Fleet Management](./docs/05-fleet-management.md)
-7. [Driver Recruitment & Retention](./docs/06-driver-recruitment.md)
-8. [HR Compliance & Labor Laws](./docs/07-hr-compliance.md)
-9. [Payroll & Benefits](./docs/08-payroll-benefits.md)
-10. [Insurance & Risk Management](./docs/09-insurance-risk.md)
-11. [401k & Retirement Obligations](./docs/10-401k-retirement.md)
-12. [Cash Flow Management](./docs/11-cash-flow.md)
-13. [Peak Season Operations](./docs/12-peak-season.md)
-14. [DA Training & Development](./docs/13-da-training.md)
-15. [Safety & Compliance](./docs/14-safety-compliance.md)
-16. [Amazon Relationship Management](./docs/15-amazon-relationship.md)
-17. [Scaling Strategies](./docs/16-scaling-strategies.md)
-18. [Exit Planning](./docs/17-exit-planning.md)
-19. [Resources](#resources)
-    - [Glossary & Terminology](./docs/glossary.md)
-    - [KPI Benchmarks](./docs/kpi-benchmarks.md)
-    - [Templates & Checklists](./templates/README.md)
-    - [Case Studies](./case-studies/README.md)
+## What's New in v1.1.0
 
-## 📖 Introduction
+- **Quick Start Guide** - Your first 90 days survival guide
+- **12 Ready-to-Use Templates** - Financial, HR, operations, and safety forms
+- **4 State Compliance Guides** - CA, TX, FL, NY detailed requirements
+- **Technology & Tools Guide** - Software comparisons and recommendations
+- **Comprehensive FAQ** - 40+ common questions answered
+- **401k & Retirement Chapter** - Complete retirement benefits guide
+
+---
+
+## Quick Navigation
+
+| I Want To... | Go Here |
+|-------------|---------|
+| **Get started FAST** | [Quick Start Guide](./docs/00-quick-start-guide.md) |
+| **Understand the business** | [Introduction](#introduction) |
+| **Download templates** | [Templates](./templates/README.md) |
+| **Check compliance by state** | [State Guides](./docs/state-guides/README.md) |
+| **Find answers to questions** | [FAQ](./docs/faq.md) |
+| **See what tools to use** | [Technology Guide](./docs/technology-guide.md) |
+
+---
+
+## Table of Contents
+
+### Getting Started
+0. [Quick Start Survival Guide](./docs/00-quick-start-guide.md) - **START HERE IF YOU'RE NEW**
+1. [Business Formation & Legal Structure](./docs/01-business-formation.md)
+2. [Financing & Capital Requirements](./docs/02-financing.md)
+
+### Operations Excellence
+3. [Scorecard Mastery & Metrics](./docs/03-scorecard-mastery.md) - *The most important chapter*
+4. [Route Optimization](./docs/04-route-optimization.md)
+5. [Fleet Management](./docs/05-fleet-management.md)
+
+### People Management
+6. [Driver Recruitment & Retention](./docs/06-driver-recruitment.md)
+7. [HR Compliance & Labor Laws](./docs/07-hr-compliance.md)
+8. [Payroll & Benefits](./docs/08-payroll-benefits.md)
+
+### Risk & Finance
+9. [Insurance & Risk Management](./docs/09-insurance-risk.md)
+10. [401k & Retirement Benefits](./docs/10-401k-retirement.md) - *NEW*
+11. [Cash Flow Management](./docs/11-cash-flow.md)
+
+### Advanced Operations
+12. [Peak Season Operations](./docs/12-peak-season.md)
+13. [DA Training & Development](./docs/13-da-training.md)
+14. [Safety & Compliance](./docs/14-safety-compliance.md)
+15. [Amazon Relationship Management](./docs/15-amazon-relationship.md)
+
+### Growth & Exit
+16. [Scaling Strategies](./docs/16-scaling-strategies.md)
+17. [Exit Planning](./docs/17-exit-planning.md)
+
+### Resources
+- [FAQ](./docs/faq.md) - *NEW*
+- [Technology & Tools Guide](./docs/technology-guide.md) - *NEW*
+- [State Compliance Guides](./docs/state-guides/README.md) - *NEW (CA, TX, FL, NY)*
+- [Glossary & Terminology](./docs/glossary.md)
+- [KPI Benchmarks](./docs/kpi-benchmarks.md)
+- [Templates & Checklists](./templates/README.md) - *12 ready-to-use templates*
+- [Case Studies](./case-studies/README.md)
+- [Changelog](./CHANGELOG.md)
+
+---
+
+## Introduction
 
 ### What is an Amazon DSP?
 
@@ -41,70 +85,132 @@ An Amazon Delivery Service Partner (DSP) is an independent business owner who op
 
 ### Why This Playbook?
 
-Running a successful DSP requires mastering multiple disciplines: operations, finance, HR, compliance, technology, and relationship management. This playbook consolidates years of industry knowledge, best practices, and proven strategies into one comprehensive resource.
+Running a successful DSP requires mastering multiple disciplines: operations, finance, HR, compliance, technology, and relationship management. This playbook consolidates **years of industry knowledge, best practices, and proven strategies** into one comprehensive resource.
 
 ### Who Should Use This Guide?
 
-- **Prospective DSP Owners**: Evaluating the opportunity and preparing to launch
-- **New DSP Owners**: First 12 months of operations
-- **Established DSP Owners**: Looking to optimize and scale
-- **Multi-DSP Operators**: Managing multiple territories
-- **Exit-Planning Owners**: Preparing for sale or transition
+| If You Are... | Start With... |
+|---------------|---------------|
+| **Evaluating the opportunity** | [Quick Start Guide](./docs/00-quick-start-guide.md), [FAQ](./docs/faq.md) |
+| **In your first 12 months** | [Quick Start Guide](./docs/00-quick-start-guide.md), [Scorecard Mastery](./docs/03-scorecard-mastery.md) |
+| **Looking to optimize** | [Scorecard Mastery](./docs/03-scorecard-mastery.md), [Driver Retention](./docs/06-driver-recruitment.md) |
+| **Managing multiple DSPs** | [Scaling Strategies](./docs/16-scaling-strategies.md) |
+| **Planning to exit** | [Exit Planning](./docs/17-exit-planning.md) |
 
-### How to Use This Playbook
+---
 
-1. **Start to Finish**: If you're new, read sequentially from business formation through operations
-2. **Topic-Specific**: Jump to specific chapters for deep dives on particular challenges
-3. **Reference Guide**: Use the glossary, KPIs, and templates as ongoing resources
-4. **Community Resource**: Contribute your experiences and best practices via pull requests
+## The 5 Things That Will Make or Break Your DSP
 
-## 🎯 Key Success Factors
+Before diving into the chapters, understand these fundamental truths:
 
-Based on analysis of top-performing DSPs, success comes down to:
+### 1. Scorecard Is Everything
+Your Amazon scorecard determines route allocation, bonuses, and contract renewal. A DSP at "Fantastic Plus" earns **$500,000+ more annually** than one at "Great."
 
-1. **Scorecard Excellence**: Maintain top-tier metrics across all KPIs
-2. **Driver Quality**: Recruit, train, and retain exceptional delivery associates
-3. **Operational Efficiency**: Optimize routes, fleet, and logistics
-4. **Financial Discipline**: Maintain positive cash flow and sustainable margins
-5. **Amazon Partnership**: Build strong relationships with station staff and leadership
-6. **Technology Utilization**: Leverage all available tools and data
-7. **Safety Culture**: Zero tolerance for preventable accidents and incidents
-8. **Continuous Improvement**: Regular analysis and optimization of all operations
+### 2. Drivers Are Your Business
+You're not in the delivery business—you're in the **people business**. Your drivers' performance IS your scorecard.
 
-## 📊 Quick Start Checklist
+### 3. Cash Flow Kills More DSPs Than Bad Performance
+Amazon pays weekly, but you'll need **8-12 weeks of operating capital** before you're cash-flow positive. Budget $75,000-$150,000, not Amazon's $30K minimum.
+
+### 4. Safety Is Non-Negotiable
+One serious accident can destroy your business. One seatbelt violation drops your scorecard. Build a safety-first culture from day one.
+
+### 5. Amazon Is Your Only Customer
+Unlike other businesses, you can't diversify. Amazon controls your routes, your pay, and your future.
+
+---
+
+## Key Success Factors
+
+Based on analysis of top-performing DSPs:
+
+1. **Scorecard Excellence** - Maintain Fantastic Plus status
+2. **Driver Quality** - Recruit, train, and retain exceptional people
+3. **Operational Efficiency** - Optimize routes, fleet, and processes
+4. **Financial Discipline** - Maintain positive cash flow and margins
+5. **Amazon Partnership** - Build strong station relationships
+6. **Technology Utilization** - Leverage all available tools and data
+7. **Safety Culture** - Zero tolerance for preventable incidents
+8. **Continuous Improvement** - Regular analysis and optimization
+
+---
+
+## Available Templates
+
+We've built **12 ready-to-use templates** you can start using today:
+
+### Financial
+- [Startup Budget Calculator](./templates/financial/01-startup-budget-calculator.md) - Calculate your real capital needs
+- [Weekly Cash Flow Tracker](./templates/financial/02-weekly-cash-flow-tracker.md) - Track cash weekly
+- [Monthly P&L Template](./templates/financial/03-monthly-pnl-template.md) - Profit & loss statement
+
+### Human Resources
+- [Driver Interview Scorecard](./templates/hr/01-driver-interview-scorecard.md) - Structured hiring
+- [New Hire Checklist (90-Day)](./templates/hr/02-new-hire-checklist.md) - Complete onboarding
+- [Performance Review Form](./templates/hr/03-performance-review-form.md) - Annual reviews
+
+### Operations
+- [Daily Operations Checklist](./templates/operations/01-daily-operations-checklist.md) - Daily execution
+- [Vehicle Inspection Form](./templates/operations/02-vehicle-inspection-form.md) - DOT-compliant DVIR
+
+### Safety
+- [Accident Report Form](./templates/safety/01-accident-report-form.md) - Incident documentation
+- [Weekly Safety Meeting Agenda](./templates/safety/02-weekly-safety-meeting-agenda.md) - Safety meetings
+
+### Driver Management
+- [Driver Scorecard Tracker](./templates/driver-management/01-driver-scorecard-tracker.md) - Individual tracking
+- [One-on-One Meeting Template](./templates/driver-management/02-one-on-one-meeting-template.md) - 1:1 meetings
+
+[View All Templates →](./templates/README.md)
+
+---
+
+## State Compliance Guides
+
+Employment laws vary significantly by state. We've created detailed guides for the major DSP markets:
+
+| State | Complexity | Key Issues |
+|-------|------------|------------|
+| [California](./docs/state-guides/california.md) | Very High | Daily OT, meal breaks, strict pay stubs |
+| [Texas](./docs/state-guides/texas.md) | Low | Business-friendly, minimal state requirements |
+| [Florida](./docs/state-guides/florida.md) | Low-Medium | Rising minimum wage, hurricane prep |
+| [New York](./docs/state-guides/new-york.md) | High | Weekly pay required, paid family leave |
+
+[View All State Guides →](./docs/state-guides/README.md)
+
+---
+
+## Quick Start Checklist
 
 ### Month 1: Foundation
 - [ ] Complete Amazon application and onboarding
 - [ ] Form legal entity and obtain EIN
-- [ ] Secure financing ($30,000+ liquid capital recommended)
-- [ ] Set up business bank accounts and accounting software
-- [ ] Obtain required business licenses and permits
+- [ ] Secure financing ($75,000+ recommended)
+- [ ] Set up business bank accounts and accounting
+- [ ] Obtain business licenses and permits
 - [ ] Secure commercial auto insurance
-- [ ] Lease or purchase initial vehicle fleet
-- [ ] Set up payroll and HR systems
-- [ ] Complete Amazon training and certification
+- [ ] Set up payroll system
 
 ### Month 2-3: Launch
-- [ ] Recruit and hire initial driver cohort
-- [ ] Implement driver training program
-- [ ] Establish safety protocols and procedures
-- [ ] Set up dispatch and operations processes
-- [ ] Begin daily route operations
+- [ ] Recruit and hire driver cohort
+- [ ] Complete Amazon and internal training
+- [ ] Establish safety protocols
+- [ ] Begin route operations
 - [ ] Monitor scorecard metrics daily
-- [ ] Establish relationships with station management
-- [ ] Implement driver retention strategies
+- [ ] Build Amazon station relationships
 
 ### Month 4-12: Optimization
-- [ ] Analyze performance data and identify improvement areas
-- [ ] Refine recruitment and retention processes
-- [ ] Optimize fleet management and maintenance
-- [ ] Enhance driver training and coaching
-- [ ] Build financial reserves for peak season
-- [ ] Scale operations based on Amazon requirements
-- [ ] Implement advanced route optimization strategies
+- [ ] Refine recruitment and retention
+- [ ] Optimize fleet management
+- [ ] Build financial reserves
+- [ ] Scale operations as appropriate
 - [ ] Develop long-term business plan
 
-## 💡 Core Principles
+[Detailed 90-Day Guide →](./docs/00-quick-start-guide.md)
+
+---
+
+## Core Principles
 
 ### 1. Safety First, Always
 Safety is non-negotiable. Every decision should prioritize the safety of drivers, customers, and the public.
@@ -113,16 +219,16 @@ Safety is non-negotiable. Every decision should prioritize the safety of drivers
 Your success depends entirely on your team. Invest in recruitment, training, compensation, and culture.
 
 ### 3. Data-Driven Decision Making
-Use Amazon's reporting tools and your own analytics to make informed operational and strategic decisions.
+Use Amazon's reporting tools and your own analytics to make informed decisions.
 
 ### 4. Operational Excellence
 Consistent execution of fundamentals beats sporadic brilliance. Build systems and processes.
 
 ### 5. Financial Discipline
-Manage cash flow carefully, especially during slower months and when preparing for peak season.
+Manage cash flow carefully, especially during slower months and when preparing for peak.
 
 ### 6. Partner, Don't Fight
-Amazon is your primary customer. Work collaboratively to solve problems and exceed expectations.
+Amazon is your primary customer. Work collaboratively to solve problems.
 
 ### 7. Scale Thoughtfully
 Growth for growth's sake can destroy profitability. Scale only when operations are optimized.
@@ -130,39 +236,53 @@ Growth for growth's sake can destroy profitability. Scale only when operations a
 ### 8. Plan for the Exit
 Build a business that can operate without you, whether you plan to sell or not.
 
-## 🤝 Contributing
+---
 
-This is a community resource. We welcome contributions from DSP owners, operators, and industry experts. Please see our [Contributing Guidelines](CONTRIBUTING.md) for details on:
+## Contributing
 
-- Submitting case studies
-- Sharing templates and tools
-- Improving documentation
-- Adding regional-specific information
-- Correcting errors or outdated information
+This is a community resource. We welcome contributions from DSP owners, operators, and industry experts.
 
-## ⚠️ Disclaimer
+**Ways to Contribute:**
+- Share templates and tools
+- Submit case studies
+- Add state-specific guides
+- Correct errors or outdated information
+- Improve documentation
 
-This playbook provides general information and guidance based on industry experience and best practices. It is not legal, financial, or professional advice. Amazon DSP requirements, policies, and market conditions vary by region and change over time. Always:
+See our [Contributing Guidelines](CONTRIBUTING.md) for details.
 
+---
+
+## Disclaimer
+
+This playbook provides general information and guidance based on industry experience and best practices. **It is not legal, financial, or professional advice.**
+
+Amazon DSP requirements, policies, and market conditions vary by region and change over time. Always:
 - Consult with qualified legal, financial, and insurance professionals
-- Review current Amazon DSP program requirements and contracts
+- Review current Amazon DSP program requirements
 - Verify local, state, and federal compliance requirements
-- Conduct your own due diligence before making business decisions
+- Conduct your own due diligence
 
 The authors and contributors are not responsible for any losses or damages resulting from use of this information.
 
-## 📄 License
+---
 
-This work is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🌟 Acknowledgments
+## Acknowledgments
 
 This playbook represents the collective wisdom of hundreds of DSP owners, operators, Amazon station staff, and industry professionals who have generously shared their knowledge and experience.
 
 ---
 
-**Ready to dive in?** Start with [Business Formation & Legal Structure](./docs/01-business-formation.md) or jump to any chapter that addresses your current needs.
+## Get Started
 
-**Have questions?** Open an issue or contribute to the discussions.
+**New to DSPs?** → [Quick Start Survival Guide](./docs/00-quick-start-guide.md)
 
-**Want to contribute?** We'd love your input! See [Contributing Guidelines](CONTRIBUTING.md).
+**Have questions?** → [FAQ](./docs/faq.md)
+
+**Ready to dive deep?** → [Business Formation](./docs/01-business-formation.md)
+
+**Want to contribute?** → [Contributing Guidelines](CONTRIBUTING.md)
+
+---
+
+*Version 1.1.0 | [View Changelog](./CHANGELOG.md)*

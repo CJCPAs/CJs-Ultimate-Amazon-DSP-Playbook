@@ -2,141 +2,184 @@
 
 ## Overview
 
-This directory contains ready-to-use templates, forms, and checklists for DSP operations. Customize these for your specific needs.
+This directory contains **ready-to-use templates, forms, and checklists** for DSP operations. Unlike placeholder lists, these are actual, fillable documents you can use immediately.
 
-## Available Templates
+**Total Templates Available:** 12+ comprehensive templates across 5 categories
 
-### Business Formation
-- [ ] Business Plan Template
-- [ ] Operating Agreement Template (LLC)
-- [ ] Partnership Agreement Template
+---
 
-### Financial Management
-- [ ] Financial Projection Spreadsheet (12-month)
-- [ ] Cash Flow Forecast Template
-- [ ] Break-Even Analysis Calculator
-- [ ] Monthly P&L Template
-- [ ] Annual Budget Template
+## Quick Start: Most Critical Templates
 
-### Human Resources
-- [ ] Job Posting Template
-- [ ] Interview Scorecard
-- [ ] Employment Application
-- [ ] Offer Letter Template
-- [ ] Employment Agreement
+Start with these 5 templates to establish your core operations:
+
+| Priority | Template | Purpose | Location |
+|----------|----------|---------|----------|
+| 1 | **Startup Budget Calculator** | Plan your capital needs | [financial/01-startup-budget-calculator.md](./financial/01-startup-budget-calculator.md) |
+| 2 | **New Hire Checklist** | Ensure compliant onboarding | [hr/02-new-hire-checklist.md](./hr/02-new-hire-checklist.md) |
+| 3 | **Daily Operations Checklist** | Consistent daily execution | [operations/01-daily-operations-checklist.md](./operations/01-daily-operations-checklist.md) |
+| 4 | **Vehicle Inspection Form** | Safety and DOT compliance | [operations/02-vehicle-inspection-form.md](./operations/02-vehicle-inspection-form.md) |
+| 5 | **Driver Scorecard Tracker** | Monitor individual performance | [driver-management/01-driver-scorecard-tracker.md](./driver-management/01-driver-scorecard-tracker.md) |
+
+---
+
+## Template Directory
+
+### 📊 Financial Management
+*Templates for budgeting, cash flow, and financial tracking*
+
+| Template | Description | File |
+|----------|-------------|------|
+| **Startup Budget Calculator** | Calculate total capital requirements with detailed cost breakdown | [View](./financial/01-startup-budget-calculator.md) |
+| **Weekly Cash Flow Tracker** | Track weekly cash inflows/outflows and maintain reserves | [View](./financial/02-weekly-cash-flow-tracker.md) |
+| **Monthly P&L Template** | Full profit & loss statement with variance analysis | [View](./financial/03-monthly-pnl-template.md) |
+
+---
+
+### 👥 Human Resources
+*Templates for hiring, onboarding, and performance management*
+
+| Template | Description | File |
+|----------|-------------|------|
+| **Driver Interview Scorecard** | Structured interview evaluation with scoring rubric and road test | [View](./hr/01-driver-interview-scorecard.md) |
+| **New Hire Checklist** | Complete 90-day onboarding checklist from Day 1 to certification | [View](./hr/02-new-hire-checklist.md) |
+| **Performance Review Form** | Comprehensive annual/90-day review with metrics and goals | [View](./hr/03-performance-review-form.md) |
+
+---
+
+### 🚚 Operations
+*Templates for daily operations and fleet management*
+
+| Template | Description | File |
+|----------|-------------|------|
+| **Daily Operations Checklist** | Full shift checklist from pre-shift to closeout | [View](./operations/01-daily-operations-checklist.md) |
+| **Vehicle Inspection Form (DVIR)** | DOT-compliant pre/post-trip inspection form | [View](./operations/02-vehicle-inspection-form.md) |
+
+---
+
+### ⚠️ Safety
+*Templates for safety management and incident documentation*
+
+| Template | Description | File |
+|----------|-------------|------|
+| **Accident Report Form** | Comprehensive incident documentation with investigation | [View](./safety/01-accident-report-form.md) |
+| **Weekly Safety Meeting Agenda** | Structured 15-20 minute safety meeting with topics | [View](./safety/02-weekly-safety-meeting-agenda.md) |
+
+---
+
+### 📈 Driver Management
+*Templates for individual driver tracking and development*
+
+| Template | Description | File |
+|----------|-------------|------|
+| **Driver Scorecard Tracker** | Weekly performance dashboard with metrics and bonus tracking | [View](./driver-management/01-driver-scorecard-tracker.md) |
+| **One-on-One Meeting Template** | Structured 1:1 meeting guide with coaching tips | [View](./driver-management/02-one-on-one-meeting-template.md) |
+
+---
+
+## How to Use These Templates
+
+### Option 1: Print and Fill
+1. Open the markdown file
+2. Print directly or copy to Word/Google Docs
+3. Fill in by hand or digitally
+
+### Option 2: Convert to Spreadsheet
+1. Copy table contents to Excel/Google Sheets
+2. Add formulas for calculations
+3. Create your own version
+
+### Option 3: Digital Forms
+1. Use a form builder (Google Forms, Typeform, JotForm)
+2. Recreate the fields from templates
+3. Collect responses digitally
+
+### Option 4: Operations Software
+1. Use templates as a guide for fields needed
+2. Configure in your operations software
+3. Maintain consistency with template structure
+
+---
+
+## Customization Guidelines
+
+### Do:
+- ✅ Add your company name and branding
+- ✅ Adjust fields for your specific operations
+- ✅ Add state-specific requirements
+- ✅ Update regularly as processes change
+- ✅ Get legal review for HR documents
+
+### Don't:
+- ❌ Remove required compliance fields
+- ❌ Skip document retention requirements
+- ❌ Use without customizing for your state
+- ❌ Assume templates replace legal advice
+
+---
+
+## Document Retention Guide
+
+| Document Type | Minimum Retention | Notes |
+|---------------|-------------------|-------|
+| **Employment Records** | 7 years after termination | I-9s: 3 years after hire or 1 year after termination |
+| **Payroll Records** | 4 years | Some states require longer |
+| **Tax Records** | 7 years | Keep indefinitely if possible |
+| **Vehicle Inspections (DVIR)** | 90 days minimum | 3 months per FMCSA |
+| **Accident Reports** | 5 years | Longer if litigation |
+| **Safety Meeting Records** | 3 years | Document attendance |
+| **Performance Reviews** | Duration + 7 years | Keep entire employment file |
+
+---
+
+## Coming Soon
+
+Templates in development:
 - [ ] Employee Handbook Template
-- [ ] Performance Review Form
 - [ ] Disciplinary Action Form
-- [ ] Termination Checklist
+- [ ] Route Assignment Optimization Sheet
+- [ ] Peak Season Staffing Planner
 - [ ] Exit Interview Form
+- [ ] Workers' Comp Claim Checklist
 
-### Onboarding
-- [ ] New Hire Checklist
-- [ ] First Day Schedule
-- [ ] Week 1 Training Plan
-- [ ] 30-60-90 Day Review Template
-- [ ] Onboarding Feedback Form
-
-### Operations
-- [ ] Daily Operations Checklist
-- [ ] Pre-Shift Briefing Template
-- [ ] Vehicle Inspection Form
-- [ ] Route Assignment Sheet
-- [ ] End-of-Day Report Template
-- [ ] Weekly Performance Dashboard
-- [ ] Monthly Scorecard Analysis
-
-### Safety
-- [ ] Accident Report Form
-- [ ] Incident Investigation Template
-- [ ] Safety Meeting Agenda
-- [ ] Vehicle Safety Inspection Checklist
-- [ ] Driver Safety Acknowledgment
-- [ ] Safety Training Record
-
-### Fleet Management
-- [ ] Vehicle Maintenance Log
-- [ ] Preventive Maintenance Schedule
-- [ ] Repair Request Form
-- [ ] Vehicle Acquisition Checklist
-- [ ] Fuel Log Template
-
-### Driver Management
-- [ ] Driver Performance Scorecard
-- [ ] One-on-One Meeting Template
-- [ ] Coaching Documentation Form
-- [ ] Recognition Certificate
-- [ ] Schedule Request Form
-
-### Compliance
-- [ ] I-9 Audit Checklist
-- [ ] Annual Compliance Calendar
-- [ ] Required Postings Checklist
-- [ ] Record Retention Schedule
-- [ ] Harassment Investigation Template
-
-## How to Use Templates
-
-### 1. Download and Customize
-- Templates are starting points
-- Adapt to your specific needs
-- Review with attorney when appropriate
-- Update regularly
-
-### 2. Version Control
-- Keep master copies
-- Date all customizations
-- Track changes
-- Archive old versions
-
-### 3. Training
-- Train staff on proper use
-- Ensure consistency
-- Regular refresher training
-- Audit compliance
-
-### 4. Digital vs. Paper
-- Digitize when possible
-- Secure storage
-- Easy access for authorized staff
-- Backup regularly
-
-## Template Requests
-
-Don't see a template you need? 
-- Open an issue on GitHub
-- Describe the template needed
-- Community contributions welcome
-- Share your own templates
+---
 
 ## Contributing Templates
 
-Have a great template to share?
-1. Ensure it's generic (remove specific business info)
-2. Add clear instructions for use
-3. Include any legal disclaimers
-4. Submit via pull request
-5. Credit original author if applicable
+Have a great template to share? We'd love to include it!
+
+### Submission Requirements:
+1. **Remove identifying information** - No company names, addresses, or personal data
+2. **Use markdown format** - Follow the style of existing templates
+3. **Include instructions** - Add guidance on how to use
+4. **Add legal disclaimer** - Templates are guides, not legal advice
+5. **Test it first** - Make sure it's actually useful
+
+### How to Submit:
+- **GitHub:** Submit via pull request
+- **Email:** Send to [project maintainer]
+- **Issue:** Open an issue with template attached
+
+---
 
 ## Legal Disclaimer
 
-These templates are provided for informational purposes only and do not constitute legal, financial, or professional advice. Always consult with qualified professionals before using any legal or financial documents. Customize templates for your specific situation and comply with all applicable laws and regulations.
+⚠️ **Important:** These templates are provided for informational purposes only and do not constitute legal, financial, or professional advice.
 
-## Quick Start Templates
+- Templates are starting points, not final documents
+- Requirements vary by state and locality
+- Laws and regulations change frequently
+- Always consult qualified professionals (attorney, CPA, HR consultant) before use
+- Customize for your specific situation and jurisdiction
 
-### Most Critical (Use First)
-1. **New Hire Checklist** - Ensure compliant onboarding
-2. **Daily Operations Checklist** - Consistent daily execution
-3. **Vehicle Inspection Form** - Safety and compliance
-4. **Driver Performance Scorecard** - Track and improve
-5. **Financial Projection Spreadsheet** - Plan and monitor
+The authors and contributors are not responsible for any losses, damages, or legal issues resulting from use of these templates.
 
-### Nice to Have (Add Gradually)
-- Monthly P&L Template
-- Weekly Performance Dashboard
-- Safety Meeting Agenda
-- One-on-One Meeting Template
-- Schedule Request Form
+---
+
+## Template Version Control
+
+| Version | Date | Changes |
+|---------|------|---------|
+| 1.0 | 2024 | Initial release with 12 templates |
 
 ---
 

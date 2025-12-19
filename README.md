@@ -1,6 +1,26 @@
 # CJ's Ultimate Amazon DSP Playbook
 
+---
+
+> ## ⚠️ IMPORTANT: Please Read Before Using This Resource
+>
+> **This guide is for informational and educational purposes only and does not constitute professional legal, financial, HR, tax, or business advice.** The information may not be complete or current, and Amazon DSP program requirements change frequently. Always consult with qualified attorneys, CPAs, HR professionals, insurance agents, and other appropriate professionals before making decisions about your specific situation. See the [full disclaimer](#%EF%B8%8F-important-disclaimer) below.
+
+---
+
 ## The Definitive Open-Source Guide for Amazon DSP Owners
+
+*A CJCPAs Community Resource — Making complex DSP operations more understandable.*
+
+### 🌐 Open Source & Community-Driven
+
+A community-driven operational guide for Amazon DSP owners — covering business formation, scorecard mastery, HR compliance, fleet management, and everything in between with practical, real-world guidance.
+
+**We believe accessible business knowledge benefits everyone.** This is an open source project and we welcome contributions, corrections, and improvements from the community. No single resource can cover every situation or replace professional judgment—but together, we can make this reference better for everyone.
+
+> **Found an error or have expertise to share?** [Open an issue](../../issues) or [submit a pull request](../../pulls).
+
+---
 
 Welcome to the most comprehensive resource for Amazon Delivery Service Partner (DSP) owners. This playbook covers everything you need to know to **start, operate, scale, and exit** a successful Amazon DSP business.
 
@@ -253,17 +273,69 @@ See our [Contributing Guidelines](CONTRIBUTING.md) for details.
 
 ---
 
-## Disclaimer
+## ⚠️ Important Disclaimer
 
-This playbook provides general information and guidance based on industry experience and best practices. **It is not legal, financial, or professional advice.**
+**THIS GUIDE IS FOR INFORMATIONAL AND EDUCATIONAL PURPOSES ONLY.**
 
-Amazon DSP requirements, policies, and market conditions vary by region and change over time. Always:
-- Consult with qualified legal, financial, and insurance professionals
-- Review current Amazon DSP program requirements
-- Verify local, state, and federal compliance requirements
-- Conduct your own due diligence
+The information contained in this repository is provided for general informational and educational purposes. It is not intended to be, and should not be construed as, professional legal, financial, HR, tax, insurance, or business advice.
 
-The authors and contributors are not responsible for any losses or damages resulting from use of this information.
+### Please Note:
+
+#### Not Professional Advice
+This guide is not a substitute for professional counsel. Every situation is unique, and the application of business practices, employment laws, tax requirements, and Amazon DSP program policies depends on specific facts and circumstances that cannot be addressed in a general reference guide. Running a DSP requires professional judgment and qualified advisors.
+
+#### Verify with Professionals
+Before implementing any practices described in this guide, you should consult with:
+
+- A qualified **attorney** for legal matters, contracts, and employment law
+- A **Certified Public Accountant (CPA)** for tax and financial reporting
+- **HR professionals** or employment law specialists for labor compliance
+- Licensed **insurance agents** for coverage and risk management
+- **Payroll providers** for wage and hour compliance
+- Your **Amazon DSP representative** for current program requirements
+- Other appropriate professionals for your specific situation
+
+#### Accuracy Not Guaranteed
+While every effort has been made to ensure accuracy, Amazon DSP program requirements, employment laws, tax regulations, and insurance requirements change frequently. The author(s) and contributors make no guarantees that the information is current, complete, or error-free. Amazon's official DSP documentation and your DSP agreement are the authoritative sources for program requirements—this guide cannot replace those sources or professional judgment.
+
+#### Jurisdictional Variations
+Requirements may vary significantly based on:
+
+- **State and local laws** — Employment law varies dramatically by state (California vs. Texas, for example)
+- **City-specific requirements** — Many cities have their own minimum wage and scheduling laws
+- **Entity type** — LLC vs. Corporation vs. S-Corp treatment differs
+- **Amazon station and region** — Operational expectations vary by location
+- **Number of employees** — Many laws only apply above certain employee thresholds
+- **Union status** — Unionized operations have additional requirements
+- **Fleet size and vehicle type** — DOT and insurance requirements scale with operations
+
+#### Amazon Program Changes
+The Amazon DSP program evolves continuously. Scorecard metrics, bonus structures, route allocation policies, and contractual terms change without notice. Always verify current requirements directly with Amazon. This guide reflects general practices and may not reflect your specific DSP agreement or current Amazon policies.
+
+#### Open Source Disclaimer
+This is a community-driven, open source project. While we welcome contributions and strive for accuracy, content is provided by various contributors and may contain errors or become outdated. Always verify critical information with authoritative sources and qualified professionals.
+
+#### No Liability
+The authors, contributors, and maintainers of this repository shall not be liable for any errors, omissions, or any losses, injuries, or damages arising from the use of this information. Use of this guide is at your own risk.
+
+---
+
+### When to Seek Professional Help
+
+You should **always** consult with qualified professionals when:
+
+- **Forming your business entity** — LLC structure, operating agreements, EIN registration
+- **Hiring employees** — Employment agreements, background checks, I-9 compliance
+- **Setting up payroll** — Wage and hour compliance, tax withholding, benefits administration
+- **Obtaining insurance** — Commercial auto, workers' comp, general liability, umbrella coverage
+- **Managing HR issues** — Terminations, disputes, accommodations, leave requests
+- **Filing taxes** — Quarterly payroll taxes, annual returns, deductions
+- **Signing contracts** — Amazon agreements, vehicle leases, vendor contracts
+- **Handling accidents or incidents** — Insurance claims, legal liability, investigations
+- **Dealing with audits** — DOL, IRS, state agencies, or Amazon compliance reviews
+- **Planning to sell or exit** — Business valuation, asset sales, contract assignment
+
+**If you need professional assistance, please consult with licensed professionals in your jurisdiction.**
 
 ---
 

@@ -1,5 +1,7 @@
 # Technology & Tools Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Essential Technology for DSP Operations
 
 The right technology stack can save you hours each week and improve your scorecard. This guide covers the tools you need and how to choose between options.

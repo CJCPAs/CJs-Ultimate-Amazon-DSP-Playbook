@@ -1,5 +1,7 @@
 # HR Compliance & Labor Laws
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Employment law compliance protects your business from lawsuits, fines, and penalties. This chapter covers federal and state requirements, best practices, and common pitfalls for DSP employers. It is a checklist for talking with your employment attorney, not a substitute for one. Federal figures are current to December 2026 unless noted.

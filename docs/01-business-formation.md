@@ -1,8 +1,10 @@
 # Business Formation & Legal Structure
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Proper business formation is the foundation of your Amazon Delivery Service Partner (DSP) business. This chapter covers entity selection, registration, legal compliance, and foundational business setup. Fees and professional costs without a source link are the author's estimates; confirm them before budgeting.
+Proper business formation is the foundation of your Amazon Delivery Service Partner (DSP) business. This chapter covers entity selection, registration, legal compliance, and foundational business setup. Fees and professional costs without a source link are this playbook's estimates; confirm them before budgeting.
 
 ## Table of Contents
 

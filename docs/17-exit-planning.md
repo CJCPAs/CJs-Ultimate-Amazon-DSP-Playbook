@@ -1,5 +1,7 @@
 # Exit Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Whether you plan to sell in 5 years or 25, building a business that can operate without you maximizes value and creates options. This chapter covers business valuation, preparing for sale, finding buyers, and executing a successful exit.

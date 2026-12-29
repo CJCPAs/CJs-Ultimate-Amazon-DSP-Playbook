@@ -7,7 +7,7 @@ Thank you for your interest in contributing to this community resource! This pla
 ### 1. Share Your Knowledge
 
 **Areas We Need:**
-- Real-world case studies and experiences
+- Real, documented experiences (see the [case study rules](#case-studies))
 - Templates and tools you've developed
 - Market-specific insights (regional differences)
 - Lessons learned from mistakes
@@ -94,8 +94,18 @@ Thank you for your interest in contributing to this community resource! This pla
 
 ### Case Studies
 
+We have no real case studies yet. The [practice scenarios](./case-studies/README.md) are fictional.
+
+**Rules:**
+- It must be true, and yours to share. State your connection to the business and any financial interest
+- Say in the pull request what records support the results. Do not post the records
+- Get permission from anyone who could be identified, or remove the details
+- If you change or combine facts for privacy, say so in the text
+- AI-written or hypothetical stories go with the practice scenarios and are labelled fictional
+- No confidential Amazon information. Check your DSP agreement first
+- State that results are one business's experience, not typical earnings
+
 **What Makes a Good Case Study:**
-- Real situation (anonymize if needed). If it is a composite or hypothetical, say so
 - Clear challenge or problem
 - Specific actions taken
 - Measurable results
@@ -275,7 +285,7 @@ The README does not currently list an email address, so there is no private chan
    - Market conditions
 
 2. **Case Studies**
-   - Startup success stories
+   - Real startup experiences, good or bad (see the [rules](#case-studies))
    - Turnaround situations
    - Scaling strategies
    - Peak season excellence

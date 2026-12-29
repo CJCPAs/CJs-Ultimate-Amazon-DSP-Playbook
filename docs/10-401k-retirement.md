@@ -1,8 +1,10 @@
 # 401k & Retirement Benefits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Retirement benefits can help attract and retain drivers. No federal law requires a private employer to offer a plan, but **a growing number of states do require one or enrollment in a state program**, and new 401(k) plans must follow automatic enrollment rules. This chapter covers the choices, 2026 and 2027 limits, and costs. Plan rules are technical: use a plan provider and a benefits attorney or CPA. Costs without a source link are the author's estimates.
+Retirement benefits can help attract and retain drivers. No federal law requires a private employer to offer a plan, but **a growing number of states do require one or enrollment in a state program**, and new 401(k) plans must follow automatic enrollment rules. This chapter covers the choices, 2026 and 2027 limits, and costs. Plan rules are technical: use a plan provider and a benefits attorney or CPA. Costs without a source link are this playbook's estimates.
 
 ## Table of Contents
 
@@ -23,7 +25,7 @@ Retirement benefits can help attract and retain drivers. No federal law requires
 
 **Retention:**
 - Can improve retention, but no reliable DSP-specific figure was found. Track your own turnover before and after
-- Replacing a driver is estimated at $3,500-$5,500 (author's estimate)
+- Replacing a driver is estimated at $3,500-$5,500 (this playbook's estimate)
 - Vesting schedules can reward tenure, where the plan type allows them
 
 **Recruitment:**
@@ -555,7 +557,7 @@ Employer match (4% Safe Harbor):
 
 ### ROI Analysis
 
-**Cost of Turnover (author's estimates):**
+**Cost of Turnover (this playbook's estimates):**
 - Recruitment: $500-$1,000
 - Training: $1,500-$2,500
 - Lost productivity: $1,500-$2,000

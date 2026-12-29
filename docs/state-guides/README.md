@@ -1,5 +1,7 @@
 # State-Specific Compliance Guides
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Employment laws vary significantly by state. These guides cover the major requirements for DSP operations in the most common states. Use these as supplements to the main [HR Compliance guide](../07-hr-compliance.md). They cover U.S. law only. For filing dates, see the [2027 compliance calendar](../compliance-calendar-2027.md).

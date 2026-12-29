@@ -1,5 +1,7 @@
 # Templates & Checklists
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This directory contains templates, forms, and checklists for Delivery Service Partner (DSP) operations. Fill them in after you adapt them to your state, your Amazon agreement and your own numbers.

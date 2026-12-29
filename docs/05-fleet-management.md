@@ -1,8 +1,10 @@
 # Fleet Management
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Your fleet is one of the largest expenses for an Amazon Delivery Service Partner (DSP) after labor. Proper vehicle management affects profitability, safety, compliance, and operational capability. This chapter covers acquisition, maintenance, tracking, and optimization strategies. Costs without a source link are the author's estimates; Amazon-negotiated lease rates are not public.
+Your fleet is one of the largest expenses for an Amazon Delivery Service Partner (DSP) after labor. Proper vehicle management affects profitability, safety, compliance, and operational capability. This chapter covers acquisition, maintenance, tracking, and optimization strategies. Costs without a source link are this playbook's estimates; Amazon-negotiated lease rates are not public.
 
 ## Table of Contents
 

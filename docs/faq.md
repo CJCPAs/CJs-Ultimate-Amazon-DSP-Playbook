@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## The Most Common DSP Questions, Answered
 
 This FAQ addresses common questions from prospective and current Amazon Delivery Service Partner (DSP) owners. For deeper dives on any topic, see the linked chapters.

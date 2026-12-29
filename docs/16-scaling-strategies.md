@@ -1,5 +1,7 @@
 # Scaling Strategies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Scaling from one territory to multiple requires fundamentally different capabilities. This chapter covers when to scale, how to scale systematically, and avoiding common pitfalls that destroy profitability.

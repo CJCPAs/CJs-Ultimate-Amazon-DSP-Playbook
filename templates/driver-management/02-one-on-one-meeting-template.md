@@ -236,3 +236,7 @@
 *Template Version: 1.0 | Last Updated: December 2026*
 *Recommended frequency: Weekly for new hires, bi-weekly for established drivers*
 *Document and retain for performance review preparation*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

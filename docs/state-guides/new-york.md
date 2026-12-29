@@ -1,5 +1,7 @@
 # New York DSP Compliance Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 New York has some of the most complex and employee-protective labor laws in the country. Operating a DSP in New York requires careful attention to numerous state AND local requirements.

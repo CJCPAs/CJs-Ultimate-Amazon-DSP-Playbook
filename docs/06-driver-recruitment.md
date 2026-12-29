@@ -1,8 +1,10 @@
 # Driver Recruitment & Retention
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Your drivers are your business. They directly affect your scorecard, customer satisfaction, and profitability. This chapter covers strategies to attract, hire, and retain good delivery associates. Pay ranges, costs, and percentages without a source link are the author's estimates. Hiring rules vary by state; have employment counsel review your process.
+Your drivers are your business. They directly affect your scorecard, customer satisfaction, and profitability. This chapter covers strategies to attract, hire, and retain good delivery associates. Pay ranges, costs, and percentages without a source link are this playbook's estimates. Hiring rules vary by state; have employment counsel review your process.
 
 ## Table of Contents
 

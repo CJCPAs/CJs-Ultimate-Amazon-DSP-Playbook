@@ -144,3 +144,7 @@ Stop and get advice if any box is ticked:
 
 *Template Version: 1.0 | Last Updated: December 2026*
 *Check your agreement's confidentiality terms before you share it. Do not post completed copies in public issues or forums*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

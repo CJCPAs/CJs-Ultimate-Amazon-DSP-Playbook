@@ -1,8 +1,10 @@
 # Route Optimization
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Efficient route execution is a large part of whether an Amazon Delivery Service Partner (DSP) makes money. This chapter covers route planning, optimization strategies, driver efficiency, rescue operations, and technology. Route sizes, pace figures, and time targets below are the author's estimates, not Amazon standards. Your station's routes will differ, and safety and legal breaks come before pace.
+Efficient route execution is a large part of whether an Amazon Delivery Service Partner (DSP) makes money. This chapter covers route planning, optimization strategies, driver efficiency, rescue operations, and technology. Route sizes, pace figures, and time targets below are this playbook's estimates, not Amazon standards. Your station's routes will differ, and safety and legal breaks come before pace.
 
 ## Table of Contents
 

@@ -416,3 +416,7 @@ Legend:
 *Template Version: 1.0 | Last Updated: December 2026*
 *CONFIDENTIAL - Retain for minimum 5 years*
 *Report all accidents to insurance the same day where possible, and always within your policy's deadline*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

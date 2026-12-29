@@ -1,339 +1,137 @@
-# Case Studies & Success Stories
+# Practice Scenarios (Fictional)
 
-## Overview
+> **These scenarios are invented.** They were written with AI assistance to teach. No real Amazon Delivery Service Partner (DSP), owner, driver, or location is described, and any resemblance is a coincidence. They are not testimonials, not results anyone achieved, and not a forecast of what you will earn. Do not use them in a loan application or business plan.
 
-These are scenarios about Amazon Delivery Service Partners (DSPs), written to show common challenges and responses.
+**An earlier version of this page was wrong.** It was titled "Case Studies & Success Stories" and said the stories were real examples from DSP owners. The project history shows an AI coding tool generated them in November 2025, with no owner, interview, or records cited. The stories, their results, and their quotations have been removed. If you relied on them, please don't.
 
-> **Unverified and illustrative.** This repository contains no source, consent record, or financial documents for these stories. Read them as teaching scenarios, not as proof of what a DSP earns or how fast it improves. Several results below are well above Amazon's own published ranges ($75K-$300K of profit on $1M-$4.5M of revenue at 20-40 vans, about 7%; [brochure](https://m.media-amazon.com/images/G/01/DSP2022/assets/desktop/DSP_US_Brochure.pdf)). Do not use them in a loan application or business plan.
+## How the numbers work
 
-## Illustrative Case Studies
+Every figure comes from the [illustrative model in Chapter 2](../docs/02-financing.md#break-even-analysis), or is an assumption stated in the scenario. The model assumes $450 of revenue and $331.50 of variable cost per route per day, so each route-day contributes $118.50. Fixed cost is $31,000 a month with 10 vans and $53,875 with 20. A month is 30 days. Profit is before owner pay, interest, and income tax.
 
-### Startup Scenarios
+These are not Amazon rates. Put your own numbers in the [projection spreadsheet](../templates/financial-projection-template.xlsx).
 
-#### Case Study 1: From Zero to Fantastic Plus in 6 Months
-**DSP Profile:**
-- Location: Texas
-- Fleet Size: Started with 10 vans, scaled to 20
-- Owner Background: Former Amazon warehouse manager
-
-**Challenge:**
-- New to business ownership
-- Limited capital ($75K)
-- Competitive market with established DSPs
-
-**Strategy:**
-- Leased vehicles to minimize upfront cost
-- Focused exclusively on scorecard metrics from day one
-- Hired experienced drivers in an open market (check your agreement for any hiring restrictions between DSPs)
-- Invested heavily in training and driver support
-
-**Results:**
-- Reached Fantastic Plus in Month 6
-- 15% net margin by Month 12
-- Zero driver turnover among top performers
-- Expanded to second territory in Year 2
-
-**Key Lessons:**
-- Consistent attention to the scorecard pays off
-- Hire for quality over quantity
-- Invest in your people
+| Scenario | Question |
+|---|---|
+| [1](#scenario-1-a-slow-launch) | What if you launch with fewer routes than vans? |
+| [2](#scenario-2-one-late-payment) | How long does the cash last? |
+| [3](#scenario-3-grow-here-or-open-a-second-station) | Grow at one station, or open a second? |
+| [4](#scenario-4-the-pay-raise) | Does a raise pay for itself through lower turnover? |
+| [5](#scenario-5-the-safety-bonus) | What must a safety bonus prevent to break even? |
+| [6](#scenario-6-peak-season) | Does peak make money? |
 
 ---
 
-#### Case Study 2: Military Veteran's DSP Journey
-**DSP Profile:**
-- Location: Georgia
-- Fleet Size: 15 vans
-- Owner Background: Retired Army logistics officer
+## Scenario 1: A slow launch
 
-**Challenge:**
-- No business experience
-- Limited understanding of civilian labor market
-- Tight cash flow in first 6 months
+A new owner has 10 vans on the books, but the station gives them 6 routes a day at first.
 
-**Strategy:**
-- Leveraged military leadership experience
-- Created disciplined, process-driven operation
-- Recruited through veteran organizations
-- Used an SBA loan (ask lenders about current fee relief for veterans)
+| Routes per day | Contribution per month | Fixed cost | Result |
+|---|---|---|---|
+| 6 | $21,330 | $31,000 | **-$9,670** |
+| 8 | $28,440 | $31,000 | **-$2,560** |
+| 10 | $35,550 | $31,000 | **$4,550** |
 
-**Results:**
-- Profitable by Month 4
-- 92% driver retention (veterans)
-- Fantastic tier consistently
-- Strong safety culture (zero at-fault accidents Year 1)
+**What it shows:** break-even is about 8.7 routes a day. Three months at 6 routes costs about $29,000, before the owner is paid.
 
-**Key Lessons:**
-- Military discipline can translate well to DSP operations
-- Systems and processes prevent chaos
-- Veteran hiring pools are underused
+**Ask before you sign:** How many routes at launch? Is any minimum volume in the agreement? Which van and insurance costs start before the routes do?
 
 ---
 
-### Scaling Success
+## Scenario 2: One late payment
 
-#### Case Study 3: From 1 to 4 Territories in 3 Years
-**DSP Profile:**
-- Location: Multi-state (Florida, Georgia)
-- Fleet Size: Started 10 vans, now 85 vans total
-- Owner Background: Former DSP dispatcher
+The same owner now runs 10 routes a day at the model's $4,550 monthly profit, with $45,000 in the bank. One weekly settlement arrives a week late.
 
-**Challenge:**
-- Scaling without losing quality
-- Managing multiple locations
-- Financing rapid growth
-- Amazon must approve any added territory; limits on multiple DSPs are not public
-- Hiring and training operations managers
+- Cash operating costs run about $30,400 a week ($130,450 ÷ 30 × 7)
+- After the week with no settlement, about $14,600 is left
+- A $10,000 accident deductible in the same week leaves about $4,600
 
-**Strategy:**
-- Perfect single DSP before scaling
-- Promote from within for management
-- Standardize all processes and systems
-- Maintain owner involvement in hiring key staff
+**What it shows:** a business can be profitable and still nearly miss payroll. Withheld payroll tax is not spare cash, and owners can be personally liable for it.
 
-**Results:**
-- 4 territories, all Fantastic Plus
-- $8M+ annual revenue
-- 18% EBITDA margin across all territories
-- Built management team allowing owner to step back
-
-**Key Lessons:**
-- Don't scale until you're consistently excellent
-- Systems matter most when you run several sites
-- Promote your best people or lose them
-- Each new territory is harder than it looks
+**What to do:** keep a [13-week forecast](../docs/11-cash-flow.md#13-week-cash-flow-forecast), arrange any credit line before you need it, and hold payroll tax in its own account.
 
 ---
 
-### Turnaround Stories
+## Scenario 3: Grow here, or open a second station?
 
-#### Case Study 4: From At-Risk to Fantastic Plus
-**DSP Profile:**
-- Location: Washington
-- Fleet Size: 25 vans
-- Previous Owner: Mismanaged, nearly lost contract
+An owner with 10 routes can grow to 20 at the same station, or open a second station with 10. Amazon must approve either one.
 
-**Challenge:**
-- Acquired failing DSP at discount
-- At-Risk status with Amazon
-- High turnover (150%+ annually)
-- Poor driver morale
-- Terrible safety record
+| | 20 routes, one station | 10 + 10, two stations |
+|---|---|---|
+| Contribution | $71,100 | $71,100 |
+| Fixed cost | $53,875 | $62,000 |
+| Operations manager ($70,000 a year plus 10%, assumed) | not added | $6,417 |
+| **Monthly profit** | **$17,225** | **$2,683** |
 
-**Strategy:**
-- Immediate safety stand-down (2 days)
-- Replaced drivers who did not improve after documented coaching
-- Raised starting pay ($17 → $20/hour, about 18%). The scenario is undated: $17 would now be below Washington's minimum wage ([$17.13 in 2026, $17.73 in 2027](https://www.lni.wa.gov/news-events/article/26-17))
-- Hired experienced operations manager
-- Daily scorecard reviews with all drivers
+**What it shows:** the revenue is the same. The second station repeats overhead and needs someone in charge when the owner is at the other one.
 
-**Results:**
-- Fantastic Plus in 5 months
-- Turnover dropped to 45% annually
-- Safety score improved 200+ points
-- Revenue increased 40% (more routes)
-- Profitable within 8 months
-
-**Key Lessons:**
-- Some roles need new people
-- Pay matters
-- Quick wins build momentum
-- Turnarounds take discipline
+**What to do:** price the manager before you apply. See [Scaling Strategies](../docs/16-scaling-strategies.md).
 
 ---
 
-### Operational Excellence
+## Scenario 4: The pay raise
 
-#### Case Study 5: Safety Culture Transformation
-**DSP Profile:**
-- Location: California
-- Fleet Size: 30 vans
-- Focus: Zero tolerance safety
+An owner with 20 routes and 35 drivers has high turnover and considers raising pay from $24 to $26 an hour.
 
-**Challenge:**
-- High accident rate (4 per 100K miles)
-- Rising insurance costs
-- Netradyne scores consistently low
-- Amazon pressure to improve
+- Cost: 20 routes × 30 days × 10 hours × $2, plus 10% payroll tax = **$13,200 a month, $158,400 a year**
+- Monthly profit falls from $17,225 to $4,025
+- At $4,500 to replace a driver (the middle of [this playbook's estimate](../docs/10-401k-retirement.md#roi-analysis)), the raise pays for itself only if it prevents about **35 departures a year**
 
-**Strategy:**
-- Implemented "Safety First" culture
-- Weekly safety meetings (mandatory)
-- Safety incentive program ($100/month bonus for perfect score)
-- Driving simulator training
-- Immediate termination for serious violations
+**What it shows:** with 35 drivers, that is a full turnover of the workforce. A raise may still be right, because of the local market, the law, or service quality, but savings on turnover alone are unlikely to cover it.
 
-**Results:**
-- Accident rate dropped to 0.8 per 100K miles
-- Insurance premium reduced 30%
-- Average Netradyne score: 875
-- Safety bonus paid to 80% of drivers monthly
-
-**Key Lessons:**
-- Safety culture starts at the top
-- Incentives often work better than punishment. Do not tie bonuses to unreported injuries, which can discourage reporting
-- Training can pay for itself
-- Quick action on violations prevents escalation
+**What to do:** find out why people leave first. Schedules, vans, dispatch, and pay errors may cost less to fix. Check state minimum wage and pay notice rules in the [state guides](../docs/state-guides/README.md).
 
 ---
 
-### Peak Season Mastery
+## Scenario 5: The safety bonus
 
-#### Case Study 6: Peak Season Preparation and Execution
-**DSP Profile:**
-- Location: Illinois
-- Fleet Size: 20 vans (35 during peak)
-- Known for peak season excellence
+The same 20-van owner pays $150,000 a year for insurance and considers a $100 monthly safety bonus for each of 35 drivers.
 
-**Challenge:**
-- Volume rises sharply during peak
-- Hiring seasonal workers
-- Training compressed timeline
-- Maintaining scorecard performance
+- Cost if everyone earns it: 35 × $100 × 12, plus 10% payroll tax = **$46,200 a year**
+- If the insurer later cut the premium by 10% (an assumption; ask your broker), that saves $15,000
+- The remaining $31,200 equals about **three accidents** at a $10,000 deductible
 
-**Strategy:**
-- Start recruiting in September
-- Hire and train extra staff in October
-- Lease additional vehicles (start in November)
-- Increased pay during peak ($2/hour premium)
-- Simplified routes for seasonal drivers
+**What it shows:** the program has to prevent about three deductible-size accidents a year to pay for itself. Fewer injuries is a good reason on its own.
 
-**Results:**
-- Maintained Fantastic Plus through peak
-- Zero accidents during peak season
-- 95% of seasonal hires completed season
-- Peak profit funded entire next year's growth
-
-**Key Lessons:**
-- Start peak prep 3 months early
-- Pay a premium during peak to retain staff, after checking that the peak rate covers it
-- Keep seasonals on simple routes
-- Peak can make or break your year
+**Watch for:** a bonus promised for meeting a target normally counts in the regular rate for overtime. Do not tie it to having no reported injuries, which can discourage reporting. See [Safety & Compliance](../docs/14-safety-compliance.md).
 
 ---
 
-## Common Themes Across the Scenarios
+## Scenario 6: Peak season
 
-### 1. Scorecard Focus
-- Top performers obsess over scorecard metrics daily
-- Data-driven decision making
-- Quick response to performance dips
+An owner goes from 20 routes to 30 for one 30-day month, using the staffing and van counts in [Chapter 12](../docs/12-peak-season.md). The prices are assumptions.
 
-### 2. Driver Quality
-- Selective hiring
-- Above-market compensation
-- Investment in training and development
-- Recognition and retention focus
+| Change for the month | Amount |
+|---|---|
+| Contribution from 10 more routes | $35,550 |
+| $2/hour peak premium for all 30 routes, plus 10% | -$19,800 |
+| 11 short-term vans at $1,800 | -$19,800 |
+| Insurance on those vans at $625 | -$6,875 |
+| Hiring and training 20 seasonal drivers at $500 | -$10,000 |
+| **Change in profit at the normal rate** | **-$20,925** |
+| Extra revenue if Amazon paid $25 more per route-day | $22,500 |
+| **Change in profit with the higher rate** | **$1,575** |
 
-### 3. Operational Discipline
-- Systems and processes
-- Consistency in execution
-- Documentation and accountability
-- Continuous improvement mindset
+**What it shows:** in this example, 50% more volume loses money unless the rate rises by about $23 per route-day.
 
-### 4. Financial Management
-- Careful cash flow monitoring
-- Reserve building during profitable months
-- Strategic investment in growth
-- Maintain profitability discipline
-
-### 5. Safety Culture
-- Zero tolerance for serious violations
-- Regular training and communication
-- Incentive programs
-- Quick action on issues
-
-### 6. Leadership
-- Owner involvement in critical areas
-- Strong operations management
-- Clear communication
-- Lead by example
-
-## Failure Case Studies (Learn from Mistakes)
-
-### Common Failure Patterns
-
-**Undercapitalization**
-- Started with only the $30K liquid-asset minimum
-- Ran out of cash in Month 3
-- Couldn't cover payroll
-- Lost contract
-
-**Lesson:** The liquid-asset test is not a budget. This playbook estimates $75K-$150K for a 5-10 van start ([Chapter 2](../docs/02-financing.md))
-
-**Ignoring Scorecard**
-- Focused on volume over quality
-- Dropped to Fair tier quickly
-- Lost 40% of routes
-- Couldn't recover financially
-
-**Lesson:** Volume without quality does not last
-
-**Poor Driver Management**
-- Lowest market pay
-- High turnover (200%+)
-- Constant training costs
-- Inconsistent performance
-- Contract terminated
-
-**Lesson:** Pay competitively, invest in people
-
-**Overexpansion**
-- Scaled before operational excellence
-- Multiple territories struggling
-- Couldn't maintain standards
-- Lost contracts in 3 of 4 territories
-
-**Lesson:** Perfect one before scaling
-
-## Contributing Your Story
-
-Want to share your DSP journey?
-
-**We Want to Hear About:**
-- Challenges you faced
-- Solutions you implemented
-- Results you achieved
-- Lessons learned
-- Mistakes made (we learn from these too!)
-
-**Submission Guidelines:**
-1. Use the case study format in the [Contributing Guidelines](../CONTRIBUTING.md#case-studies)
-2. Be specific with numbers (anonymized if needed)
-3. Include timeframes
-4. Share both successes AND failures
-5. Focus on lessons learned
-
-**How to Submit:**
-- Open a GitHub issue with "Case Study" label
-- For privacy, remove identifying details first; issues and pull requests are public
-- Submit via pull request
-
-**Privacy:**
-- You can remain anonymous
-- Identify by state/region only
-- We can modify specifics to protect identity
-- Your choice on level of detail shared
-
-## Request a Case Study
-
-Interested in a specific scenario?
-- Open an issue with "Case Study Request"
-- Describe the situation you want to learn about
-- Community may respond with their experiences
-
-## Topics We Need
-
-**Wanted: Case Studies on:**
-- Multi-DSP operations (3+ territories)
-- Exit/sale of DSP business
-- Partnership dynamics (co-owners)
-- Specific markets (rural, urban, suburban)
-- Technology implementation
-- Rapid scaling strategies
-- Seasonal market challenges
-- Acquisition of existing DSP
+**What to do:** get the peak rate and dates in writing before you commit to vans or premiums.
 
 ---
+
+## Mistakes these scenarios warn about
+
+These are general risks, not reports of what happened to anyone.
+
+- **Too little cash.** The $30,000 liquid-asset test is not a budget. This playbook estimates $75,000-$150,000 for a 5-10 van start ([Chapter 2](../docs/02-financing.md))
+- **Treating revenue as profit.** Small changes in rate or wage can erase the margin
+- **Growing before the first station is steady.** Overhead arrives before the profit does
+- **Agreeing to costs before terms are in writing**
+
+## Share a real experience
+
+Real, documented experiences would be more useful than anything on this page. We have none yet. If you own or work for a DSP and want to share one, read the [case study rules](../CONTRIBUTING.md#case-studies) first. In short: it must be true, yours to share, free of confidential Amazon information, and free of anything that identifies a driver, customer, or claimant.
+
+---
+
+*Educational only. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
 
 [← Back to Main Page](../README.md)

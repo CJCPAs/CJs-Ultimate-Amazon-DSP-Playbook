@@ -1,10 +1,12 @@
 # Peak Season Operations
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Peak season (November-December) can strengthen or sink your year. Volume rises sharply and requires careful execution. This chapter covers preparation, staffing, operations, and the financial side of peak.
 
-> **Peak is not automatically profitable.** How much volume rises, how long it lasts, and what Amazon pays for it depend on your station and your current terms. Percentages, multipliers, and dollar amounts here are the author's illustrations. Get the route forecast and peak rates in writing before you hire or lease.
+> **Peak is not automatically profitable.** How much volume rises, how long it lasts, and what Amazon pays for it depend on your station and your current terms. Percentages, multipliers, and dollar amounts here are this playbook's illustrations. Get the route forecast and peak rates in writing before you hire or lease.
 
 ## Table of Contents
 

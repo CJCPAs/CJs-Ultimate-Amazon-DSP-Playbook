@@ -1,5 +1,7 @@
 # 2027 Compliance Calendar for DSP Owners
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 This page puts the main 2027 filing and notice dates for a U.S. Amazon Delivery Service Partner (DSP) in one place. It assumes a calendar-year business with W-2 drivers.

@@ -1,5 +1,7 @@
 # Florida DSP Compliance Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Florida offers a relatively business-friendly regulatory environment, similar to Texas. With no state income tax and minimal state-specific employment regulations, Florida is an attractive market for DSP operations. However, there are still important requirements to understand.

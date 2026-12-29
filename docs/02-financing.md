@@ -1,10 +1,12 @@
 # Financing & Capital Requirements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Understanding the financial requirements and securing adequate capital is crucial for an Amazon Delivery Service Partner (DSP). This chapter covers startup costs, financing options, capital requirements, and financial planning.
 
-> **How to read the numbers.** Amazon does not publish its route rates or lease rates. Every cost, rate, and margin below without a source link is the author's **illustrative estimate**. Replace each one with a quote, your rate card, or your own market data before you borrow or sign.
+> **How to read the numbers.** Amazon does not publish its route rates or lease rates. Every cost, rate, and margin below without a source link is this playbook's **illustrative estimate**. Replace each one with a quote, your rate card, or your own market data before you borrow or sign.
 
 ## Table of Contents
 
@@ -574,7 +576,7 @@ A $25 change in revenue per route or a $2 change in the wage can erase the profi
 
 ### Profitability Targets
 
-**Planning Targets (author's estimates, not industry data):**
+**Planning Targets (this playbook's estimates, not industry data):**
 
 | Metric | Planning figure |
 |--------|--------|

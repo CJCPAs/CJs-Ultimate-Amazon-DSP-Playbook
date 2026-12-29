@@ -1,5 +1,7 @@
 # Safety & Compliance
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Safety is non-negotiable. It protects your drivers, customers, public, and business. This chapter covers building a safety culture, compliance requirements, training programs, and incident management. Legal summaries are current to December 2026; confirm how they apply to your vans and state with counsel.

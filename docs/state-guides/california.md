@@ -1,5 +1,7 @@
 # California DSP Compliance Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 California has some of the most complex employment laws in the United States. Operating a DSP in California requires careful attention to state-specific requirements that go far beyond federal standards. **Non-compliance can result in significant penalties, lawsuits, and even business closure.**

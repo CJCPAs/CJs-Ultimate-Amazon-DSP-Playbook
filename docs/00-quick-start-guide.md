@@ -1,10 +1,12 @@
 # Quick Start Survival Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## The Essential Playbook for Your First 90 Days
 
 **Read this first.** This guide condenses the playbook into the critical information a new Amazon Delivery Service Partner (DSP) needs to survive the first 90 days.
 
-> **About the numbers.** Amazon does not publish DSP pay rates or scorecard cut-offs. Unless a figure in this guide has a source link, it is the author's planning estimate, not an Amazon term. Your DSP agreement and DSP portal control.
+> **About the numbers.** Amazon does not publish DSP pay rates or scorecard cut-offs. Unless a figure in this guide has a source link, it is this playbook's planning estimate, not an Amazon term. Your DSP agreement and DSP portal control.
 
 ---
 
@@ -35,7 +37,7 @@ Most DSPs have a single customer. Amazon controls your routes, your pay rates, a
 
 | What Amazon Publishes | What This Playbook Suggests |
 |------------------|----------------------|
-| Startup costs "as low as" $10,000, assuming about 5 vans and Amazon-negotiated deals ([brochure](https://m.media-amazon.com/images/G/01/DSP2022/assets/desktop/DSP_US_Brochure.pdf)). Separately, applicants must show $30,000 in liquid assets ([Amazon](https://business.amazon.com/en/blog/amazon-delivery-service-partner-program)) | $75,000 - $150,000 of accessible capital for a 5-10 van start (author's estimate, not an Amazon figure) |
+| Startup costs "as low as" $10,000, assuming about 5 vans and Amazon-negotiated deals ([brochure](https://m.media-amazon.com/images/G/01/DSP2022/assets/desktop/DSP_US_Brochure.pdf)). Separately, applicants must show $30,000 in liquid assets ([Amazon](https://business.amazon.com/en/blog/amazon-delivery-service-partner-program)) | $75,000 - $150,000 of accessible capital for a 5-10 van start (this playbook's estimate, not an Amazon figure) |
 
 **Why the gap?**
 - Insurance down payment: roughly $10,000-$25,000 for 10 vans (estimate)

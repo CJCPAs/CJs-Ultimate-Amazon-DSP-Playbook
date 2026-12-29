@@ -1,8 +1,10 @@
 # Payroll & Benefits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Payroll is your largest expense (roughly 60-65% of revenue in this playbook's illustrative model) and must be managed precisely. This chapter covers payroll setup, processing, benefits administration, and cost optimization. Prices and rates are as of December 2026 where a source is linked; everything else is the author's estimate to be replaced by a quote.
+Payroll is your largest expense (roughly 60-65% of revenue in this playbook's illustrative model) and must be managed precisely. This chapter covers payroll setup, processing, benefits administration, and cost optimization. Prices and rates are as of December 2026 where a source is linked; everything else is this playbook's estimate to be replaced by a quote.
 
 ## Table of Contents
 

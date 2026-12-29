@@ -1,5 +1,7 @@
 # Scorecard Mastery & Metrics
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Your scorecard is the main way Amazon measures you as a Delivery Service Partner (DSP). It affects route allocation, incentive pay, growth opportunities, and your standing under the agreement. This chapter covers the main metric areas and practical ways to improve them.

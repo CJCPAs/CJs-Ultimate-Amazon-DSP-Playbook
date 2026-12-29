@@ -1,5 +1,7 @@
 # Texas DSP Compliance Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Texas is known for its business-friendly environment and minimal state employment regulations. Operating a DSP in Texas is generally simpler than in states like California or New York. However, there are still important requirements to understand.

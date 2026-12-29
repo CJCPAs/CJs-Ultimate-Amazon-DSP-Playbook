@@ -1,5 +1,7 @@
 # Insurance & Risk Management
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Insurance is your safety net and one of your largest expenses. Inadequate coverage can bankrupt your business. This chapter covers required insurance, optional coverage, risk mitigation, and claims management.

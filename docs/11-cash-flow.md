@@ -1,5 +1,7 @@
 # Cash Flow Management
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Cash flow, not just profit, determines if you can make payroll. This chapter covers settlement timing, building reserves, handling seasonal fluctuations, and avoiding cash crunches. Examples use the illustrative model in [Chapter 2](./02-financing.md#break-even-analysis) ($450 per route, $24/hour). They are not Amazon terms.

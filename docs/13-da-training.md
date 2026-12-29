@@ -1,8 +1,10 @@
 # DA Training & Development
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Good training helps new hires become productive, safe drivers sooner. This chapter covers new-hire training, skill development, career paths, and continuous learning. Schedules, pace targets, and costs are the author's suggestions, not Amazon standards. Amazon sets its own onboarding and training requirements for delivery associates; complete those first.
+Good training helps new hires become productive, safe drivers sooner. This chapter covers new-hire training, skill development, career paths, and continuous learning. Schedules, pace targets, and costs are this playbook's suggestions, not Amazon standards. Amazon sets its own onboarding and training requirements for delivery associates; complete those first.
 
 **All required training is paid time.** Classroom hours, online modules, ride-alongs, and required meetings count as hours worked and toward overtime ([DOL Fact Sheet 22](https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked)). Do not deduct training costs from pay or require repayment without checking state law.
 
@@ -35,7 +37,7 @@ Good training helps new hires become productive, safe drivers sooner. This chapt
 - Stronger culture
 - Competitive advantage
 
-**The Economics (author's estimates):**
+**The Economics (this playbook's estimates):**
 - Training cost: $1,500-$3,000 per driver
 - One preventable accident can cost far more than that, before any injury claim
 - Compare your own accident, turnover, and rework costs before and after a change. This playbook found no reliable DSP return-on-investment figure

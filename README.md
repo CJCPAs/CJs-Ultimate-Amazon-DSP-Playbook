@@ -4,7 +4,7 @@
 
 > ## ⚠️ IMPORTANT: Please Read Before Using This Resource
 >
-> **This guide is for informational and educational purposes only and does not constitute professional legal, financial, HR, tax, or business advice.** The information may not be complete or current, and Amazon DSP program requirements change frequently. Always consult with qualified attorneys, CPAs, HR professionals, insurance agents, and other appropriate professionals before making decisions about your specific situation. See the [full disclaimer](#%EF%B8%8F-important-disclaimer) below.
+> **This guide is for informational and educational purposes only and does not constitute professional legal, financial, HR, tax, or business advice.** The information may not be complete or current, and Amazon DSP program requirements change frequently. It was written with AI assistance, is provided "as is," makes no promise about earnings, and is not affiliated with Amazon. Always consult with qualified attorneys, CPAs, HR professionals, insurance agents, and other appropriate professionals before making decisions about your specific situation. See the [full disclaimer](#%EF%B8%8F-important-disclaimer) below.
 
 ---
 
@@ -14,7 +14,7 @@
 
 ### 🌐 Open Source & Community-Driven
 
-A community-driven operational guide for Amazon DSP owners — covering business formation, scorecard mastery, HR compliance, fleet management, and everything in between with practical, real-world guidance.
+An operational guide for Amazon DSP owners — covering business formation, scorecard mastery, HR compliance, fleet management, and more. It was compiled from public sources with AI assistance. It is not based on interviews with DSP owners.
 
 **We believe accessible business knowledge benefits everyone.** This is an open source project and we welcome contributions, corrections, and improvements from the community. No single resource can cover every situation or replace professional judgment—but together, we can make this reference better for everyone.
 
@@ -34,6 +34,7 @@ Welcome to a free resource for Amazon Delivery Service Partner (DSP) owners. Thi
 ## What Changed in December 2026
 
 - Every chapter, state guide and template was reviewed. Scorecard cut-offs, tier bonuses and other Amazon figures with no source were removed, and planning figures are labelled as estimates
+- The "success stories" page was removed. The stories were AI-generated, not real, and are replaced by [fictional practice scenarios](./case-studies/README.md) with worked numbers
 - Wage, tax, benefit and retirement figures updated for 2026 and 2027, with source links
 - New: [financial projection spreadsheet](./templates/financial-projection-template.xlsx), [Before You Sign worksheet](./templates/pre-launch/01-before-you-sign-worksheet.md) and [2027 compliance calendar](./docs/compliance-calendar-2027.md)
 
@@ -97,7 +98,7 @@ Welcome to a free resource for Amazon Delivery Service Partner (DSP) owners. Thi
 - [Glossary & Terminology](./docs/glossary.md)
 - [KPI Benchmarks](./docs/kpi-benchmarks.md)
 - [Templates & Checklists](./templates/README.md)
-- [Case Studies](./case-studies/README.md) - illustrative scenarios, not verified results
+- [Practice Scenarios](./case-studies/README.md) - fictional, with worked numbers
 - [Changelog](./CHANGELOG.md)
 
 ---
@@ -274,7 +275,7 @@ This is a community resource. We welcome contributions from DSP owners, operator
 
 **Ways to Contribute:**
 - Share templates and tools
-- Submit case studies
+- Share a real, documented experience ([rules](CONTRIBUTING.md#case-studies))
 - Add state-specific guides
 - Correct errors or outdated information
 - Improve documentation
@@ -306,7 +307,7 @@ Before implementing any practices described in this guide, you should consult wi
 - Other appropriate professionals for your specific situation
 
 #### Accuracy Not Guaranteed
-While every effort has been made to ensure accuracy, Amazon DSP program requirements, employment laws, tax regulations, and insurance requirements change frequently. The author(s) and contributors make no guarantees that the information is current, complete, or error-free. Amazon's official DSP documentation and your DSP agreement are the authoritative sources for program requirements—this guide cannot replace those sources or professional judgment.
+Amazon DSP program requirements, employment laws, tax regulations, and insurance requirements change frequently. The author(s) and contributors make no guarantees that the information is current, complete, or error-free. Amazon's official DSP documentation and your DSP agreement are the authoritative sources for program requirements—this guide cannot replace those sources or professional judgment.
 
 #### Jurisdictional Variations
 Requirements may vary significantly based on:
@@ -322,11 +323,28 @@ Requirements may vary significantly based on:
 #### Amazon Program Changes
 The Amazon DSP program evolves continuously. Scorecard metrics, bonus structures, route allocation policies, and contractual terms change without notice. Always verify current requirements directly with Amazon. This guide reflects general practices and may not reflect your specific DSP agreement or current Amazon policies.
 
-#### Open Source Disclaimer
-This is a community-driven, open source project. While we welcome contributions and strive for accuracy, content is provided by various contributors and may contain errors or become outdated. Always verify critical information with authoritative sources and qualified professionals.
+#### Open Source and AI-Assisted Content
+This is an open project that accepts contributions. Most of it was written and edited with the help of artificial intelligence (AI), using public information. It was not written by Amazon or checked against an actual DSP agreement or portal. AI can produce statements that sound right and are wrong. Do not assume a licensed professional or a DSP owner has checked every statement.
 
-#### No Liability
-The authors, contributors, and maintainers of this repository shall not be liable for any errors, omissions, or any losses, injuries, or damages arising from the use of this information. Use of this guide is at your own risk.
+#### No Earnings Claims
+Nothing here promises or predicts what a DSP earns, how a scorecard will move, or whether Amazon will accept an application. Figures without a source link are planning estimates. The [practice scenarios](./case-studies/README.md) are invented and are not testimonials.
+
+#### No Professional Relationship
+Reading, downloading, or using this guide, opening an issue, or suggesting a change does not create a CPA-client, attorney-client, or any other professional relationship with the authors, contributors, or any firm associated with them. Replies to issues are general information too. Professional services are provided only under a signed engagement letter. That letter governs those services, and nothing here changes it.
+
+#### Not Affiliated with Amazon
+This is an independent resource. It is not affiliated with, endorsed by, or sponsored by Amazon. Amazon and other names are trademarks of their owners and are used only to identify the companies and products discussed.
+
+#### No Warranty
+This guide, including its templates, examples, formulas, and sample files, is provided **"AS IS" and "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND**, express or implied, including any implied warranty of merchantability, fitness for a particular purpose, accuracy, or non-infringement.
+
+#### Limitation of Liability
+**TO THE FULLEST EXTENT PERMITTED BY LAW, THE AUTHORS, CONTRIBUTORS, PUBLISHERS, AND ANY FIRM OR ORGANIZATION ASSOCIATED WITH THEM ARE NOT LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR ANY LOST PROFITS, LOST DATA, TAXES, PENALTIES, OR INTEREST, ARISING FROM THIS GUIDE OR ITS USE. THIS APPLIES WHATEVER THE LEGAL THEORY, INCLUDING NEGLIGENCE**, and even if they were told such damages were possible. Some places do not allow some of these limits, so part of this may not apply to you. If one part cannot be enforced, the rest still applies.
+
+#### Do Not Post Confidential Information
+Issues and pull requests can be read by others. Do not include confidential Amazon information, or anything that identifies a driver, customer, or claimant. Nothing you post here is confidential or privileged.
+
+**If you do not agree with this disclaimer, please do not use this guide.**
 
 ---
 
@@ -351,7 +369,7 @@ You should **always** consult with qualified professionals when:
 
 ## Acknowledgments
 
-Thank you to everyone who has contributed knowledge, corrections and time to this playbook. It is an independent resource and is not affiliated with or endorsed by Amazon.
+Thank you to everyone who has contributed knowledge, corrections and time to this playbook. This playbook is not affiliated with or endorsed by Amazon.
 
 ---
 

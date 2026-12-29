@@ -1,5 +1,7 @@
 # Amazon Relationship Management
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Your relationship with Amazon affects route allocation, expansion opportunities, support quality, and your business results. This chapter covers working well with Amazon station leadership and operations teams. Job titles, processes, and expansion rules vary by station and change over time. What follows is general guidance, not Amazon policy. **Your DSP agreement controls.**

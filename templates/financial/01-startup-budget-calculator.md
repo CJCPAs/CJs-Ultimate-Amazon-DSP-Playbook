@@ -190,3 +190,7 @@ Use this template to calculate your total startup costs and initial capital requ
 
 *Template Version: 1.0 | Last Updated: December 2026*
 *Customize all figures for your specific market and situation*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

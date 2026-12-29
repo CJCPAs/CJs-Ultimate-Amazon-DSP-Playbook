@@ -1,8 +1,10 @@
 # Cash Flow Management
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Cash flow—not profit—determines if you can make payroll. This chapter covers managing weekly settlement timing, building reserves, handling seasonal fluctuations, and avoiding cash crunches that kill profitable businesses.
+Cash flow, not just profit, determines if you can make payroll. This chapter covers settlement timing, building reserves, handling seasonal fluctuations, and avoiding cash crunches. Examples use the illustrative model in [Chapter 2](./02-financing.md#break-even-analysis) ($450 per route, $24/hour). They are not Amazon terms.
 
 ## Table of Contents
 
@@ -20,7 +22,7 @@ Cash flow—not profit—determines if you can make payroll. This chapter covers
 **You Can Be Profitable and Still Run Out of Cash:**
 - P&L shows profit on paper
 - But cash timing matters
-- Receivables, payables, inventory create gaps
+- Receivables, payables, loan principal, deposits, and annual premiums create gaps
 - Cash flow is survival
 
 **DSP Cash Flow Characteristics:**
@@ -32,14 +34,14 @@ Cash flow—not profit—determines if you can make payroll. This chapter covers
 
 ### The Cash Conversion Cycle
 
-**For DSPs:**
-1. **Work Performed:** Sunday (route completed)
-2. **Settlement Calculated:** Monday-Tuesday
-3. **Payment Received:** Thursday (typically)
-4. **Total Cycle:** 4 days (excellent vs. most businesses)
+**For DSPs (confirm each date in your agreement):**
+1. **Work Performed:** the settlement week
+2. **Settlement Calculated:** after the week closes
+3. **Payment Received:** settlements are reported to be weekly; the pay day and lag are in your agreement
+4. **New DSPs:** expect a longer wait for the first payment. This playbook assumes 2-3 weeks
 
 **Advantage:**
-- Very short cycle
+- Short cycle compared with 30-60 day billing
 - Weekly cash infusion
 - Easier to manage than monthly billing
 
@@ -52,22 +54,23 @@ Cash flow—not profit—determines if you can make payroll. This chapter covers
 
 ### Understanding Settlements
 
-**Amazon Settlement Components:**
-- Base route rates
-- Package bonuses
-- Performance bonuses
-- Fuel surcharges (when applicable)
-- Less: Deductions (damages, vehicle rental if applicable)
+**Settlement Components** (Amazon's brochure describes the first three: [source](https://m.media-amazon.com/images/G/01/DSP2/DSP_Brochure_English_Final.pdf)):
+- Fixed monthly payment per van
+- Route rate based on route length
+- Per-package rate
+- Performance incentive, if your current terms include one
+- Less: Deductions (for example vans, damages, or insurance, if your agreement allows them)
 - Net: Direct deposit to business account
 
-**Typical Timeline:**
+**Reconcile Every Settlement:** compare routes, packages, and deductions with your own records, and dispute errors before the deadline in your agreement.
+
+**Set Your Own Calendar:**
 ```
-Sunday: Week ends
-Monday: Amazon calculates settlement
-Tuesday: Final adjustments
-Wednesday: Settlement finalized
-Thursday: Direct deposit hits account
-Friday: Payday for staff
+Settlement week ends:      ________
+Statement available:       ________
+Dispute deadline:          ________
+Money in the bank:         ________
+Your payday:               ________ (leave at least one business day after the deposit)
 ```
 
 ### Week 1 Challenge (New DSPs)
@@ -75,29 +78,30 @@ Friday: Payday for staff
 **The Gap:**
 - Day 1: Start operations, incur expenses
 - Week 1: Pay drivers weekly
-- Week 2-3: First settlement arrives
-- **Problem: 2-3 weeks expenses before first revenue**
+- Around Week 3: First settlement arrives (assumption)
+- **Problem: 2-3 weeks of expenses before first revenue**
 
 **Solution:**
 - Must have working capital reserves
-- $40K-$60K minimum for this gap
+- Three weeks of payroll and fuel alone is about $71K-$74K for 10 routes a day at full volume; with insurance, recruiting, and other setup, about $104K or more (see [Chapter 2](./02-financing.md)). A slower ramp needs less
 - Plan ahead
 - Line of credit backup
 
 ### Managing Weekly Cash
 
-**Thursday: Settlement Day**
+**Settlement Day:**
 1. Verify settlement amount
 2. Transfer to appropriate accounts
 3. Pay vendors with immediate needs
-4. Ensure Friday payroll funds available
+4. Ensure payroll and payroll tax funds are available
 
-**Friday: Payday**
+**Payday:**
 1. Payroll processes
 2. Monitor for any issues
 3. Verify all deposits
+4. Confirm the payroll tax deposit was made or scheduled
 
-**Monday-Wednesday: Expense Management**
+**Rest of the Week: Expense Management**
 1. Pay bills due
 2. Monitor upcoming obligations
 3. Plan for next week
@@ -109,27 +113,31 @@ Friday: Payday for staff
 
 **Operating Reserve (Essential):**
 - Purpose: 1-2 months operating expenses
-- Target: $85K-$170K (for 10-vehicle DSP)
+- Target: $117K-$308K (1-2 months, for 10 vehicles running every day)
 - Use: Bridge gaps, emergencies, slow periods
-- Keep: High-yield savings account
+- Keep: Insured savings account (check FDIC or NCUA limits)
 
 **Tax Reserve (Critical):**
-- Purpose: Quarterly tax payments
-- Target: 25-30% of profit
+- Purpose: Quarterly income tax payments
+- Target: 25-30% of **profit** (your CPA should set the rate)
 - Use: Estimated taxes, year-end taxes
 - Keep: Separate savings account
-- Transfer: 25% of each settlement
+- Transfer: monthly, after you know the month's profit. Never a percentage of gross settlements
+
+**Payroll Tax Account (Not a Reserve):**
+- Move withheld and employer payroll taxes here every payday
+- Withheld tax is held in trust for the government. Using it for anything else can make you **personally** liable
 
 **Peak Preparation Reserve:**
 - Purpose: Peak season ramp-up costs
-- Target: $100K-$150K
-- Build: Throughout the year
-- Use: Vehicle deposits, extra payroll, inventory
-- Timing: Start building January
+- Target: depends on added routes; the 20-to-30-route example in [Chapter 12](./12-peak-season.md) needs about $112K before extra revenue arrives
+- Build: Throughout the year, with a credit line as backup
+- Use: Vehicle deposits, extra payroll, recruiting
+- Timing: Start building after the slow season
 
 **Growth/CapEx Reserve:**
 - Purpose: Future investments
-- Target: 10% of revenue annually
+- Target: a share of what remains after taxes and the operating reserve (10% of revenue is more than most DSPs earn)
 - Use: Vehicle replacement, expansion, improvements
 - Build: Monthly contributions
 
@@ -141,23 +149,22 @@ Friday: Payday for staff
 
 ### Building Reserve Strategy
 
-**Automatic Transfers (Weekly):**
+**Order of Transfers (20 routes a day, illustrative week):**
 ```
-Settlement: $100,000
-
-Automatic Transfers:
-→ Tax Reserve (25%): $25,000
-→ Operating Reserve (10%): $10,000
-→ Peak Prep (5%): $5,000
-→ Growth Reserve (5%): $5,000
-
-Remaining in Operating Account: $55,000
-Used for: Weekly expenses
+Settlement: 140 route-days × $450            $63,000
+Payroll and payroll tax (drivers, dispatch)  -39,816
+Fuel                                          -7,350
+Maintenance and supplies                      -2,100
+Weekly share of vans, insurance, office       -9,577
+                                             -------
+Left before owner pay and income tax          $4,157
 ```
+
+About $4,200 a week is all there is to divide among owner pay, income tax, and reserves. A plan that sends 40-45% of each settlement to reserves cannot work at these margins. Example split of the $4,157: 30% income tax, 40% operating reserve, 30% owner pay or debt.
 
 **First Year Schedule:**
 - Months 1-3: Build operating reserve
-- Months 4-9: Build tax and peak reserves
+- Months 4-9: Continue operating reserve; add income tax and peak reserves as profit allows
 - Months 10-12: Peak season (use reserves)
 - Year 2+: Maintain reserves, build growth fund
 
@@ -166,11 +173,11 @@ Used for: Weekly expenses
 ### High Season (Nov-Dec)
 
 **Cash Characteristics:**
-- 150-300% normal revenue
+- Higher revenue; the amount depends on the routes Amazon assigns you
 - High expenses (overtime, seasonal staff, vehicles)
 - Large cash inflows
 - Large cash outflows
-- Net positive but must manage
+- Not automatically profitable: overtime, premiums, and seasonal costs can exceed the added revenue
 
 **Strategy:**
 1. **Build reserves before peak** (Sept-Oct)
@@ -186,29 +193,35 @@ Used for: Weekly expenses
 - Crisis mode
 
 **Smart Approach:**
-- Bank 50%+ of peak profits
+- Bank at least half of any peak profit
 - Fund slow season with peak earnings
 - Think annual, not monthly
 
 ### Low Season (Jan-Feb)
 
 **Cash Characteristics:**
-- 70-85% of normal revenue
+- Lower revenue (plan for 20-30% fewer routes until Amazon gives you a forecast)
 - Fixed costs remain
 - Potential unprofitability
 - Need reserves to bridge
 
 **Strategy:**
 1. **Use peak profits** to cover shortfall
-2. **Reduce variable costs** (fewer vehicles, right-size staff)
-3. **Delay non-essential spending**
-4. **Monitor daily** (not weekly)
+2. **Reduce variable costs** (return rental vans, right-size staff)
+3. **Delay non-essential spending** (never safety repairs, insurance, or payroll taxes)
+4. **Monitor daily**
 5. **Communicate with team** (set expectations)
 
-**Budget:**
-- Project 2-3 months lower revenue
-- Reserve: $40K-$80K needed
-- Source: Peak season profits
+**Budget (Chapter 2 model, per month):**
+
+| | 10 vans | 20 vans |
+|---|---|---|
+| Normal volume | $4,550 | $17,225 |
+| 20% fewer routes | -$2,560 | $3,005 |
+| 30% fewer routes | -$6,115 | -$4,105 |
+
+- These assume you cut driver hours exactly in step with routes, which is hard to do
+- Reserve: at least one month of fixed costs ($31,000 or $53,875 in the model) on top of your operating reserve
 
 ### Steady Season (Mar-Oct)
 
@@ -241,32 +254,34 @@ Used for: Weekly expenses
 4. Calculate ending weekly balance
 5. Identify low points (danger zones)
 
-**Example (simplified):**
-```
-Week 1:
-  Starting cash: $50,000
-  + Settlement: $100,000
-  - Payroll: -$45,000
-  - Vehicles: -$30,000
-  - Fuel: -$15,000
-  - Other: -$5,000
-  = Ending cash: $55,000
+The [projection spreadsheet](../templates/financial-projection-template.xlsx) has a 13-week launch tab you can adapt.
 
-Week 2:
-  Starting cash: $55,000
-  + Settlement: $100,000
-  ...
+**Example (20 routes a day, illustrative):**
 ```
+                         Week 1     Week 2     Week 3
+Starting cash           $50,000    $38,734    $39,968
++ Settlement             63,000     63,000     63,000
+- Driver payroll        -36,960    -36,960    -36,960
+- Dispatch payroll       -2,856     -2,856     -2,856
+- Fuel                   -7,350     -7,350     -7,350
+- Maintenance/supplies   -2,100     -2,100     -2,100
+- Van leases            -25,000          0          0
+- Insurance                   0    -12,500          0
+- Office and other            0          0     -4,000
+= Ending cash           $38,734    $39,968    $49,702
+```
+
+Week 1 is negative even though the month is profitable, because all van leases fall due at once. That is what the forecast is for. Ask vendors to spread due dates.
 
 **Red Flags:**
-- Any week ending below $20K
+- Any week ending below one full payroll with taxes (about $40K in this example)
 - Trending downward
 - Major expense ahead without cash
 - Seasonal dip approaching
 
 **Actions When Red Flag:**
 1. Delay non-essential spending
-2. Accelerate collections if any
+2. Recheck settlements for underpayments
 3. Arrange line of credit access
 4. Reduce variable costs
 5. Communicate with team
@@ -288,17 +303,17 @@ Week 2:
 
 **Cash Runway:**
 - Current cash ÷ Monthly burn rate
-- How many months can you survive without revenue?
+- How many months can you survive at the current rate of loss? For a no-revenue test, divide by monthly expenses instead
 - Target: 2-3 months minimum
 
 **Operating Cash Flow Margin:**
 - Operating cash flow ÷ Revenue
 - Percentage of revenue that becomes cash
-- Target: 10-15%
+- Target: positive every quarter; expect low to mid single digits at typical DSP margins
 
 **Days Cash on Hand:**
 - Cash ÷ (Annual expenses ÷ 365)
-- Target: 45-90 days
+- Target: 30 days, building toward 60
 
 ## Crisis Prevention
 
@@ -318,23 +333,24 @@ Week 2:
 - Vendor calls demanding payment
 - Maxed credit lines
 - Using personal funds for business
-- Missing tax payments
+- Missing tax payments (get professional help the same week)
 
 ### Emergency Actions
 
 **If Cash Crunch Imminent:**
 
 **Immediate (This Week):**
-1. **Prioritize payroll** (must pay employees)
+1. **Pay wages and payroll taxes first.** Late wages break state law. Unpaid withheld taxes can become your personal debt. Never "borrow" payroll taxes
 2. **Communicate with vendors** (negotiate extensions)
 3. **Delay non-essentials** (training, equipment, etc.)
 4. **Draw on line of credit** (if available)
-5. **Owner loan** (document properly)
+5. **Owner loan** (document properly, and only if the business can recover)
+6. **Call your CPA and attorney.** Avoid merchant cash advances; their daily debits often make a shortage worse
 
 **Short-Term (This Month):**
 1. **Analyze root cause** (why did this happen?)
 2. **Create recovery plan**
-3. **Accelerate revenue** (ask Amazon for more routes)
+3. **Look at revenue** (ask Amazon about route availability; do not count on it, and add routes only if each one earns a contribution)
 4. **Reduce expenses** (cut variable costs)
 5. **Improve collections** (ensure settlement accuracy)
 
@@ -387,10 +403,9 @@ Week 2:
 - Multiple accounts easy to manage
 
 **Recommendations:**
-- Major banks: Chase, Bank of America, Wells Fargo
-- Regional banks: Often better service
-- Credit unions: Lower fees, more flexible
-- Online banks: Higher interest but less services
+- Major banks, regional banks, credit unions, and online banks all work; compare fees and lending
+- Ask how quickly settlements post and what the daily ACH limits are
+- Keep a second bank relationship in case an account is frozen
 
 ### Multiple Accounts Strategy
 
@@ -425,14 +440,14 @@ Week 2:
 - Personal guarantee likely
 
 **Terms:**
-- Interest rate: 8-15% typically
+- Interest rate: usually variable, Prime plus a margin; get written quotes
 - Draw as needed, pay interest only
 - Revolving (pay down, borrow again)
 - Annual renewal
 
 **Use:**
 - Bridge timing gaps
-- Emergency reserves
+- Emergency backup
 - Growth funding (short-term)
 - Peak season buffer
 
@@ -447,11 +462,11 @@ Week 2:
 
 ✅ **13-Week Forecast:** Always know cash position 90 days out
 
-✅ **Build Reserves:** 2-3 months operating expenses minimum
+✅ **Build Reserves:** At least 1 month of operating expenses, building to 2-3
 
-✅ **Tax Reserve:** 25% of every settlement automatically
+✅ **Tax Money Is Not Your Money:** Payroll taxes move every payday; income tax is a percentage of profit, not of settlements
 
-✅ **Seasonal Planning:** Peak profits fund slow season
+✅ **Seasonal Planning:** Save any peak profit for the slow season
 
 ✅ **Line of Credit:** Establish before you need it
 
@@ -466,7 +481,7 @@ Master cash flow, then prepare for peak:
 1. Move to [Chapter 12: Peak Season Operations](./12-peak-season.md)
 2. Create 13-week cash flow forecast
 3. Set up reserve accounts
-4. Establish automatic transfers
+4. Schedule payroll tax and reserve transfers
 5. Apply for line of credit
 
 ---

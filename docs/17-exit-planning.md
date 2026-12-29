@@ -1,8 +1,14 @@
 # Exit Planning
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
 Whether you plan to sell in 5 years or 25, building a business that can operate without you maximizes value and creates options. This chapter covers business valuation, preparing for sale, finding buyers, and executing a successful exit.
+
+> **Read this first.** You are not selling a freely transferable contract. A sale or transfer needs Amazon's approval, and DSP owners have [few contractual transfer rights](https://deft-us.com/built-to-last-built-to-sell-the-case-for-a-fairer-dsp-exit/) (trade-group source). If Amazon declines, the business may be worth little more than its assets. Have an attorney read your agreement before you plan around any price below. Unless a source is linked, the multiples, fees and timelines here are planning estimates.
+
+*Last updated: December 2026*
 
 ## Table of Contents
 
@@ -56,11 +62,11 @@ Whether you plan to sell in 5 years or 25, building a business that can operate 
 
 **EBITDA:**
 - Earnings Before Interest, Taxes, Depreciation, Amortization
-- Essentially: Operating profit
+- Roughly operating profit before depreciation and amortization
 - Shows true operating performance
 - Standard measure for business sales
 
-**Calculation Example:**
+**Calculation Example (illustrative numbers):**
 ```
 Revenue:                $2,000,000
 Cost of Goods Sold:    -$1,400,000
@@ -75,17 +81,19 @@ EBITDA:                $  250,000
 ```
 
 **Multiple Range for DSPs:**
-- Small (1 territory, new): 2-3X EBITDA
-- Medium (2-3 territories, established): 3-4X EBITDA
-- Large (4+ territories, excellent): 4-5X EBITDA
-- Premium operations: 5-6X EBITDA
+- We found no published data on completed DSP sales. Treat any multiple as an opinion.
+- One [broker estimate](https://www.ctacquisitions.com/how-to-sell-a-last-mile-delivery-business/) puts a business that is only an Amazon DSP at about 3X-4X EBITDA, below delivery companies with several customers. This is a broker's marketing page, not sale data.
+- For your own planning, use a cautious 2X-4X and also model a sale of assets only.
 
 **Value Calculation:**
 ```
 EBITDA: $250,000
-Multiple: 4X
-Business Value: $1,000,000
+At 2X: $  500,000
+At 3X: $  750,000
+At 4X: $1,000,000
 ```
+
+This is before debt payoff, working-capital adjustments, professional fees and tax.
 
 ### Factors Affecting Valuation
 
@@ -129,25 +137,27 @@ Reported EBITDA:       $200,000
 Adjusted EBITDA:       $275,000
 ```
 
-**Adjusted EBITDA × Multiple = Sale Price**
+**Adjusted EBITDA × Multiple = starting point for price negotiation**
+
+Buyers will test every add-back. Personal expenses run through the business are also a tax problem, not only a valuation adjustment; fix them with your CPA before going to market.
 
 ### Asset vs. Stock Sale
 
 **Asset Sale (More Common):**
-- Buyer purchases assets (vehicles, contracts, etc.)
-- Doesn't assume liabilities
+- Buyer purchases assets (vehicles, equipment, and contracts only where the other party consents)
+- Buyer usually takes only the liabilities it agrees to, but successor liability for wages, taxes or claims can still follow the business in some states
 - Seller retains entity
 - More favorable to buyer
 
 **Stock Sale:**
 - Buyer purchases ownership of entity
-- Assumes all liabilities
-- Simpler legally
+- Company keeps all its liabilities, known and unknown, so the buyer inherits them
+- Contracts and leases stay in the same entity, but change-of-control clauses may still require consent
 - Less common for DSPs
 
 **Tax Implications:**
-- Asset sale: Ordinary income rates on some portions
-- Stock sale: Capital gains treatment
+- Asset sale: price is allocated across assets; depreciation recapture on vehicles and equipment is taxed as ordinary income, goodwill generally as capital gain. A C corporation can face two layers of tax
+- Stock sale: generally capital gain to the seller
 - Consult tax advisor
 - Significant financial impact
 
@@ -221,7 +231,7 @@ Adjusted EBITDA:       $275,000
 - Tax compliance
 
 **Performance:**
-- Consistent profitability (12%+ net margin)
+- Consistent profitability at or above your plan
 - 3-year trend showing stability or growth
 - Strong cash flow
 - No funny business
@@ -237,8 +247,8 @@ Adjusted EBITDA:       $275,000
 ### Operational Excellence
 
 **Scorecard:**
-- Fantastic Plus consistently
-- 12+ months minimum
+- Consistent top-tier scorecards
+- 12+ months of strong results (Fantastic or better)
 - Demonstrable systems to maintain
 
 **Infrastructure:**
@@ -250,7 +260,7 @@ Adjusted EBITDA:       $275,000
 **Relationships:**
 - Strong Amazon partnership
 - Good vendor relationships
-- Transferable contracts
+- Contracts and leases reviewed for assignment and change-of-control terms
 - Positive reputation
 
 **Human Capital:**
@@ -273,9 +283,8 @@ Adjusted EBITDA:       $275,000
 **Example:**
 - Currently: 20 routes
 - Station capacity: 40 routes
-- You're at 50% of potential
-- Buyer sees 2X opportunity
-- Willing to pay premium
+- Buyer may see room to grow
+- But Amazon decides route allocation, so do not promise it, and expect buyers to discount it
 
 ## Exit Options
 
@@ -288,7 +297,7 @@ Adjusted EBITDA:       $275,000
 - High net worth individual
 
 **Advantages:**
-- Highest value typically
+- Often the highest value
 - Clean exit
 - Buyer has experience
 - Faster process
@@ -326,6 +335,7 @@ Adjusted EBITDA:       $275,000
 - Earnout based on performance
 - 3-5 year payment terms
 - Personal guarantee
+- Still needs Amazon's approval of the new owner
 
 ### Option 3: Earn-Out to Partner
 
@@ -334,6 +344,7 @@ Adjusted EBITDA:       $275,000
 - They invest and work in business
 - Gradually increase ownership
 - You gradually exit
+- Each change in ownership may need Amazon's approval; check before signing
 
 **Example Timeline:**
 - Year 1: Sell 25% for $250K
@@ -362,7 +373,7 @@ Adjusted EBITDA:       $275,000
 - Professional management
 
 **Advantages:**
-- Highest valuations often
+- Can pay more for scale
 - Professional process
 - Access to capital for growth
 - May retain some ownership
@@ -385,20 +396,9 @@ Adjusted EBITDA:       $275,000
 ### Option 5: Amazon Buyout
 
 **Reality:**
-- Amazon occasionally buys DSP contracts
-- Rare and unpredictable
-- On Amazon's terms and timing
-- Not something to plan on
-
-**When It Happens:**
-- Amazon wants to consolidate stations
-- Specific strategic reasons
-- Market restructuring
-
-**Your Role:**
-- Be aware it's possible
-- If approached, negotiate well
-- Don't count on it
+- We found no public source showing that Amazon buys out DSP businesses
+- Do not plan on it
+- If Amazon ever offers a payment to end or change your contract, have an attorney review it, including any release of claims, before you sign
 
 ### Option 6: Wind Down/Close
 
@@ -409,10 +409,12 @@ Adjusted EBITDA:       $275,000
 - Performance challenges
 
 **Process:**
-- Notify Amazon (60-90 days typically)
+- Give Amazon the notice your agreement requires (check the clause; do not assume a number of days)
 - Wind down operations
 - Return vehicles
-- Lay off staff appropriately
+- Follow layoff-notice law. The federal [WARN Act](https://www.dol.gov/agencies/eta/layoffs/warn) generally requires 60 days' notice from employers with 100+ employees; some states, including California and New York, have lower thresholds
+- Pay final wages and accrued leave on your state's deadline
+- File final payroll tax returns; unpaid payroll taxes can become your personal debt
 - Settle all obligations
 
 **Value:**
@@ -459,13 +461,12 @@ Adjusted EBITDA:       $275,000
 - Access to buyer network
 - Handle marketing and vetting
 - Negotiate on your behalf
-- Cost: 10-15% of sale price
+- Cost: often 10-15% of sale price for small businesses (estimate; negotiable)
 
 **When to Use:**
-- Most sales benefit from broker
-- Worth the commission
+- When you lack a buyer or have not sold a business before
+- Ask for closed deals involving Amazon DSPs, not general listings
 - Professional process
-- Better outcomes usually
 
 **DIY Approaches:**
 - Other DSP owners (network)
@@ -477,7 +478,8 @@ Adjusted EBITDA:       $275,000
 - Non-disclosure agreements
 - Limited information initially
 - Protect until serious buyer
-- Avoid staff/Amazon finding out prematurely
+- Control when staff learn of it
+- Read your Amazon agreement's confidentiality, notice and change-of-ownership terms before you share data or sign a letter of intent. Hiding a planned transfer from Amazon can put the contract at risk
 
 ### Due Diligence
 
@@ -585,8 +587,8 @@ Adjusted EBITDA:       $275,000
 - Cost: 1% of assets typically
 
 **Total Professional Costs:**
-- 15-20% of sale price typically
-- Worth every penny for proper exit
+- On a $1M sale, the broker, attorney and CPA ranges above add up to about 12%-22% of the price
+- Get written fee quotes before you start
 
 ## After the Exit
 
@@ -613,7 +615,7 @@ Adjusted EBITDA:       $275,000
 ### Financial Management
 
 **Sale Proceeds:**
-- Set aside taxes immediately (30-40%)
+- Set aside money for taxes immediately (30-40% is a cautious placeholder until your CPA runs the numbers)
 - Pay off debts
 - Establish reserves
 - Invest remainder wisely
@@ -650,11 +652,11 @@ Adjusted EBITDA:       $275,000
 
 ✅ **Financial Excellence:** Clean books and consistent profitability
 
-✅ **4X EBITDA:** Typical valuation multiple for established DSPs
+✅ **Price Is Uncertain:** No published DSP sale data; plan on a range and on Amazon's approval
 
-✅ **Professional Help:** Broker, attorney, accountant worth the cost
+✅ **Professional Help:** Bring in an attorney and CPA early; use a broker if you need a buyer
 
-✅ **6-12 Months:** Typical preparation and sale timeline
+✅ **Allow 12-24 Months:** 6-12 months to prepare, then often 6-12 months to find a buyer and close (estimate)
 
 ✅ **Multiple Options:** Strategic sale, management buyout, PE, etc.
 

@@ -113,7 +113,7 @@
 |--------|--------|---------------|
 | On-track drivers | ___ of ___ | |
 | Behind schedule | ___ | Names: |
-| Break compliance | ___ | |
+| Meal/rest breaks taken and recorded | ___ of ___ | Late or missed: |
 | Safety events | ___ | Details: |
 | Rescue deployed | [ ] Yes [ ] No | To: |
 
@@ -170,6 +170,7 @@
 | [ ] End-of-day vehicle inspections | | |
 | [ ] Fuel cards collected (if applicable) | | |
 | [ ] Keys secured | | |
+| [ ] All drivers clocked out; meal breaks recorded | | |
 
 ### Daily Performance Summary
 
@@ -177,12 +178,14 @@
 |--------|-------|--------|--------|
 | Routes completed | ___ / ___ | 100% | |
 | Packages delivered | | | |
-| On-time delivery rate | % | >98% | |
-| POD compliance | % | >99.5% | |
+| On-time delivery rate | % | Portal | |
+| POD compliance | % | Portal | |
 | Safety events | | 0 | |
 | Customer escalations | | 0 | |
-| Rescues performed | | <10% | |
+| Rescues performed | | <10% of routes | |
 | RTS packages | | <1% | |
+
+*"Portal" = use the current target in your DSP portal.*
 
 ### Driver Issues to Address
 
@@ -259,5 +262,9 @@
 
 ---
 
-*Template Version: 1.0*
-*Complete daily and file for 90 days*
+*Template Version: 1.0 | Last Updated: December 2026*
+*Complete daily and file for at least 90 days; keep any page used to support pay, discipline or an accident file much longer*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

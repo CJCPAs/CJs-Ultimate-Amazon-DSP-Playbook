@@ -1,8 +1,10 @@
 # Safety & Compliance
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Safety is non-negotiable. It protects your drivers, customers, public, and business. This chapter covers building a safety culture, compliance requirements, training programs, and incident management.
+Safety is non-negotiable. It protects your drivers, customers, public, and business. This chapter covers building a safety culture, compliance requirements, training programs, and incident management. Legal summaries are current to December 2026; confirm how they apply to your vans and state with counsel.
 
 ## Table of Contents
 
@@ -31,17 +33,17 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 - Contract termination risk
 - Reputation damage
 
-**The Math:**
-- One serious accident: $50K-$500K+ cost
-- Prevention cost: $5K-$20K annually
-- ROI on safety: 10X-100X
+**The Math (estimates):**
+- One serious accident can cost $50K-$500K+; injury verdicts can be far higher
+- A prevention program for a small fleet may cost $5K-$20K annually
+- One avoided serious accident can pay for years of prevention
 
 ### Building Safety Culture
 
 **Leadership Commitment:**
 - Owner/management must lead by example
 - Safety over speed always
-- Zero tolerance for serious violations
+- Firm, consistent response to serious violations
 - Resources dedicated to safety
 - Visible prioritization
 
@@ -65,56 +67,63 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 
 ### Zero Tolerance Policies
 
-**Immediate Termination Offenses:**
+Put these in a written policy, investigate and document before acting, and apply them the same way to everyone. Check state law first; some states limit discipline for off-duty conduct or lawful cannabis use.
+
+**Offenses That May Justify Immediate Termination:**
 1. DUI/DWI
 2. Reckless driving
-3. Drug use or possession
-4. Intentional traffic violations
+3. Drug or alcohol use, possession, or impairment at work
+4. Intentional, dangerous traffic violations
 5. Fighting or violence
 6. Theft or fraud
-7. Refusing drug test
+7. Refusing a lawful test required by policy
 8. Falsifying safety records
 
-**Serious Violations (Final Warning):**
-1. Pattern of seatbelt violations (3+ in month)
-2. Pattern of speeding violations
+**Serious Violations (Coach the First Event the Same Day, Then Escalate Quickly):**
+1. Repeated seatbelt violations
+2. Repeated speeding violations
 3. Repeated following distance issues
-4. Repeated phone use while driving
+4. Handheld phone use while driving
 5. Ignoring safety procedures
+
+Never discipline anyone for reporting an injury, a hazard, or a missed break, or for refusing to drive in truly dangerous conditions.
 
 ## Federal & State Requirements
 
 ### DOT Regulations
 
-**When DOT Applies:**
-- Commercial vehicles 10,001+ lbs GVWR
-- Interstate commerce
-- Most Amazon DSP vans qualify
+**The 10,001-Pound Line:**
+- Federal motor carrier safety rules generally apply to vehicles with a gross vehicle weight rating (GVWR) of **10,001 lb or more** used in interstate commerce ([49 CFR 390.5](https://www.ecfr.gov/current/title-49/section-390.5)). Moving packages on an interstate journey can count even if your van never leaves the state
+- **Most DSP cargo vans are rated at 10,000 lb or less, so most of these rules do not apply to them.** Read the label on the driver's door jamb. Larger step vans can cross the line
+- Some states set lower thresholds or have their own rules
+- Your DSP agreement may require similar practices whether or not the law does
 
-**Requirements:**
+**If You Run Vehicles of 10,001 lb or More:**
 - USDOT number
-- Driver qualification files
-- Drug and alcohol testing program
-- Hours of service compliance (if applicable)
-- Vehicle maintenance records
+- Driver qualification files, including medical certification
+- Hours of service compliance
+- Vehicle maintenance records and driver inspection reports
 - Annual inspections
-- Driver training documentation
+- Vehicle markings, fire extinguisher, and warning devices
+
+**If All Your Vans Are 10,000 lb or Less:**
+- State licensing, registration, and inspection rules still apply
+- Federal overtime **does** apply to your drivers ([DOL Fact Sheet 19](https://www.dol.gov/agencies/whd/fact-sheets/19-flsa-motor-carrier))
+- Daily inspections and driver files are still good practice
 
 ### Drug & Alcohol Testing
 
-**DOT-Required Testing:**
-1. **Pre-Employment:** All drivers before first drive
-2. **Random:** 50% of drivers annually (DOT requirement)
-3. **Post-Accident:** After accidents meeting criteria
-4. **Reasonable Suspicion:** When signs of impairment
-5. **Return-to-Duty:** After violation
-6. **Follow-Up:** Post-violation monitoring
+**DOT Testing Covers CDL Drivers, Not Typical Van Drivers:**
+- Federal testing under 49 CFR Part 382 applies to people who drive vehicles requiring a commercial driver's license, generally 26,001 lb or more ([49 CFR 382.103](https://www.fmcsa.dot.gov/regulations/drug-alcohol-testing/section-ss-382103-applicability))
+- If you do employ CDL drivers, the program includes pre-employment, random, post-accident, reasonable suspicion, return-to-duty, and follow-up tests. The 2026 random rates are 50% for drugs and 10% for alcohol ([DOT](https://www.transportation.gov/odapc/random-testing-rates))
+- Do not use DOT forms or call a test a "DOT test" for a van driver who is not covered
 
-**Non-DOT Testing:**
-- More flexibility
-- Can test more frequently
-- Recommended: Random 25-50% quarterly
-- Post-accident always
+**Testing Van Drivers (Employer or Program Policy):**
+- Follow Amazon's current requirement, your written policy, and state law
+- **Pre-employment:** after a conditional offer
+- **Random:** only where your state allows it for non-DOT workers
+- **Post-accident:** when there is an objectively reasonable basis to think drugs or alcohol contributed, and test everyone whose conduct could have contributed. A blanket test after any reported injury can look like retaliation ([OSHA interpretation](https://www.osha.gov/laws-regs/standardinterpretations/2018-10-11))
+- **Reasonable suspicion:** based on written observations by a trained supervisor
 
 **Procedures:**
 - Use certified labs
@@ -124,29 +133,36 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 - Privacy protections
 
 **Cannabis Considerations:**
-- Illegal federally (DOT testing)
-- Legal in many states
-- DOT trumps state law
-- Zero tolerance for drivers
-- Off-duty use still violation
+- Impairment at work can be banned everywhere
+- Several states protect lawful off-duty use, restrict tests that detect only past use, or protect medical cardholders
+- "Federal law overrides" is **not** a safe answer for van drivers who are outside DOT testing
+- Get state-specific advice before rejecting or firing anyone over a cannabis result
 
 ### OSHA Requirements
 
 **General Duty Clause:**
-- Provide safe workplace
-- Hazard-free environment
-- Reasonable safety measures
+- Provide a workplace free from recognized serious hazards
+- This covers driving, heat, lifting, dogs, and violence
+- States with their own OSHA plans can be stricter
 
 **Recordkeeping:**
-- OSHA 300 Log (if 10+ employees)
-- Record work-related injuries/illnesses
-- Annual summary posted
+- OSHA 300 Log if you had **more than 10 employees** at any time last year
+- Record qualifying work-related injuries/illnesses within 7 calendar days
+- Post the 300A summary February 1 - April 30
+- Couriers with 20-249 employees at a site generally must also submit 300A data online by March 2 (NAICS 4921 is on [OSHA's list](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.41AppA); confirm your code)
 - Retain 5 years
 
-**Reporting:**
+**Reporting (every employer, any size; [29 CFR 1904.39](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.39)):**
 - Fatalities: Within 8 hours to OSHA
-- Hospitalizations: Within 24 hours
+- In-patient hospitalizations: Within 24 hours
 - Amputations/eye loss: Within 24 hours
+- Some public-road crashes are exempt from the federal report but still go on the log. State plans may differ, so call if unsure
+
+**Heat:**
+- No final federal heat standard existed as of mid-December 2026, but OSHA enforces heat hazards under the General Duty Clause and reissued its heat program in April 2026 ([summary](https://www.salussafety.io/us/osha/heat-rule)). Several states, including California, have their own rules
+- Provide water, cooling breaks, working air conditioning or ventilation, time to adjust for new drivers, and training on symptoms
+- Heat stroke is an emergency: call 911 and cool the person right away
+- Never discourage restroom or water stops
 
 ### State-Specific Requirements
 
@@ -156,10 +172,10 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 - Rest break mandates
 - Unique regulations
 
-**Examples:**
-- California: Meal and rest break rules, daily vehicle inspections
-- New York: Defensive driving course required
-- Washington: Specific safety committee requirements
+**Examples (check current state rules):**
+- California: Meal and rest break rules, written injury and illness prevention program, workplace violence prevention plan, and heat illness rules
+- Washington: Written accident prevention program, and a safety committee or safety meetings depending on size
+- Texas: Few state additions; federal OSHA applies
 
 **Your Responsibility:**
 - Know your state requirements
@@ -175,7 +191,7 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 
 **Day 1: Classroom (4 hours)**
 - Company safety policies
-- DOT regulations overview
+- Which vehicle rules apply to your vans
 - Vehicle familiarization
 - Defensive driving principles
 - Hazard recognition
@@ -189,7 +205,7 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 - Safety equipment location/use
 - Backing procedures
 - Parking lot practice
-- Netradyne/Mentor system
+- In-van camera system and Mentor app
 
 **Day 3-5: Road Training (12-16 hours)**
 - Supervised driving
@@ -201,10 +217,10 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 - Real-world scenarios
 
 **Defensive Driving:**
-- Smith System (preferred)
+- Smith System
 - NSC Defensive Driving Course
 - Online courses (supplemental)
-- Certification required
+- Keep completion records; ask Amazon and your insurer which courses they accept
 
 **Delivery-Specific:**
 - Proper approach to homes
@@ -238,7 +254,7 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 
 **Annual Training:**
 - Defensive driving refresher
-- DOT requirements review
+- Legal requirements review
 - New procedures or technology
 - Comprehensive safety review
 - Skills assessment
@@ -262,21 +278,21 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 
 **Smith System:**
 - 5 Keys to defensive driving
-- Industry gold standard
+- Widely used in fleets
 - Half-day or full-day course
-- Refresher annually
-- Cost: $200-$400 per driver
+- Periodic refresher
+- Cost: get a quote
 
 **National Safety Council:**
 - Defensive Driving Course
 - Various levels available
 - Online or in-person
-- Cost: $50-$150 per driver
+- Cost: varies by format; check current price
 
 **First Aid/CPR:**
 - Useful but not required
 - Consider for management
-- Cost: $50-$100 per person
+- Cost: check local providers
 
 ## Vehicle Safety
 
@@ -292,7 +308,7 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 - Horn
 - Emergency equipment (fire extinguisher, first aid, etc.)
 - Cleanliness
-- Netradyne camera functional
+- Camera functional
 - Fluid levels (visual check)
 
 **Documentation:**
@@ -327,8 +343,8 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 
 ### Backing Safety
 
-**Most Common Accident Type:**
-- Backing accidents frequent
+**A Frequent, Preventable Accident Type:**
+- Backing accidents are common in delivery work
 - Usually preventable
 - Proper training critical
 
@@ -344,7 +360,7 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 - Use spotter if available
 - Slow backing speed
 - Check mirrors constantly
-- Sound horn before backing
+- Use a brief horn tap where appropriate
 
 ## Incident Management
 
@@ -357,26 +373,27 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 4. **D**ocument everything thoroughly
 
 **Driver Instructions:**
-- Don't admit fault
+- Stick to facts; don't admit fault or speculate
 - Exchange information professionally
 - Get photos (all angles, damage, scene, other vehicle)
 - Get witness contact info
 - Get police report number
 - Complete Amazon incident report
-- Contact dispatch before leaving scene
+- Contact dispatch before leaving scene, and never leave before the law allows
 
 **Dispatch Response:**
 - Talk driver through process
 - Send support if needed
 - Arrange vehicle recovery if disabled
-- Notify insurance
+- Notify insurance and preserve camera footage immediately
+- If an employee was seriously hurt, start workers' comp and check OSHA deadlines
 - Begin investigation
 - Arrange package delivery completion
 
 **Management Follow-Up:**
 - Interview driver (same day)
 - Review camera footage
-- Determine root cause
+- Determine root cause (with counsel first if injuries are serious; internal reports can be used in a lawsuit)
 - Corrective action plan
 - Training if needed
 - Policy review if systemic
@@ -405,7 +422,7 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 **Preventable vs. Non-Preventable:**
 - Preventable: Driver could have avoided
 - Non-Preventable: Truly unavoidable
-- Most accidents are preventable
+- Look hard for what you could have changed, including schedule, route, and vehicle
 - Be honest in assessment
 
 ### Near-Miss Reporting
@@ -431,6 +448,7 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 ## Technology & Monitoring
 
 ### Netradyne/Mentor System
+Two separate tools: **Netradyne Driver-i** is a camera system mounted in the van. **Mentor** (by eDriving) is a phone app that scores driving. Your program decides which are required, and features change. The lists below combine both.
 
 **Capabilities:**
 - AI-powered event detection
@@ -460,8 +478,9 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 - Training needs identification
 
 **Best Practices:**
-- Review daily, not weekly
-- Coach immediately (same day)
+- Review daily; the scorecard itself is weekly
+- Coach promptly (same day when you can)
+- Let drivers dispute false alerts, and check the video before discipline
 - Use video for training
 - Celebrate good behaviors too
 - Don't micromanage
@@ -480,7 +499,7 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 - Be transparent about monitoring
 - Use for safety, not micromanagement
 - Focus on patterns, not every detail
-- Privacy policy clear
+- Give written notice of what is recorded and why. Some states, including Illinois, require consent before collecting face or other biometric data; get advice before using driver-facing cameras
 
 ### Safety Dashboards
 
@@ -499,6 +518,8 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 
 ## Safety Incentives
 
+**Reward behavior, not silence.** A bonus lost when someone reports an injury can discourage reporting and may violate OSHA's anti-retaliation rule. Base awards on inspections, belt use, speed, and near-miss reports. Most of these bonuses also count in the overtime regular rate ([Chapter 8](./08-payroll-benefits.md)).
+
 ### Recognition Programs
 
 **Safe Driver of the Month:**
@@ -509,23 +530,23 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 - Public recognition
 
 **Safety Milestone Awards:**
-- 90 days accident-free: $50
-- 6 months accident-free: $150
-- 1 year accident-free: $500
+- 90 days without a preventable collision: $50
+- 6 months: $150
+- 1 year: $500
 - Fleet milestone: Team lunch/event
 
 **Quarterly Safety Bonus:**
 - $100-$300 per driver
 - Based on individual and team performance
-- Zero accidents + excellent safety scores
+- No preventable collisions + strong safety behaviors (reported injuries never count against anyone)
 - Significant retention tool
 
 ### Team Approach
 
 **Fleet Goals:**
-- Target: Zero preventable accidents for quarter
+- Target: Zero preventable collisions for quarter
 - Reward: $50-$100 per driver if achieved
-- Creates peer accountability
+- Watch for pressure not to report
 - Team culture
 
 ## Key Takeaways
@@ -534,13 +555,13 @@ Safety is non-negotiable. It protects your drivers, customers, public, and busin
 
 ✅ **Culture Over Rules:** Build safety culture, not just policies
 
-✅ **Training Investment:** Defensive driving training pays for itself many times over
+✅ **Training Investment:** One avoided serious crash can cover years of defensive driving training
 
 ✅ **Daily Inspections:** Pre-trip inspections prevent breakdowns and accidents
 
-✅ **Zero Tolerance:** Serious violations require immediate action
+✅ **Serious Violations:** Act quickly, investigate, and treat everyone the same
 
-✅ **Technology Use:** Netradyne data for coaching, not punishment primarily
+✅ **Technology Use:** Use camera data for coaching first
 
 ✅ **Incident Learning:** Every accident teaches something - capture the lesson
 

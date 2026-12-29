@@ -1,8 +1,14 @@
 # Technology & Tools Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Essential Technology for DSP Operations
 
 The right technology stack can save you hours each week and improve your scorecard. This guide covers the tools you need and how to choose between options.
+
+> **Prices change often.** Linked prices were checked in December 2026 through search results, not test purchases. Prices marked "unverified" are older estimates. Confirm on the vendor's site before buying. Ratings are this guide's opinion. No vendor paid for or reviewed this page.
+
+*Last updated: December 2026*
 
 ---
 
@@ -31,7 +37,7 @@ These are non-negotiable—Amazon provides and requires them:
 | **DSP Portal** | Scorecard, routes, settings, Amazon communication | Owners, managers |
 | **Amazon Flex App** | Route navigation, delivery execution | Drivers |
 | **Mentor/Netradyne** | Safety monitoring, driver coaching | Drivers (monitored by managers) |
-| **Cortex** | Advanced analytics (select DSPs) | Owners, managers |
+| **Cortex** | Route and performance tracking (access set by Amazon) | Owners, managers |
 
 ### Amazon Flex App
 
@@ -65,7 +71,9 @@ These are non-negotiable—Amazon provides and requires them:
 - Use video footage for training
 - Celebrate good safety scores
 
-**Cost:** Provided by Amazon (included in your agreement)
+**Cost:** Check your agreement for who pays
+
+Mentor and Netradyne are separate products with different scoring scales. See [KPI Benchmarks](./kpi-benchmarks.md#netradyne-and-mentor-safety-scores). In-cab video raises privacy and consent rules in some states; get driver acknowledgments in writing.
 
 ---
 
@@ -75,11 +83,11 @@ These are non-negotiable—Amazon provides and requires them:
 
 | Provider | Monthly Base | Per Employee | Best For | Rating |
 |----------|-------------|--------------|----------|--------|
-| **Gusto** | $40-80 | $6-12 | Small-medium DSPs, ease of use | ⭐⭐⭐⭐⭐ |
-| **ADP Run** | $50-150 | $5-10 | Scaling DSPs, enterprise features | ⭐⭐⭐⭐ |
-| **Paychex** | $60-100 | $5-10 | Full-service HR needs | ⭐⭐⭐⭐ |
-| **QuickBooks Payroll** | $45-125 | $5-6 | Already using QuickBooks | ⭐⭐⭐ |
-| **OnPay** | $40 | $6 | Budget-conscious, simplicity | ⭐⭐⭐⭐ |
+| **Gusto** | [$49-80](https://gusto.com/product/pricing) | $6-12 | Small-medium DSPs, ease of use | ⭐⭐⭐⭐⭐ |
+| **ADP Run** | Quote only | Quote only | Scaling DSPs, enterprise features | ⭐⭐⭐⭐ |
+| **Paychex** | Quote only | Quote only | Full-service HR needs | ⭐⭐⭐⭐ |
+| **QuickBooks Payroll** | $50-134 | [$7-17](https://quickbooks.intuit.com/payroll/disclosure/) | Already using QuickBooks | ⭐⭐⭐ |
+| **OnPay** | $49 (some pages still say $40) | $6 | Budget-conscious, simplicity | ⭐⭐⭐⭐ |
 
 ### Detailed Reviews
 
@@ -88,8 +96,8 @@ These are non-negotiable—Amazon provides and requires them:
 **Pros:**
 - Extremely user-friendly interface
 - Excellent onboarding experience
-- Benefits administration included
-- Time tracking built-in
+- Benefits administration available
+- Time tracking built in on higher plans
 - Great customer support
 - Modern, clean design
 
@@ -99,8 +107,8 @@ These are non-negotiable—Amazon provides and requires them:
 - Phone support costs extra on basic plan
 
 **Pricing:**
-- Simple: $40/mo + $6/person
-- Plus: $80/mo + $12/person (includes benefits admin)
+- Simple: $49/mo + $6/person (40 employees: $289/mo)
+- Plus: $80/mo + $12/person (40 employees: $560/mo)
 
 **Best For:** DSPs with 10-50 employees who want easy setup and management.
 
@@ -118,7 +126,7 @@ These are non-negotiable—Amazon provides and requires them:
 - Sales-driven pricing (negotiate)
 - Can be overkill for small operations
 
-**Pricing:** Varies. Get custom quote. Typically $50-150 base + $5-10/employee.
+**Pricing:** Varies. Get a custom quote and compare the total for your real headcount.
 
 **Best For:** DSPs planning to scale or wanting enterprise-grade features.
 
@@ -153,10 +161,10 @@ These are non-negotiable—Amazon provides and requires them:
 
 | Software | Monthly Cost | Best For | Integration |
 |----------|--------------|----------|-------------|
-| **QuickBooks Online** | $30-200 | Most DSPs | Excellent |
-| **Xero** | $13-70 | Tech-savvy owners | Good |
-| **FreshBooks** | $17-55 | Simple needs | Limited |
-| **Wave** | Free | Budget-conscious | Basic |
+| **QuickBooks Online** | [$38-340](https://quickbooks.intuit.com/pricing/) | Most DSPs | Excellent |
+| **Xero** | $27-97 | Tech-savvy owners | Good |
+| **FreshBooks** | $23-70 | Simple needs | Limited |
+| **Wave** | Free; Pro $19 | Budget-conscious | Basic |
 
 ### QuickBooks Online (Recommended)
 
@@ -170,10 +178,10 @@ These are non-negotiable—Amazon provides and requires them:
 **Plans:**
 | Plan | Monthly | Best For |
 |------|---------|----------|
-| Simple Start | $30 | Very basic tracking |
-| Essentials | $60 | Most DSPs |
-| Plus | $90 | Multiple users, inventory |
-| Advanced | $200 | Large operations |
+| Simple Start | $38 | Very basic tracking |
+| Essentials | $85 | Most DSPs |
+| Plus | $140 | Multiple users, inventory |
+| Advanced | $340 | Large operations |
 
 **Recommendation:** Essentials or Plus for most DSPs.
 
@@ -181,7 +189,7 @@ These are non-negotiable—Amazon provides and requires them:
 
 **Do you need a bookkeeper?**
 - Under 25 routes: Owner can probably handle basic bookkeeping
-- 25+ routes: Consider monthly bookkeeper ($300-600/month)
+- 25+ routes: Consider monthly bookkeeper ($300-600/month, estimate)
 - All sizes: Need accountant for taxes at minimum
 
 **What to Provide:**
@@ -199,9 +207,9 @@ These are non-negotiable—Amazon provides and requires them:
 
 | Tool | Monthly Cost | Features | Integration |
 |------|--------------|----------|-------------|
-| **When I Work** | $2-4/employee | Scheduling + time clock | Good |
-| **Deputy** | $2.50-4.50/employee | Robust scheduling | Excellent |
-| **Homebase** | Free-$80/location | Time clock + scheduling | Good |
+| **When I Work** | [$2.50-5/employee](https://www.noon.ai/blog/articles/434-when-i-work-pricing-2026) | Scheduling + time clock | Good |
+| **Deputy** | $5-9/employee (annual billing) | Robust scheduling | Excellent |
+| **Homebase** | Free up to 10 employees at one location; paid plans per location | Time clock + scheduling | Good |
 | **Built-in Payroll** | Included | Basic time tracking | Native |
 
 ### When I Work (Popular Choice)
@@ -215,9 +223,8 @@ These are non-negotiable—Amazon provides and requires them:
 - Payroll integration
 
 **Pricing:**
-- Free: Basic scheduling
-- Essential: $2/employee/month
-- Pro: $4/employee/month
+- From $2.50/employee/month for basic scheduling, up to about $5 on higher plans
+- No free plan as of 2026 (free trial only)
 
 **Best For:** DSPs needing robust scheduling with time tracking.
 
@@ -226,7 +233,7 @@ These are non-negotiable—Amazon provides and requires them:
 | Need | Recommended |
 |------|-------------|
 | Just time tracking | Use payroll system's built-in |
-| Time + basic scheduling | Homebase (free tier) |
+| Time + basic scheduling | Homebase (free only up to 10 employees) |
 | Time + advanced scheduling | When I Work or Deputy |
 
 ---
@@ -239,8 +246,8 @@ These are non-negotiable—Amazon provides and requires them:
 |------|------|----------|
 | **GroupMe** | Free | Simple group messaging |
 | **WhatsApp** | Free | International teams |
-| **Slack** | Free-$7.25/user | Organized channels |
-| **Microsoft Teams** | Free-$12.50/user | Office 365 users |
+| **Slack** | Free; Pro $7.25/user (annual) or $8.75 (monthly) | Organized channels |
+| **Microsoft Teams** | Free-$12.50/user (unverified) | Microsoft 365 users |
 
 ### Recommendation
 
@@ -260,6 +267,8 @@ These are non-negotiable—Amazon provides and requires them:
 
 ### Driver Communication Best Practices
 
+**Two cautions:** Time non-exempt drivers spend on required work messages off the clock is generally paid time. And if drivers must use personal phones, states such as California require reimbursement. Never message a driver who is driving.
+
 1. **Morning updates:** Daily text with focus areas
 2. **Real-time issues:** Immediate communication for problems
 3. **Group for general:** Announcements, schedule changes
@@ -272,10 +281,10 @@ These are non-negotiable—Amazon provides and requires them:
 
 ### GPS & Telematics
 
-| Provider | Monthly/Vehicle | Features | Rating |
+| Provider | Monthly/Vehicle (unverified) | Features | Rating |
 |----------|-----------------|----------|--------|
 | **Samsara** | $25-40 | GPS, cameras, compliance | ⭐⭐⭐⭐⭐ |
-| **KeepTruckin** | $20-35 | GPS, ELD, dispatch | ⭐⭐⭐⭐ |
+| **Motive** (formerly KeepTruckin) | Quote only | GPS, ELD, dispatch | ⭐⭐⭐⭐ |
 | **Verizon Connect** | $25-45 | GPS, fleet management | ⭐⭐⭐⭐ |
 | **GPS Trackit** | $15-25 | Basic GPS tracking | ⭐⭐⭐ |
 
@@ -296,8 +305,8 @@ These are non-negotiable—Amazon provides and requires them:
 
 | Option | Cost | Best For |
 |--------|------|----------|
-| **Fleetio** | $5/vehicle/month | Professional fleet management |
-| **Simply Fleet** | Free-$5/vehicle | Simple maintenance tracking |
+| **Fleetio** | $4-10/vehicle/month | Professional fleet management |
+| **Simply Fleet** | Free-$5/vehicle (unverified) | Simple maintenance tracking |
 | **Spreadsheet** | Free | Very small fleets |
 
 **Minimum:** Track oil changes, inspections, tire rotations, and repairs. Spreadsheet works to start.
@@ -327,24 +336,25 @@ Already covered under Time Tracking—When I Work, Deputy, and Homebase all incl
 
 | Tool | Cost | Best For |
 |------|------|----------|
-| **Google Drive** | Free-$12/user | Simple, collaborative |
-| **Dropbox** | Free-$15/user | File syncing |
-| **BambooHR** | $6-8/employee | HR-specific |
+| **Google Drive** | Free-$12/user (unverified) | Simple, collaborative |
+| **Dropbox** | Free-$15/user (unverified) | File syncing |
+| **BambooHR** | $6-8/employee (unverified) | HR-specific |
 | **Gusto** | Included | Basic document storage |
 
 ### Recommendation
 
-**For most DSPs:** Google Drive with organized folders
+**For most DSPs:** A paid business account (such as Google Workspace) with organized folders, two-step sign-in, and access limited to people who need it. These files hold Social Security numbers.
 
 ```
 DSP Documents/
 ├── Employee Files/
 │   ├── [Employee Name]/
 │   │   ├── Application
-│   │   ├── I-9
 │   │   ├── W-4
 │   │   ├── Signed Handbook
 │   │   └── Performance Reviews
+├── I-9 Forms (separate, restricted)/
+├── Medical, Drug Test & Injury Records (separate, restricted)/
 ├── Operations/
 │   ├── Vehicle Records/
 │   ├── Safety Meeting Records/
@@ -394,12 +404,14 @@ Most DSPs don't need fancy analytics tools—disciplined use of spreadsheets wor
 
 | Category | Tool | Est. Monthly Cost |
 |----------|------|-------------------|
-| Payroll | Gusto | $200-300 |
-| Accounting | QuickBooks | $60-90 |
-| Time/Scheduling | When I Work | $80-120 |
+| Payroll | Gusto Simple or Plus, 40 employees | $289-560 |
+| Accounting | QuickBooks Essentials or Plus | $85-140 |
+| Time/Scheduling | When I Work, 40 employees | $100-200 |
 | Communication | GroupMe | Free |
 | Document Storage | Google Drive | Free-$30 |
-| **Total** | | **$340-540/month** |
+| **Total** | | **$474-930/month** |
+
+A 20-route DSP running seven days a week needs about 40 drivers, and payroll software charges per person. Dispatchers add a little more.
 
 ### Where to Invest vs. Save
 
@@ -469,23 +481,23 @@ Most DSPs don't need fancy analytics tools—disciplined use of spreadsheets wor
 
 | Need | Recommendation | Monthly Cost |
 |------|----------------|--------------|
-| Payroll | Gusto Plus | ~$200-300 |
-| Accounting | QuickBooks Essentials | $60 |
-| Time/Scheduling | When I Work Essential | ~$60-80 |
+| Payroll | Gusto Plus (20-40 employees) | $320-560 |
+| Accounting | QuickBooks Essentials | $85 |
+| Time/Scheduling | When I Work (20-40 employees) | $50-200 |
 | Communication | GroupMe | Free |
 | Storage | Google Drive | Free |
-| **Total** | | **~$320-440** |
+| **Total** | | **$455-845** |
 
 ### For Larger DSPs (25+ Routes)
 
 | Need | Recommendation | Monthly Cost |
 |------|----------------|--------------|
-| Payroll | Gusto Plus or ADP | ~$400-600 |
-| Accounting | QuickBooks Plus | $90 |
-| Time/Scheduling | Deputy | ~$150-200 |
-| Communication | Slack | ~$100-150 |
-| Fleet | Fleetio | ~$100-150 |
-| **Total** | | **~$840-1,190** |
+| Payroll | Gusto Plus (60-80 employees), or ADP by quote | $800-1,040 |
+| Accounting | QuickBooks Plus | $140 |
+| Time/Scheduling | Deputy (60-80 employees) | $300-720 |
+| Communication | Slack Pro for 5-10 managers; free app for drivers | $36-88 |
+| Fleet | Fleetio (30-40 vans) | $120-400 |
+| **Total** | | **$1,396-2,388** |
 
 ---
 

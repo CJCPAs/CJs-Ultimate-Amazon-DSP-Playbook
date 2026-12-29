@@ -12,6 +12,8 @@
 
 ---
 
+*Meeting time is paid time.*
+
 ## Attendees
 
 | # | Name | Signature |
@@ -61,9 +63,9 @@
 
 ### 3. Incident Review (3 minutes)
 
-*Review any accidents, incidents, or near-misses from the past week*
+*Review any accidents, incidents, or near-misses from the past week. Discuss lessons, not names; do not share medical details, and check with your attorney before discussing a crash with a serious injury.*
 
-| Date | Type | Driver | Brief Description | Preventable? | Lesson Learned |
+| Date | Type | Route/Vehicle | Brief Description | Preventable? | Lesson Learned |
 |------|------|--------|-------------------|--------------|----------------|
 | | | | | Y / N | |
 | | | | | Y / N | |
@@ -93,6 +95,8 @@
 | 10 | Pedestrian and cyclist awareness |
 | 11 | Vehicle inspection importance |
 | 12 | Fatigue and alertness |
+| Before summer | Heat illness: water, rest, shade, symptoms, when to call 911 |
+| Any week | Dog safety; lifting and slip/trip prevention |
 
 **Discussion Points:**
 
@@ -129,7 +133,7 @@
 | Driver | Recognition |
 |--------|-------------|
 | | Perfect safety score |
-| | Zero events all week |
+| | Safe driving improvement |
 | | Good catch / near miss report |
 | | Helped another driver safely |
 
@@ -230,7 +234,7 @@
 
 1. **GOAL - Get Out And Look**
    - Before backing, exit and check clearance
-   - 70% of backing accidents are preventable
+   - Most backing crashes can be avoided by looking first
    - Takes 30 seconds, saves thousands
 
 2. **The 4-Second Rule**
@@ -276,6 +280,10 @@
 
 ---
 
-*Template Version: 1.0*
+*Template Version: 1.0 | Last Updated: December 2026*
 *Hold safety meetings weekly - same day/time each week*
 *Retain meeting records for 3 years*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

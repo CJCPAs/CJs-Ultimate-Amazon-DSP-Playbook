@@ -1,8 +1,12 @@
 # State-Specific Compliance Guides
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 ## Overview
 
-Employment laws vary significantly by state. These guides cover the major requirements for DSP operations in the most common states. Use these as supplements to the main [HR Compliance guide](../07-hr-compliance.md).
+Employment laws vary significantly by state. These guides cover the major requirements for DSP operations in the most common states. Use these as supplements to the main [HR Compliance guide](../07-hr-compliance.md). They cover U.S. law only. For filing dates, see the [2027 compliance calendar](../compliance-calendar-2027.md).
+
+*Last updated: December 2026. Linked figures come from the source shown; confirm them on the agency's page before you act, because rates change during the year.*
 
 ---
 
@@ -19,16 +23,18 @@ Employment laws vary significantly by state. These guides cover the major requir
 
 ## Quick Comparison: Major State Differences
 
-### Minimum Wage (2024)
+### Minimum Wage (December 2026 and January 2027)
 
 | State | State Minimum | Local Variations |
 |-------|---------------|------------------|
-| California | $16.00 | Yes (higher in major cities) |
-| Texas | $7.25 (federal) | None allowed |
-| Florida | $13.00 | None allowed |
-| New York | $15.00-$16.00 | By region (NYC, Long Island, Westchester vs. rest) |
+| California | $16.90; [$17.40 from January 1, 2027](https://calmatters.org/politics/2026/12/new-law-california-minimum-wage/) | Yes (higher in many cities) |
+| Texas | $7.25 (federal) | None for private employers |
+| Florida | [$15.00 since September 30, 2026](https://www.lowndes-law.com/newsroom/insights/floridas-minimum-wage-reaches-15-00-on-september-30-2026) | None for private employers |
+| New York | [$17.00 in NYC, Long Island and Westchester; $16.00 elsewhere; unchanged for 2027](https://www.hivedesk.com/compliance/united-states/minimum-wage-new-york) | By region |
 
 ### Overtime Rules
+
+Van drivers are generally owed overtime. The federal motor carrier exemption does not cover work on vehicles with a gross vehicle weight rating (GVWR) of [10,000 lb or less](https://www.dol.gov/agencies/whd/fact-sheets/19-flsa-motor-carrier).
 
 | State | Daily OT | Weekly OT | 7th Day Premium |
 |-------|----------|-----------|-----------------|
@@ -50,17 +56,17 @@ Employment laws vary significantly by state. These guides cover the major requir
 
 | State | Sick Leave | Family Leave | Disability |
 |-------|------------|--------------|------------|
-| California | 5 days | SDI + PFL | Required |
+| California | 5 days or 40 hours, whichever is greater | PFL through state SDI | SDI required (employee-paid) |
 | Texas | Not required | Not required | Not required |
 | Florida | Not required | Not required | Not required |
-| New York | 40-56 hours | PFL required | Required |
+| New York | 40-56 hours, plus 20 hours paid prenatal leave | PFL required | DBL required |
 
 ### Pay Frequency
 
 | State | Manual Workers | Others |
 |-------|----------------|--------|
-| California | Bi-weekly OK | Bi-weekly OK |
-| Texas | Semi-monthly | Semi-monthly |
+| California | At least twice a month | At least twice a month |
+| Texas | At least twice a month | Monthly for overtime-exempt staff |
 | Florida | No specific rule | No specific rule |
 | New York | **WEEKLY required** | Semi-monthly OK |
 
@@ -68,7 +74,7 @@ Employment laws vary significantly by state. These guides cover the major requir
 
 ## Compliance Cost Comparison
 
-**Estimated additional compliance costs per driver (annual):**
+**Relative compliance cost per driver (this guide's opinion, not measured data):**
 
 | State | Payroll Burden | Insurance | Admin | Total |
 |-------|----------------|-----------|-------|-------|
@@ -129,7 +135,8 @@ If you operate DSPs in multiple states:
 
 ### Insurance
 - Workers' comp requirements differ by state
-- Some states have state-run funds
+- Texas lets most private employers opt out, with serious lawsuit exposure
+- Some states (such as Ohio and Washington) require coverage through a state fund
 - Rates vary significantly
 - May need separate policies per state
 

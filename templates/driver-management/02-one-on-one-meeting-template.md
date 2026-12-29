@@ -17,13 +17,15 @@
 
 ### Performance Data Review
 
+*Targets marked "Portal" come from your own DSP portal; Amazon does not publish them and they change. Other targets are this playbook's starting points, so adjust them. Mentor's top score is 850 (2021 reporting); Netradyne's GreenZone runs to 1,000. Record which one you use.*
+
 | Metric | Current | Target | Status | Trend |
 |--------|---------|--------|--------|-------|
-| On-Time Delivery | % | >98% | | ↑↓→ |
-| POD Compliance | % | >99.5% | | ↑↓→ |
-| Safety Score | | >850 | | ↑↓→ |
-| DPMO | | <1000 | | ↑↓→ |
-| Attendance | % | 100% | | ↑↓→ |
+| On-Time Delivery | % | Portal | | ↑↓→ |
+| POD Compliance | % | Portal | | ↑↓→ |
+| Safety Score | | 800+ (Mentor) | | ↑↓→ |
+| DPMO | | Portal | | ↑↓→ |
+| Attendance (excluding protected leave) | % | 100% | | ↑↓→ |
 | SPH (Stops Per Hour) | | 18-22 | | ↑↓→ |
 
 ### Recent Events/Observations
@@ -212,6 +214,8 @@
 - Give vague feedback
 - Surprise with disciplinary action
 - Rush through the meeting
+- Ask about medical conditions, or about union or group activity
+- Hold it off the clock (meeting time is paid time)
 
 ### Good Questions to Ask:
 - "What's the biggest challenge you're facing right now?"
@@ -229,6 +233,10 @@
 
 ---
 
-*Template Version: 1.0*
+*Template Version: 1.0 | Last Updated: December 2026*
 *Recommended frequency: Weekly for new hires, bi-weekly for established drivers*
 *Document and retain for performance review preparation*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

@@ -3,6 +3,8 @@
 ## Overview
 Track your actual weekly cash flow against projections. Update every Friday after payroll.
 
+Targets below are this playbook's planning figures, based on its [illustrative model](../../docs/02-financing.md#break-even-analysis). Replace them with your own budget.
+
 ---
 
 ## Week of: _____________ to _____________
@@ -56,7 +58,7 @@ Track your actual weekly cash flow against projections. Update every Friday afte
 | Driver Gross Wages | $ | $ | $ |
 | Management Wages | $ | $ | $ |
 | Payroll Taxes (Employer) | $ | $ | $ |
-| Benefits Deductions | $ | $ | $ |
+| Employer-Paid Benefits | $ | $ | $ |
 | **Total Payroll** | **$** | **$** | **$** |
 
 ### Fixed Expenses
@@ -110,10 +112,10 @@ Track your actual weekly cash flow against projections. Update every Friday afte
 
 | Metric | This Week | Target | Status |
 |--------|-----------|--------|--------|
-| Revenue per Route | $ | $450+ | |
+| Revenue per Route (all payments) | $ | Your budget (model: $450) | |
 | Payroll as % of Revenue | % | <65% | |
-| Fuel as % of Revenue | % | <8% | |
-| Net Margin | % | >8% | |
+| Fuel as % of Revenue | % | <12% | |
+| Net Margin | % | 5-7%+ | |
 | Days Cash on Hand | days | >21 | |
 
 **Days Cash on Hand Calculation:**
@@ -153,8 +155,9 @@ $________ ÷ ($________ ÷ 30) = _______ days
 
 | Reserve Type | Target Balance | Current Balance | Status |
 |--------------|---------------|-----------------|--------|
+| Payroll Taxes Withheld and Owed (100%, moved every payday; never borrow from it) | $ | $ | |
 | Operating Reserve (2 weeks payroll) | $ | $ | |
-| Tax Reserve (25% of net income) | $ | $ | |
+| Income Tax Reserve (25-30% of profit until your CPA sets a figure) | $ | $ | |
 | Emergency Fund (1 month expenses) | $ | $ | |
 | Peak Season Reserve | $ | $ | |
 | Growth/Expansion Fund | $ | $ | |
@@ -171,5 +174,9 @@ $________ ÷ ($________ ÷ 30) = _______ days
 
 ---
 
-*Template Version: 1.0*
+*Template Version: 1.0 | Last Updated: December 2026*
 *Complete every Friday after payroll processing*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

@@ -1,6 +1,15 @@
 # Vehicle Accident/Incident Report
 
-## COMPLETE WITHIN 24 HOURS OF INCIDENT
+## START THE SAME DAY; COMPLETE WITHIN 24 HOURS OF INCIDENT
+
+### First: Urgent Reporting
+
+- [ ] 911 called if anyone is hurt; driver stays at the scene
+- [ ] Insurer and Amazon notified the same day (check the deadlines in your policy and agreement)
+- [ ] **OSHA (1-800-321-6742):** a worker death must be reported within **8 hours**; an inpatient hospitalization, amputation or loss of an eye within **24 hours**. Crashes on a public road outside a construction zone are [exempt from this report](https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1904/subpart-E/section-1904.39) under federal rules but may still have to be recorded. State-plan states, such as California, can be stricter
+- [ ] Workers' comp carrier notified if our driver is hurt
+- [ ] Dashcam, Mentor and phone data saved before it is overwritten
+- [ ] For serious injury or death: **call your attorney or insurer before writing Sections 3 and 10.** This form may be used as evidence. Record facts, not opinions about fault
 
 ---
 
@@ -91,7 +100,7 @@ Legend:
 | [ ] Sideswipe | |
 | [ ] Rear-end collision | |
 | [ ] Rollover | |
-| [ ] Hit and run (our driver hit) | |
+| [ ] Hit and run (our vehicle was struck; other driver left) | |
 | [ ] Hit and run (our driver left scene) | |
 | [ ] Animal strike | |
 | [ ] Weather-related | |
@@ -116,6 +125,8 @@ Legend:
 
 
 ### Were Any Laws Violated?
+
+*Record only citations issued or facts you can document. Do not guess.*
 
 | Violation | Yes | No | Details |
 |-----------|-----|-----|---------|
@@ -326,6 +337,8 @@ Legend:
 | [ ] Termination | |
 | [ ] No action - non-preventable | |
 
+*Never discipline a driver for reporting an injury. Follow your written policy, including for any post-accident drug test; federal DOT testing applies to drivers of vehicles requiring a CDL, not to standard vans.*
+
 ---
 
 ## Section 11: Insurance Notification
@@ -394,12 +407,16 @@ Legend:
 | [ ] Witness statements | |
 | [ ] Dashcam footage | |
 | [ ] Diagram | |
-| [ ] Medical records | |
+| [ ] Medical records (store in a separate confidential file, not with this form) | |
 | [ ] Repair estimates | |
 | [ ] Other: | |
 
 ---
 
-*Template Version: 1.0*
+*Template Version: 1.0 | Last Updated: December 2026*
 *CONFIDENTIAL - Retain for minimum 5 years*
-*Report all accidents to insurance within 24 hours*
+*Report all accidents to insurance the same day where possible, and always within your policy's deadline*
+
+---
+
+*Template only, provided "as is." It is not professional or legal advice and may not meet the rules that apply to you. Adapt it and have a qualified professional review it. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer). Remove this line from your own copy.*

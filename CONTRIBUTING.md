@@ -1,13 +1,13 @@
 # Contributing to CJ's Ultimate Amazon DSP Playbook
 
-Thank you for your interest in contributing to this community resource! This playbook is built by DSP owners, operators, and industry professionals sharing their collective knowledge to help others succeed.
+Thank you for your interest in contributing to this community resource! This playbook aims to help Amazon Delivery Service Partner (DSP) owners and operators share what they know.
 
 ## How to Contribute
 
 ### 1. Share Your Knowledge
 
 **Areas We Need:**
-- Real-world case studies and experiences
+- Real, documented experiences (see the [case study rules](#case-studies))
 - Templates and tools you've developed
 - Market-specific insights (regional differences)
 - Lessons learned from mistakes
@@ -43,7 +43,8 @@ Thank you for your interest in contributing to this community resource! This pla
 
 **Quality:**
 - Accurate and factual information
-- Based on real experience (not theory)
+- A source link and date for every legal, tax, wage, or Amazon program figure (primary sources first)
+- Estimates and personal experience labelled as such
 - Practical and actionable
 - Well-organized and clear
 - Professional tone
@@ -64,7 +65,9 @@ Thank you for your interest in contributing to this community resource! This pla
 - Overly technical jargon without explanation
 - Content that's too specific to one situation
 - Negativity without constructive alternatives
-- Confidential or proprietary Amazon information
+- Confidential or proprietary Amazon information (check your DSP agreement before sharing rate cards, scorecards, or portal screenshots)
+- Invented figures, quotes, or testimonials
+- Names or details that identify drivers, customers, or claimants
 - Personal attacks or inflammatory language
 
 ### Writing Style
@@ -91,8 +94,18 @@ Thank you for your interest in contributing to this community resource! This pla
 
 ### Case Studies
 
+We have no real case studies yet. The [practice scenarios](./case-studies/README.md) are fictional.
+
+**Rules:**
+- It must be true, and yours to share. State your connection to the business and any financial interest
+- Say in the pull request what records support the results. Do not post the records
+- Get permission from anyone who could be identified, or remove the details
+- If you change or combine facts for privacy, say so in the text
+- AI-written or hypothetical stories go with the practice scenarios and are labelled fictional
+- No confidential Amazon information. Check your DSP agreement first
+- State that results are one business's experience, not typical earnings
+
 **What Makes a Good Case Study:**
-- Real situation (anonymize if needed)
 - Clear challenge or problem
 - Specific actions taken
 - Measurable results
@@ -190,17 +203,14 @@ If you're not comfortable with pull requests:
 3. **Provide your contribution** in the issue
 4. **Maintainers will format** and add it
 
-### Option 3: Email Submission
+### Option 3: Private Submission
 
-For privacy or if GitHub isn't comfortable:
+The README does not currently list an email address, so there is no private channel. Remove identifying details before you post an issue or pull request, because both are public. In your submission, include:
 
-1. **Email your contribution** (contact in README)
-2. **Include:**
-   - Your contribution (text, documents, etc.)
-   - Where it should go in the playbook
-   - How you'd like to be credited (or anonymous)
-   - Any questions or concerns
-3. **We'll work with you** to integrate it
+- Your contribution (text, documents, etc.)
+- Where it should go in the playbook
+- How you'd like to be credited (or anonymous)
+- Any questions or concerns
 
 ## Attribution
 
@@ -269,13 +279,13 @@ For privacy or if GitHub isn't comfortable:
 ### High Priority
 
 1. **State-Specific Guides**
-   - CA, NY, TX, FL, WA, etc.
+   - WA, IL, NJ, and others (CA, TX, FL, and NY guides exist; corrections welcome)
    - Labor laws and requirements
    - Cost variations
    - Market conditions
 
 2. **Case Studies**
-   - Startup success stories
+   - Real startup experiences, good or bad (see the [rules](#case-studies))
    - Turnaround situations
    - Scaling strategies
    - Peak season excellence
@@ -363,7 +373,7 @@ Outstanding contributors may be:
 
 ### Building the Community
 
-This playbook is only as good as the community behind it. Your contributions help hundreds or thousands of current and future DSP owners build successful businesses and provide great jobs for their teams.
+This playbook is only as good as the community behind it. Your contributions can help current and future DSP owners make better decisions and provide good jobs for their teams.
 
 **Thank you for being part of this!**
 
@@ -380,7 +390,7 @@ This playbook is only as good as the community behind it. Your contributions hel
 
 **Questions about contributing?**
 - Open an Issue with your question
-- Email maintainers (see README)
+- Search closed issues for earlier answers
 - Check existing discussions
 
 **Not sure where to start?**
@@ -393,6 +403,6 @@ This playbook is only as good as the community behind it. Your contributions hel
 
 **Welcome to the community!**
 
-Your experience and insights are valuable. Whether you're contributing a detailed case study or fixing a typo, every contribution helps make this the most comprehensive DSP resource available.
+Your experience and insights are valuable. Whether you're contributing a detailed case study or fixing a typo, every contribution helps make this a more accurate and useful DSP resource.
 
 Let's build something great together!

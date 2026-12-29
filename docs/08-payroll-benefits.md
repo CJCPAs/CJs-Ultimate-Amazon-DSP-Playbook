@@ -2,7 +2,7 @@
 
 ## Overview
 
-Payroll is your largest expense (60-70% of revenue) and must be managed precisely. This chapter covers payroll setup, processing, benefits administration, and cost optimization.
+Payroll is your largest expense (roughly 60-65% of revenue in this playbook's illustrative model) and must be managed precisely. This chapter covers payroll setup, processing, benefits administration, and cost optimization. Prices and rates are as of December 2026 where a source is linked; everything else is the author's estimate to be replaced by a quote.
 
 ## Table of Contents
 
@@ -19,7 +19,7 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 
 **Full-Service Providers (Recommended):**
 
-**Gusto ($40-$80/month + $6/employee)**
+**Gusto (Simple $49/month + $6/person; Plus $80/month + $12/person; [pricing](https://gusto.com/product/pricing))**
 - User-friendly interface
 - Benefits administration
 - Tax filing included
@@ -28,7 +28,7 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - Time tracking integration
 - Best for: Small to medium DSPs
 
-**ADP ($50-$150/month + $5-$10/employee)**
+**ADP (quote-based)**
 - Enterprise-grade features
 - Scalable
 - Strong support
@@ -36,21 +36,21 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - Compliance tools
 - Best for: Large or scaling DSPs
 
-**Paychex ($60-$100/month + $5-$10/employee)**
+**Paychex (get a quote)**
 - Comprehensive features
 - HR support available
 - Benefits management
 - Retirement plan administration
 - Best for: DSPs wanting full-service HR
 
-**QuickBooks Payroll ($45-$125/month)**
+**QuickBooks Payroll ($50-$134/month + $7-$17/employee by tier; [Intuit](https://quickbooks.intuit.com/payroll/disclosure/), [Fit Small Business](https://fitsmallbusiness.com/quickbooks-payroll-core-vs-premium-vs-elite/))**
 - Integrates with QuickBooks accounting
 - Good for small teams
 - Tax filing included
 - Basic benefits
 - Best for: DSPs already using QuickBooks
 
-**Key Features Needed:**
+**Key Features Needed (test overtime with bonuses before you commit; not every setup calculates the regular rate for you):**
 - [ ] Automated tax calculations
 - [ ] Tax filing and payments
 - [ ] Direct deposit
@@ -66,7 +66,7 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 
 **Options:**
 
-**When I Work ($2-$4/employee/month)**
+**When I Work (per-user fee; check current pricing)**
 - Schedule management
 - Time clock (mobile app)
 - GPS verification
@@ -74,14 +74,14 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - Shift swapping
 - Employee communication
 
-**Deputy ($2.50-$4.50/employee/month)**
+**Deputy (per-user fee; check current pricing)**
 - Similar to When I Work
 - Robust reporting
 - Compliance tools
 - Payroll integration
 
 **Built-in Payroll System Time Tracking**
-- Gusto includes basic time tracking
+- Some plans include time tracking (at Gusto, check which tier)
 - May be sufficient
 - Less complex integration
 
@@ -96,15 +96,16 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 **Driver Compensation:**
 
 **Hourly Pay (Most Common):**
-- Entry level: $17-$21/hour
-- Experienced: $19-$24/hour
-- Lead drivers: $21-$26/hour
+- Entry level: $20-$23/hour (illustrative)
+- Experienced: $22-$25/hour (illustrative)
+- Lead drivers: $24-$28/hour (illustrative)
+- Reference point: Amazon says its 2027 funding supports a national average of nearly $24/hour ([source](https://www.aboutamazon.com/news/transportation/amazon-dsp-program-investment-2026))
 
 **Advantages:**
-- Complies with FLSA
+- Easiest way to comply with the FLSA
 - Overtime calculated easily
 - Predictable for budgeting
-- Standard in industry
+- Common in the industry
 
 **Disadvantages:**
 - No direct productivity incentive
@@ -113,7 +114,7 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 
 **Day Rate (Less Common):**
 - Fixed amount per day worked
-- Example: $160/day (equivalent to $20/hour × 8 hours)
+- Example: $160/day looks like $20/hour for 8 hours, but only $16/hour for a 10-hour day
 
 **Advantages:**
 - Incentivizes efficiency
@@ -121,15 +122,15 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - Rewards fast workers
 
 **Disadvantages:**
-- Overtime complications (must still pay)
-- May violate minimum wage if too low
+- **Overtime is still owed.** Regular rate = day-rate pay for the week ÷ all hours worked, plus an extra half of that rate for each hour over 40 ([29 CFR 778.112](https://www.law.cornell.edu/cfr/text/29/778.112)). Example: 5 days × $160 = $800 for 50 hours = $16.00/hour; add $8.00 × 10 = $80; total $880. Some states require more
+- May violate minimum wage if hours run long
 - Can create safety risks (rushing)
 - Less common, may confuse workers
 
 **Per-Package or Per-Stop (Avoid):**
-- Complicated calculations
+- Complicated calculations; overtime still applies
 - Minimum wage compliance issues
-- Creates perverse incentives
+- Rewards rushing and skipped breaks
 - Not recommended for DSPs
 
 **DSP Recommendation:**
@@ -138,6 +139,8 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - Simple, compliant, competitive
 
 ### Performance Bonuses
+
+**Bonuses change overtime.** A bonus promised in advance for attendance, safety, quality, or production must be added to the regular rate for the period it covers, and you owe extra half-time on it for overtime hours ([DOL Fact Sheet 56C](https://www.dol.gov/agencies/whd/fact-sheets/56c-bonuses)). Only truly discretionary bonuses are excluded. See the worked example in [Chapter 7](./07-hr-compliance.md). Amounts below are illustrative; at $4,550 a month of modeled profit on 10 routes, a $50 weekly bonus for 20 drivers (about $4,300 a month) would use nearly all of it.
 
 **Weekly Bonuses:**
 
@@ -148,14 +151,13 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 
 **Safety Bonus:**
 - Amount: $25-$75/week
-- Criteria: Zero safety events
+- Criteria: Zero preventable safety events (never tie it to reported injuries)
 - Purpose: Reinforce safe driving
 
-**Efficiency Bonus:**
-- Amount: $0.50-$2.00 per stop over target
-- Criteria: Exceed SPH goals
-- Purpose: Reward productivity
-- Example: Target 18 SPH, bonus for 20+ SPH
+**Efficiency Bonus (use with caution):**
+- Do not pay per stop or for finishing fast. It rewards speeding and skipped breaks
+- If used, require clean safety, delivery quality, and break records first, and pay a flat weekly amount
+- Purpose: Reward organization, not speed
 
 **Rescue Bonus:**
 - Amount: $20-$50 per rescue
@@ -166,7 +168,7 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 
 **Perfect Attendance:**
 - Amount: $50-$150/month
-- Criteria: No absences, on-time every day
+- Criteria: No unexcused absences, on-time every day (do not count legally protected leave)
 - Purpose: Reduce absenteeism
 
 **Top Performer:**
@@ -184,16 +186,18 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 
 **Profit Sharing:**
 - Amount: 1-5% of company profits
-- Distributed based on performance/tenure
+- Distributed by a written formula. Ask counsel first: a promised share of profit can also affect the regular rate
 - Purpose: Align interests
 - Creates ownership mentality
 
 ### Management Compensation
 
+**A salary does not by itself remove overtime.** To be exempt, the person must pass a duties test and earn at least $684 a week ($35,568 a year) under the federal rule; some states require much more. Many dispatchers and lead drivers will not meet the duties test and are owed overtime.
+
 **Dispatcher:**
-- Hourly: $18-$25/hour
-- Salary: $40,000-$55,000/year
-- Bonus: 5-10% based on scorecard
+- Hourly: $20-$26/hour
+- Annual equivalent: about $42,000-$54,000 at 40 hours
+- Bonus: tied to agreed goals (included in the regular rate if non-exempt)
 
 **Operations Manager:**
 - Salary: $50,000-$75,000/year
@@ -201,8 +205,8 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - Potential equity: For key people
 
 **Lead Driver/Supervisor:**
-- Hourly: $22-$28/hour
-- Small salary premium over drivers
+- Hourly: $24-$28/hour
+- Small premium over drivers
 - Leadership bonus: $200-$500/month
 
 ## Payroll Processing
@@ -214,9 +218,10 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 **Weekly (Recommended for DSPs):**
 - Pay every Friday
 - 52 pay periods/year
-- Preferred by drivers
+- Often preferred by drivers
 - More admin work
-- Better cash flow management
+- Matches weekly settlements
+- Some states require weekly pay for certain workers (New York requires it for manual workers unless the state approves otherwise)
 
 **Bi-Weekly:**
 - Every other Friday
@@ -236,7 +241,7 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - Drivers expect weekly pay
 - Competitive advantage
 - Better for driver cash flow
-- Industry standard
+- Common in the industry
 
 ### Payroll Processing Steps
 
@@ -246,6 +251,7 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - Track hours daily
 - Monitor overtime
 - Record bonuses earned
+- The FLSA workweek is any fixed 168-hour period. Amazon's operating week may differ from your payroll week; pick one and do not shift it to avoid overtime
 
 **Monday Morning: Payroll Prep**
 - Finalize hours for previous week
@@ -282,9 +288,8 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - YTD totals
 
 **Retention:**
-- Keep 3-4 years minimum
-- Digital and physical backups
-- Secure storage
+- Payroll records 3 years, time cards 2 years, employment tax records 4 years at minimum; state law may be longer
+- Backed-up, secure storage
 - Ready for audits
 
 ## Benefits Administration
@@ -292,21 +297,21 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 ### Required Benefits
 
 **Workers' Compensation Insurance:**
-- Required in all states
+- Required in nearly every state; Texas allows private employers to opt out with notice (see [Chapter 7](./07-hr-compliance.md))
 - Covers on-the-job injuries
-- Cost: $5,000-$15,000 per driver annually
-- Premium based on claims history
+- Cost: rate per $100 of payroll, set by state, class code, and your claims history; get a quote
 
 **Unemployment Insurance:**
 - Required federal/state program
 - Pay into system for laid-off workers
 - Rate based on experience
-- Cost: 1-10% of wages
+- Cost: a state-assigned rate, applied only up to the state's wage base
 
 **Social Security & Medicare:**
 - Employer matches employee contribution
 - 7.65% of wages (6.2% SS + 1.45% Medicare)
-- No wage limit on Medicare
+- Social Security applies up to $184,500 of wages per employee in 2026 and $192,300 in 2027 ([SSA](https://www.ssa.gov/oact/cola/cbb.html))
+- No wage limit on Medicare; withhold an extra 0.9% from employees paid over $200,000
 - Cost: 7.65% of gross payroll
 
 ### Health Insurance
@@ -314,9 +319,11 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 **Requirements:**
 
 **ACA Employer Mandate:**
-- Applies if 50+ full-time equivalent employees
-- Must offer affordable health insurance
-- Or pay penalty ($2,750-$4,120 per employee)
+- Applies if you averaged 50+ full-time equivalent employees last year. Full-time means 30+ hours a week, and part-time hours count toward the total
+- Must offer affordable, minimum-value coverage to at least 95% of full-time employees
+- Or risk a penalty. 2026: $3,340 per full-time employee (minus the first 30) for not offering, or $5,010 per employee who gets subsidized Marketplace coverage. 2027: $3,780 and $5,670 ([Rev. Proc. 2026-22](https://www.irs.gov/pub/irs-drop/rp-26-22.pdf))
+- Affordable means the employee's share of self-only coverage is no more than 9.96% of household income in 2026 and 10.22% in 2027 (employers use safe harbors)
+- Report on Forms 1094-C and 1095-C
 
 **Small DSPs (<50 FTEs):**
 - Not required to offer insurance
@@ -327,31 +334,34 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 
 **Group Health Insurance:**
 - Through insurance broker
-- Typically need 2-5 employees minimum
-- Employer pays 50-100% of premium
+- Minimum group size and participation rules vary by state and carrier
+- Employer usually pays a set share of the premium
 - Employees pay remainder
 
-**Costs (Monthly Premium):**
-- Single coverage: $300-$600/month
-- Family coverage: $800-$1,500/month
-- Employer portion: $200-$1,000+/employee/month
+**Costs (2026 national averages across employers, [KFF survey](https://www.kff.org/health-costs/2026-employer-health-benefits-survey/)):**
+- Single coverage: $9,804 a year, about $817/month
+- Family coverage: $28,303 a year, about $2,359/month
+- Employers paid on average $8,132 of the single premium, about $678/month
+- Your quote will depend on age, location, and plan design
 
 **QSEHRA (Qualified Small Employer HRA):**
+- Only for employers with fewer than 50 full-time equivalents that offer no group health plan
 - Reimburse employees for individual insurance
-- Up to $5,850/year individual, $11,800 family (2024)
-- Tax-advantaged for employer and employee
-- Simpler than group insurance
-- Good for small DSPs
+- Up to $6,450 self-only and $13,100 family in 2026 ($6,700 and $13,550 reported for 2027)
+- Tax-free to employees who have qualifying coverage
+- Can be simpler than group insurance
+
+**ICHRA (Individual Coverage HRA):** no size limit and no dollar cap. Can satisfy the ACA mandate if affordable
 
 **Health Insurance Marketplace:**
 - Employees buy individual insurance
-- May qualify for subsidies
+- May qualify for subsidies (the enhanced credits ended after 2025, so many people pay more than before)
 - No employer cost
 - Less attractive for recruitment
 
 **Recommendation:**
 - Offer group insurance if 10+ employees
-- Consider QSEHRA if 5-9 employees
+- Compare QSEHRA or ICHRA if group quotes are too high
 - Marketplace only if smaller
 
 ### Retirement Benefits
@@ -365,33 +375,33 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - Builds wealth for team
 
 **Costs:**
-- Setup: $500-$2,000
-- Administration: $1,000-$5,000/year
-- Matching: 0-6% of employee contributions
+- Setup and administration: get quotes (see [Chapter 10](./10-401k-retirement.md))
+- Matching: optional unless you choose a safe harbor design
 - Common match: 50% up to 6% = 3% of salary
+- Startup tax credits can cover much of the early cost for small employers
 
 **Providers:**
-- Guideline ($49/month + $8/participant)
-- Human Interest ($120/month + $8/participant)
+- Guideline (now owned by Gusto)
+- Human Interest
 - Vanguard (for larger employers)
 - Fidelity, Charles Schwab
 
 **When to Offer:**
-- Year 2+ when profitable
-- 15+ employees
+- When profitable and stable
+- Sooner if your state requires private employers to offer a plan or join a state program (see Chapter 10)
 - Strong retention tool
 - Demonstrates commitment
 
 **Safe Harbor 401(k):**
-- Automatically passes IRS non-discrimination tests
+- Generally satisfies the annual contribution (ADP/ACP) tests
 - Requires employer contribution
-- Simpler administration
+- Simpler administration, though other plan rules still apply
 - Good for DSPs
 
 **SIMPLE IRA:**
-- Alternative for small employers (<100 employees)
+- Alternative for small employers (100 or fewer employees earning $5,000+ last year)
 - Lower administrative burden
-- Required employer contribution (2-3%)
+- Required employer contribution (up to 3% match or 2% for everyone eligible)
 - Less flexibility than 401(k)
 
 ### Paid Time Off
@@ -418,14 +428,14 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 
 **Accrual:**
 - Earn hours per pay period
-- Example: 3.08 hours per week = 2 weeks/year
+- Example: 1.54 hours per week = 80 hours, or 2 weeks/year (3.08 hours per bi-weekly pay period)
 - Reduces risk
 - More complex tracking
 
 **State Requirements:**
 - Many states require sick leave
 - Accrual rates vary (1 hour per 30-40 worked)
-- Cannot be forfeited in some states
+- Some states, including California, treat accrued vacation as wages that cannot be forfeited
 - Check state law
 
 **DSP Recommendation:**
@@ -446,7 +456,6 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - Basic coverage: 1x annual salary
 - Cost: $10-$30/employee/month
 - Good recruitment tool
-- Relatively inexpensive
 
 **Dental & Vision:**
 - Lower priority than health
@@ -479,15 +488,15 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - Largest payroll tax
 
 **FUTA (Federal Unemployment):**
-- 6% on first $7,000 of wages
-- Credit reduces to 0.6% typically
+- 6.0% on first $7,000 of wages
+- Credit usually reduces it to 0.6%
 - $42 per employee annually
-- Minimal cost
+- California employers owe 2.1%, or $147, for 2026 because of a federal loan credit reduction ([Form 940 instructions](https://www.irs.gov/pub/irs-pdf/i940.pdf))
 
 **State Taxes:**
 
 **SUTA (State Unemployment):**
-- Varies by state: 0.5-10%
+- Rate and wage base vary by state
 - Based on claims experience
 - New employers: Assigned rate
 - Can increase with claims
@@ -500,22 +509,27 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 
 ### Tax Deposit Schedule
 
+**Never delay these deposits to cover other bills.** Income tax and FICA withheld from employees are held in trust. Owners and anyone else responsible for paying them can be personally liable for 100% of the unpaid amount, even through an LLC.
+
 **Frequency Based on Tax Liability:**
 
 **Monthly Depositor:**
-- Tax liability <$50,000 in lookback period
+- Total tax of $50,000 or less in the lookback period
 - Deposit by 15th of following month
-- Most new DSPs
+- New employers start here, but a growing DSP can move up quickly
 
 **Semi-Weekly Depositor:**
-- Tax liability ≥$50,000 in lookback period
-- Wed-Fri paydays: Deposit by Wed
-- Sat-Tue paydays: Deposit by Fri
-- Larger DSPs
+- Total tax of more than $50,000 in the lookback period
+- Wed-Fri paydays: Deposit by the following Wednesday
+- Sat-Tue paydays: Deposit by the following Friday
+- Many established DSPs
+
+**Next-Day Rule:**
+- If you accumulate $100,000 or more of tax on any day, deposit by the next business day
 
 **Electronic Deposits Required:**
-- EFTPS (Electronic Federal Tax Payment System)
-- Set up at eftps.gov
+- EFTPS (Electronic Federal Tax Payment System), your IRS business tax account, or your payroll provider
+- If a provider deposits for you, check your IRS account to confirm the money arrived. You stay liable if it does not
 - Schedule deposits in advance
 - Confirmation for records
 
@@ -523,9 +537,9 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 
 **Form 941 (Quarterly)**
 - Reports wages and taxes
-- Due: April 30, July 31, Oct 31, Jan 31
+- Due: April 30, July 31, Oct 31, Jan 31 (2027 dates that fall on a weekend: February 1, August 2 and November 1)
 - Reconciles deposits made
-- Must file even if no employees in quarter
+- Once you start, file every quarter, even with no wages, unless you file a final return or are a seasonal filer
 - Penalties for late filing
 
 **State Quarterly Returns:**
@@ -538,27 +552,31 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 
 **Form 940 (Annual Federal Unemployment)**
 - Reports FUTA tax
-- Due: January 31
+- Due: January 31 (February 1, 2027 for 2026, because January 31 is a Sunday)
 - Usually minimal tax due
 
 **W-2 Forms (Annual)**
 - Wage and tax statement for each employee
-- Due to employees: January 31
-- Due to SSA: January 31 (electronically)
+- Due to employees: January 31 (February 1, 2027 for 2026 forms)
+- Due to SSA: same date. E-file is required at 10 or more information returns in total
+- For 2026 forms, report qualified overtime premium in box 12 with code TT ([IRS](https://www.irs.gov/newsroom/what-to-know-about-the-no-tax-on-overtime-deduction))
 - Copy to state if required
 
 **Form W-3 (Annual)**
 - Transmittal for W-2s
 - Accompanies W-2s to SSA
-- Due: January 31
+- Due: same date as W-2s
 
 **1099 Forms (if applicable)**
 - For independent contractors
 - DSPs typically don't use 1099 for drivers
 - May use for other services
-- Due: January 31
+- Threshold: $2,000 for payments made in 2026 and $2,100 for 2027 (it was $600 through 2025) ([IRS Pub. 15](https://www.irs.gov/publications/p15))
+- Form 1099-NEC due: January 31 (February 1, 2027 for 2026 forms)
 
 ### Compliance Checklist
+
+For dates, see the [2027 compliance calendar](./compliance-calendar-2027.md).
 
 **Every Payday:**
 - [ ] Process payroll accurately
@@ -577,8 +595,8 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - [ ] Review payroll tax rates
 
 **Annually:**
-- [ ] Issue W-2s (by Jan 31)
-- [ ] File W-2s with SSA (by Jan 31)
+- [ ] Issue W-2s (by Jan 31; Feb 1, 2027 for 2026)
+- [ ] File W-2s with SSA (same date)
 - [ ] File Form 940
 - [ ] Issue 1099s if applicable
 - [ ] Workers' comp audit
@@ -602,19 +620,19 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 - Address inefficiencies
 - Consider additional hires vs. OT
 
-**3. Productivity Incentives**
-- Bonus for efficiency
-- Rewards fast, quality work
-- Reduces overall labor cost per package
+**3. Productivity Support**
+- Better load-out, organization, and route familiarity
+- Rewards for quality and safety, not raw speed
+- Fewer rescues and return trips
 
 **4. Reduce Turnover**
-- Hiring costs: $1,000-$2,500 per driver
-- Training costs: $1,500-$3,000
+- Hiring costs: $1,000-$2,500 per driver (estimate)
+- Training costs: $1,500-$3,000 (estimate)
 - Productivity loss during ramp-up
 - Retention saves significantly
 
 **5. Benefits Optimization**
-- Self-funded insurance (if large enough)
+- Self-funded insurance only with professional advice and stop-loss cover
 - High-deductible health plans with HSA
 - Negotiate group rates
 - Review annually
@@ -623,40 +641,41 @@ Payroll is your largest expense (60-70% of revenue) and must be managed precisel
 
 **Total Loaded Cost Per Hour:**
 
-**Example Driver @ $20/hour:**
-- Base wage: $20.00
-- Payroll taxes (7.65%): $1.53
-- Workers' comp (~8%): $1.60
-- Unemployment (~3%): $0.60
+**Example Driver @ $24/hour (illustrative):**
+- Base wage: $24.00
+- Social Security and Medicare (7.65%): $1.84
+- Workers' comp (assumed 5%; use your quote): $1.20
+- Unemployment (assumed 3%; lower once wage bases are met): $0.72
 - Health insurance: $4.00-$8.00/hour
 - Other benefits: $1.00-$2.00/hour
-- **Total Loaded Cost: $28.73-$33.73/hour**
+- **Total Loaded Cost: $32.76-$37.76/hour** (before overtime, bonuses, and paid time off)
 
 **Rule of Thumb:**
-- Add 35-50% to base wage for total cost
-- Use for budgeting and profitability analysis
+- With benefits, this example adds about 36-57% to the base wage
+- The Chapter 2 model adds only 10% for payroll taxes and carries workers' comp in its insurance line. It includes no health insurance. If you offer benefits, add them, or the model overstates profit
 
-**Monthly Payroll Budget (10 drivers):**
+**Monthly Payroll Budget (10 full-time drivers, not 10 daily routes):**
 - 10 drivers × 40 hours × 4.3 weeks = 1,720 hours/month
-- 1,720 hours × $30/hour loaded = $51,600/month
+- 1,720 hours × $35/hour loaded = $60,200/month
 - Add management: $5,000-$10,000/month
-- **Total Payroll Budget: $56,600-$61,600/month**
+- **Total Payroll Budget: $65,200-$70,200/month**
+- Running 10 routes seven days a week takes about 3,000 paid hours a month, not 1,720
 
 ## Key Takeaways
 
 ✅ **Full-Service Payroll:** Worth the cost for compliance and time savings
 
-✅ **Weekly Pay:** Industry standard, competitive advantage
+✅ **Weekly Pay:** Common in this industry and valued by drivers
 
 ✅ **Track Everything:** Time, bonuses, deductions - accuracy critical
 
-✅ **Competitive Comp:** Top 25% of market for best retention
+✅ **Competitive Comp:** Know your market, then check that your rate card can carry it
 
 ✅ **Benefits Matter:** Health insurance and 401(k) keep top performers
 
 ✅ **Tax Compliance:** Never miss deadlines - penalties are severe
 
-✅ **Know True Costs:** Loaded cost 35-50% above base wage
+✅ **Know True Costs:** Loaded cost with benefits runs well above the base wage; calculate yours
 
 ✅ **Control Overtime:** Budget killer if not monitored
 

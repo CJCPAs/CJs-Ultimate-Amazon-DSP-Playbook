@@ -14,6 +14,8 @@
 
 ## Weekly Performance Dashboard
 
+*Targets marked "Portal" come from your own DSP portal; Amazon does not publish them and they change. Other targets are this playbook's starting points, so adjust them. Mentor's top score is 850 (2021 reporting); Netradyne's GreenZone runs to 1,000. Record which one you use.*
+
 ### Core Metrics
 
 | Metric | Mon | Tue | Wed | Thu | Fri | Sat | Sun | Weekly Avg | Target | Status |
@@ -21,14 +23,14 @@
 | **Routes Completed** | | | | | | | | | 100% | |
 | **Packages Delivered** | | | | | | | | | | |
 | **Stops Per Hour** | | | | | | | | | 18-22 | |
-| **On-Time %** | | | | | | | | | >98% | |
-| **POD Compliance %** | | | | | | | | | >99.5% | |
+| **On-Time %** | | | | | | | | | Portal | |
+| **POD Compliance %** | | | | | | | | | Portal | |
 
 ### Safety Metrics
 
 | Metric | Mon | Tue | Wed | Thu | Fri | Sat | Sun | Weekly Total | Target | Status |
 |--------|-----|-----|-----|-----|-----|-----|-----|--------------|--------|--------|
-| **Mentor Score** | | | | | | | | | >850 | |
+| **Mentor Score** | | | | | | | | | 800+ | |
 | **Seatbelt Events** | | | | | | | | | 0 | |
 | **Speeding Events** | | | | | | | | | 0 | |
 | **Hard Brakes** | | | | | | | | | <3 | |
@@ -39,8 +41,8 @@
 
 | Metric | This Week | Last Week | 4-Week Avg | Target | Trend |
 |--------|-----------|-----------|------------|--------|-------|
-| **DPMO** | | | | <1000 | ↑↓→ |
-| **DNR Rate** | | | | <0.15% | ↑↓→ |
+| **DPMO** | | | | Portal | ↑↓→ |
+| **DNR Rate** | | | | Portal | ↑↓→ |
 | **Customer Escalations** | | | | 0 | ↑↓→ |
 | **RTS Packages** | | | | <1% | ↑↓→ |
 | **Rescues Needed** | | | | <10% | ↑↓→ |
@@ -60,6 +62,8 @@
 | Friday | | [ ] Worked [ ] Off | [ ] Yes [ ] No [ ] N/A | |
 | Saturday | | [ ] Worked [ ] Off | [ ] Yes [ ] No [ ] N/A | |
 | Sunday | | [ ] Worked [ ] Off | [ ] Yes [ ] No [ ] N/A | |
+
+*Do not count protected absences (such as FMLA, legally required sick leave, workers' comp, military leave or jury duty) against a driver.*
 
 ### Attendance Summary
 
@@ -81,7 +85,7 @@
 
 | Tier | Criteria | This Driver |
 |------|----------|-------------|
-| **A-Player (Top 20%)** | All metrics at target, zero safety events, perfect attendance | [ ] |
+| **A-Player (Top 20%)** | All metrics at target, zero safety events, reliable attendance | [ ] |
 | **B-Player (Middle 60%)** | Most metrics at target, occasional coaching needed | [ ] |
 | **C-Player (Bottom 20%)** | Multiple metrics below target, frequent issues | [ ] |
 
@@ -102,10 +106,12 @@
 | Bonus Type | Criteria | Met? | Amount |
 |------------|----------|------|--------|
 | Perfect Safety | Zero safety events | [ ] Yes [ ] No | $ |
-| Perfect Attendance | No absences, on-time | [ ] Yes [ ] No | $ |
-| Efficiency Bonus | SPH > 20 | [ ] Yes [ ] No | $ |
+| Attendance | No unexcused absences, on-time (do not penalize protected leave) | [ ] Yes [ ] No | $ |
+| Efficiency Bonus | Route completed, all breaks taken, zero safety events | [ ] Yes [ ] No | $ |
 | Zero Defects | No DPMO events | [ ] Yes [ ] No | $ |
 | **Total Weekly Bonus** | | | **$** |
+
+*Payroll note: bonuses promised in advance for safety, attendance or output must be included in the [regular rate](https://www.dol.gov/agencies/whd/fact-sheets/56c-bonuses) when overtime is calculated. A bonus tied to speed alone can encourage skipped breaks and unsafe driving.*
 
 ### Monthly Bonus Tracking
 
@@ -222,6 +228,6 @@
 
 ---
 
-*Template Version: 1.0*
+*Template Version: 1.0 | Last Updated: December 2026*
 *Complete weekly, review monthly*
 *Use for 1:1 meetings and performance discussions*

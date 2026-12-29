@@ -2,7 +2,7 @@
 
 ## Overview
 
-Your fleet is your second-largest expense after labor. Proper vehicle management affects profitability, safety, compliance, and operational capability. This chapter covers acquisition, maintenance, tracking, and optimization strategies.
+Your fleet is one of the largest expenses for an Amazon Delivery Service Partner (DSP) after labor. Proper vehicle management affects profitability, safety, compliance, and operational capability. This chapter covers acquisition, maintenance, tracking, and optimization strategies. Costs without a source link are the author's estimates; Amazon-negotiated lease rates are not public.
 
 ## Table of Contents
 
@@ -18,17 +18,18 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 ### Amazon-Approved Vehicles
 
 **Primary Options:**
-- Mercedes-Benz Sprinter (most common)
-- Ford Transit (popular alternative)
+- Mercedes-Benz Sprinter
+- Ford Transit
 - Ram ProMaster
-- Rivian electric vans (select markets)
+- Rivian electric vans: more than 40,000 in Amazon's network as of Q2 2026 ([InsideEVs](https://insideevs.com/news/803324/rivian-van-amazon-fleet-update-q2-2026/))
+- Ask Amazon which models your station uses and whether electric vans come with depot charging
 
 **Specifications:**
 - Cargo capacity: 350-500 cubic feet
-- GVWR: 10,000 pounds typically
-- Amazon branding required
-- Backup cameras mandatory
-- Netradyne/Mentor compatible
+- **GVWR matters legally.** Most of these vans are rated at 10,000 lb or less. At **10,001 lb or more**, federal motor carrier rules (USDOT number, driver files, inspections) can apply and overtime rules can change. Read the door-jamb label on every van; see [Chapter 14](./14-safety-compliance.md)
+- Amazon branding required on program vans
+- Backup cameras
+- Compatible with the required camera and safety apps
 
 ### Lease vs. Purchase Analysis
 
@@ -36,17 +37,17 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 
 **Advantages:**
 - Lower upfront capital ($3K-$6K per vehicle)
-- Maintenance often included
+- Maintenance sometimes included
 - Newer vehicles (less downtime)
-- Easier to scale up/down
-- Branding typically included
+- Easier to scale up/down, if the lease allows early return
+- Branding often included
 - Warranty coverage
 
 **Disadvantages:**
 - Higher monthly cost ($1,000-$1,500/vehicle)
 - No equity building
 - Mileage restrictions (typically 50K-60K/year)
-- Early termination fees
+- Early termination fees. Check what you owe if your DSP agreement ends or your routes are cut
 - Less control over vehicle
 
 **Cost Example (per vehicle):**
@@ -68,13 +69,15 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 - Maintenance responsibility
 - Depreciation risk
 - Harder to scale
-- Self-insure for repairs
+- You pay for repairs after warranty
 
 **Cost Example (per vehicle):**
 - Purchase: $40,000
-- Financing (5 years @ 7%): $792/month
+- Financing (5 years @ 7%, nothing down): $792/month
 - Maintenance: $200-$400/month
-- 5-year total: $59,520 + maintenance
+- 5-year total: $47,523 of payments, plus $12,000-$24,000 of maintenance, less resale value
+
+**Tax note:** a purchased van acquired after January 19, 2025 can qualify for 100% bonus depreciation in the year placed in service ([IRS Notice 2026-11](https://www.irs.gov/pub/irs-drop/n-26-11.pdf)). Lease payments are generally deducted as paid. A deduction does not turn a bad purchase into a good one; ask your CPA to compare after-tax cash flow.
 
 **Recommendation:**
 - **New DSPs:** Lease for first 1-2 years
@@ -83,25 +86,21 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 
 ### Amazon Vehicle Programs
 
-**Amazon Logistics Vehicle Lease:**
+**Amazon-Negotiated Leases:**
 - Partnerships with leasing companies
-- Preferred pricing
+- Negotiated pricing
 - Amazon-ready vehicles
-- Maintenance packages
-- Deducted from weekly settlements
+- Maintenance packages may be available
+- Ask how payments are collected
 
-**Rental Programs:**
-- Week-to-week availability
-- Pay per use
-- No long-term commitment
+**Rental Vans (when available):**
+- Short commitment
 - Higher cost but flexible
-- Good for peak season
+- Useful for peak season
 
 **Application Process:**
-- Apply through DSP portal
-- Credit check required
-- Approval in 1-2 weeks
-- Delivery 4-8 weeks
+- Follow the steps in your DSP portal
+- Ask about credit checks, approval time, and delivery lead time, and allow several weeks
 
 ## Maintenance Programs
 
@@ -121,8 +120,8 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 - Fluid top-off
 
 **Monthly:**
-- Oil change (or per manufacturer schedule)
-- Tire rotation
+- Mileage check against the manufacturer's oil and service schedule (at 4,500 miles a month, intervals come up quickly)
+- Tire tread check; rotate at the manufacturer's interval
 - Brake inspection
 - Battery test
 - Filter changes (air, cabin)
@@ -137,7 +136,7 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 **Annually:**
 - Full vehicle inspection
 - Major service (per manufacturer)
-- DOT inspection (if required)
+- State inspection where required. An annual federal inspection applies to vehicles of 10,001 lb GVWR or more in interstate commerce. Texas still requires annual inspections for commercial vehicles
 - Replace wear items
 - Deep cleaning/detailing
 
@@ -145,8 +144,8 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 
 **Preferred Options:**
 
-**National Chains:**
-- Pep Boys (DSP discount programs)
+**National Chains (ask each about fleet accounts):**
+- Pep Boys
 - Firestone Complete Auto Care
 - Midas
 - Meineke
@@ -231,7 +230,7 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 
 4. **Emergency Plan**
    - Vehicle rental relationships
-   - Backup DSP partnerships
+   - Arrangements with other operators, if Amazon and your insurer allow them
    - Amazon contingency options
    - Driver shuttling procedures
 
@@ -249,15 +248,15 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 
 **Software Options:**
 
-**Fleetio ($3-$5/vehicle/month):**
+**Fleetio (per-vehicle monthly fee; check current pricing):**
 - Comprehensive features
 - Mobile app
 - Integrations
 - Reporting
 
-**KeepTruckin/Motive ($20-$35/month):**
+**Motive (formerly KeepTruckin; get a quote):**
 - GPS tracking included
-- ELD compliance
+- ELD compliance (generally not needed for vans under 10,001 lb)
 - Maintenance management
 - Driver behavior
 
@@ -277,7 +276,7 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 - Diagnostics
 
 **Providers:**
-- Netradyne/Mentor (Amazon required)
+- Netradyne cameras and the Mentor app (follow current Amazon requirements)
 - Verizon Connect
 - Samsara
 - GPS Trackit
@@ -322,21 +321,23 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 
 ### Fuel Cost Control
 
-**Average Consumption:**
-- 10-12 MPG typical for vans
-- 200-250 miles per route
-- 20-25 gallons per route
-- $70-$90 fuel cost per route (@ $3.50/gal)
+**Illustrative Consumption (gas or diesel van):**
+- 10-12 MPG
+- 150 miles per route
+- 12.5-15 gallons per route
+- $43.75-$52.50 fuel cost per route (@ $3.50/gal)
 
-**Monthly Fuel Budget (10 vehicles):**
-- 22 workdays × 10 vehicles × $80 = $17,600
-- Annual: $211,200
+**Monthly Fuel Budget (10 daily routes, 7-day operation):**
+- 30 days × 10 routes × $52.50 = $15,750
+- Annual: $189,000
+
+Use your own odometer readings and local fuel price. Electric vans replace this line with charging cost.
 
 **Cost Control Strategies:**
 
 1. **Fuel Card Programs**
    - Fleet cards (Shell, BP, WEX)
-   - Negotiated discounts (5-10¢/gallon)
+   - Negotiated discounts (confirm the current rate and fees)
    - Detailed tracking
    - Fraud prevention
 
@@ -344,7 +345,7 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
    - Fill at low-price stations
    - Avoid highway prices
    - Monitor price apps
-   - Buy at end of week
+   - Fuel at the end of shift so vans are ready
 
 3. **Driver Training**
    - Efficient driving habits
@@ -353,7 +354,7 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
    - Route planning
 
 4. **Vehicle Maintenance**
-   - Proper tire pressure (+3% MPG)
+   - Proper tire pressure
    - Regular tune-ups
    - Air filter changes
    - Reduce weight
@@ -370,7 +371,7 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 
 **Shell Fleet Navigator:**
 - Shell/participating stations
-- 5-10¢ discount
+- Discounts vary by program and volume
 - Rewards program
 - Good reporting
 
@@ -392,11 +393,9 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 ### Safety Equipment
 
 **Required:**
-- Netradyne/Mentor camera system
+- Camera system required by your program
 - Backup cameras
-- Fire extinguisher
-- First aid kit
-- Warning triangles/flares
+- Fire extinguisher, first aid kit, and warning triangles (federal rules require extinguishers and warning devices on commercial motor vehicles of 10,001 lb or more; good practice on every van)
 - DOT markings (if required)
 
 **Recommended:**
@@ -460,12 +459,12 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 
 **Typical Lifespan:**
 - Leased: 3-5 years (return or purchase)
-- Owned: 5-10 years (200K-300K miles)
+- Owned: 200K-300K miles, which is about 4-5.5 years at 4,500 miles a month (longer at lower mileage)
 - Amazon DSP: High mileage accelerates wear
 
 **Retirement Criteria:**
 - Mileage: 200K+ miles
-- Age: 8-10 years
+- Age: 8-10 years, if low mileage lets a van last that long
 - Reliability: Frequent breakdowns
 - Cost: Maintenance exceeds value
 - Safety: Systems failing
@@ -473,20 +472,20 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 ### Replacement Strategy
 
 **Rolling Replacement:**
-- Replace 10-20% of fleet annually
+- Replace about 20-25% of owned vans annually at 4,500 miles a month (less at lower mileage)
 - Maintains mixed age fleet
 - Predictable costs
 - Avoids mass replacement
 
 **Example (20-vehicle fleet):**
-- Year 1: Replace 2-4 oldest vehicles
-- Year 2: Replace next 2-4
+- Year 1: Replace 4-5 oldest vehicles
+- Year 2: Replace next 4-5
 - Continuous cycle
 - Always have reliable fleet
 
 **Budgeting:**
 - Set aside monthly for replacement
-- $500/vehicle/month reserve
+- $500/vehicle/month reserve for owned vans (illustrative)
 - 20 vehicles × $500 = $10K/month
 - $120K/year replacement fund
 
@@ -495,9 +494,10 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 **Options for Old Vehicles:**
 
 **Sell:**
-- Private party (highest value)
+- Private sale (often the highest value)
 - Wholesale (quick, lower value)
-- Online (Carvana, Vroom)
+- Online vehicle marketplaces that accept commercial vans
+- Remove Amazon branding first
 
 **Trade-In:**
 - Dealer credit
@@ -522,7 +522,7 @@ Your fleet is your second-largest expense after labor. Proper vehicle management
 
 ✅ **Track Everything:** Know cost per mile, maintenance per vehicle
 
-✅ **Fuel Management:** 10% savings = $20K+ annually
+✅ **Fuel Management:** On the example above, a 10% saving is about $19K annually for 10 daily routes
 
 ✅ **Spare Vehicles:** 10% spare ratio ensures operational continuity
 

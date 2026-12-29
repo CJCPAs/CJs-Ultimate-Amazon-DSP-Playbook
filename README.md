@@ -8,7 +8,7 @@
 
 ---
 
-## The Definitive Open-Source Guide for Amazon DSP Owners
+## An Open-Source Guide for Amazon DSP Owners
 
 *A CJCPAs Community Resource — Making complex DSP operations more understandable.*
 
@@ -22,21 +22,22 @@ A community-driven operational guide for Amazon DSP owners — covering business
 
 ---
 
-Welcome to the most comprehensive resource for Amazon Delivery Service Partner (DSP) owners. This playbook covers everything you need to know to **start, operate, scale, and exit** a successful Amazon DSP business.
+Welcome to a free resource for Amazon Delivery Service Partner (DSP) owners. This playbook covers the main things to understand when you **evaluate, start, operate, scale, and exit** an Amazon DSP business. It is for people thinking about applying, new owners, and current owners and managers.
+
+*DSP here means **Delivery Service Partner** (package delivery), not Amazon's advertising product, the Demand-Side Platform. Legal and tax content covers the United States only. Unsourced dollar figures are planning estimates. Last updated: December 2026.*
 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 [![Version](https://img.shields.io/badge/version-1.1.0-blue.svg)](./CHANGELOG.md)
 
 ---
 
-## What's New in v1.1.0
+## What Changed in December 2026
 
-- **Quick Start Guide** - Your first 90 days survival guide
-- **12 Ready-to-Use Templates** - Financial, HR, operations, and safety forms
-- **4 State Compliance Guides** - CA, TX, FL, NY detailed requirements
-- **Technology & Tools Guide** - Software comparisons and recommendations
-- **Comprehensive FAQ** - 40+ common questions answered
-- **401k & Retirement Chapter** - Complete retirement benefits guide
+- Every chapter, state guide and template was reviewed. Scorecard cut-offs, tier bonuses and other Amazon figures with no source were removed, and planning figures are labelled as estimates
+- Wage, tax, benefit and retirement figures updated for 2026 and 2027, with source links
+- New: [financial projection spreadsheet](./templates/financial-projection-template.xlsx), [Before You Sign worksheet](./templates/pre-launch/01-before-you-sign-worksheet.md) and [2027 compliance calendar](./docs/compliance-calendar-2027.md)
+
+**What this guide cannot tell you:** your rates, scorecard targets, insurance limits or contract terms. Amazon does not publish them. Use your own agreement and DSP portal. Many sources were read through search results rather than in full, so open the link before you rely on a figure. Details are in the [Changelog](./CHANGELOG.md).
 
 ---
 
@@ -44,10 +45,13 @@ Welcome to the most comprehensive resource for Amazon Delivery Service Partner (
 
 | I Want To... | Go Here |
 |-------------|---------|
-| **Get started FAST** | [Quick Start Guide](./docs/00-quick-start-guide.md) |
+| **Decide whether to sign** | [Before You Sign worksheet](./templates/pre-launch/01-before-you-sign-worksheet.md) |
+| **Test the numbers** | [Financial projection spreadsheet](./templates/financial-projection-template.xlsx) and [Chapter 2](./docs/02-financing.md) |
+| **Get started** | [Quick Start Guide](./docs/00-quick-start-guide.md) |
 | **Understand the business** | [Introduction](#introduction) |
 | **Download templates** | [Templates](./templates/README.md) |
 | **Check compliance by state** | [State Guides](./docs/state-guides/README.md) |
+| **See filing deadlines** | [2027 Compliance Calendar](./docs/compliance-calendar-2027.md) |
 | **Find answers to questions** | [FAQ](./docs/faq.md) |
 | **See what tools to use** | [Technology Guide](./docs/technology-guide.md) |
 
@@ -72,7 +76,7 @@ Welcome to the most comprehensive resource for Amazon Delivery Service Partner (
 
 ### Risk & Finance
 9. [Insurance & Risk Management](./docs/09-insurance-risk.md)
-10. [401k & Retirement Benefits](./docs/10-401k-retirement.md) - *NEW*
+10. [401k & Retirement Benefits](./docs/10-401k-retirement.md)
 11. [Cash Flow Management](./docs/11-cash-flow.md)
 
 ### Advanced Operations
@@ -86,13 +90,14 @@ Welcome to the most comprehensive resource for Amazon Delivery Service Partner (
 17. [Exit Planning](./docs/17-exit-planning.md)
 
 ### Resources
-- [FAQ](./docs/faq.md) - *NEW*
-- [Technology & Tools Guide](./docs/technology-guide.md) - *NEW*
-- [State Compliance Guides](./docs/state-guides/README.md) - *NEW (CA, TX, FL, NY)*
+- [FAQ](./docs/faq.md)
+- [Technology & Tools Guide](./docs/technology-guide.md)
+- [State Compliance Guides](./docs/state-guides/README.md) - California, Texas, Florida, New York
+- [2027 Compliance Calendar](./docs/compliance-calendar-2027.md)
 - [Glossary & Terminology](./docs/glossary.md)
 - [KPI Benchmarks](./docs/kpi-benchmarks.md)
-- [Templates & Checklists](./templates/README.md) - *12 ready-to-use templates*
-- [Case Studies](./case-studies/README.md)
+- [Templates & Checklists](./templates/README.md)
+- [Case Studies](./case-studies/README.md) - illustrative scenarios, not verified results
 - [Changelog](./CHANGELOG.md)
 
 ---
@@ -101,17 +106,17 @@ Welcome to the most comprehensive resource for Amazon Delivery Service Partner (
 
 ### What is an Amazon DSP?
 
-An Amazon Delivery Service Partner (DSP) is an independent business owner who operates their own delivery business to fulfill Amazon packages. DSPs are contracted by Amazon to deliver packages using Amazon-branded vans and technology, but they maintain independent business operations.
+An Amazon Delivery Service Partner (DSP) is an independent business owner who operates their own delivery business to fulfill Amazon packages. DSPs are contracted by Amazon to deliver packages using Amazon-branded vans and technology, but they maintain independent business operations. Whether Amazon is also a legal employer of DSP drivers is [being contested](./docs/faq.md).
 
 ### Why This Playbook?
 
-Running a successful DSP requires mastering multiple disciplines: operations, finance, HR, compliance, technology, and relationship management. This playbook consolidates **years of industry knowledge, best practices, and proven strategies** into one comprehensive resource.
+Running a successful DSP requires mastering multiple disciplines: operations, finance, HR, compliance, technology, and relationship management. This playbook brings practical guidance on all of them into one place.
 
 ### Who Should Use This Guide?
 
 | If You Are... | Start With... |
 |---------------|---------------|
-| **Evaluating the opportunity** | [Quick Start Guide](./docs/00-quick-start-guide.md), [FAQ](./docs/faq.md) |
+| **Evaluating the opportunity** | [Before You Sign worksheet](./templates/pre-launch/01-before-you-sign-worksheet.md), [Quick Start Guide](./docs/00-quick-start-guide.md), [FAQ](./docs/faq.md) |
 | **In your first 12 months** | [Quick Start Guide](./docs/00-quick-start-guide.md), [Scorecard Mastery](./docs/03-scorecard-mastery.md) |
 | **Looking to optimize** | [Scorecard Mastery](./docs/03-scorecard-mastery.md), [Driver Retention](./docs/06-driver-recruitment.md) |
 | **Managing multiple DSPs** | [Scaling Strategies](./docs/16-scaling-strategies.md) |
@@ -124,16 +129,16 @@ Running a successful DSP requires mastering multiple disciplines: operations, fi
 Before diving into the chapters, understand these fundamental truths:
 
 ### 1. Scorecard Is Everything
-Your Amazon scorecard determines route allocation, bonuses, and contract renewal. A DSP at "Fantastic Plus" earns **$500,000+ more annually** than one at "Great."
+Your Amazon scorecard affects performance pay, your standing with Amazon, and whether you keep the contract. Amazon does not publish the weights or thresholds, so work from the ones in your own DSP portal.
 
 ### 2. Drivers Are Your Business
 You're not in the delivery business—you're in the **people business**. Your drivers' performance IS your scorecard.
 
-### 3. Cash Flow Kills More DSPs Than Bad Performance
-Amazon pays weekly, but you'll need **8-12 weeks of operating capital** before you're cash-flow positive. Budget $75,000-$150,000, not Amazon's $30K minimum.
+### 3. Running Out of Cash Can End a Good Operation
+Plan for **8-12 weeks of operating capital** before you're cash-flow positive. This guide suggests $75,000-$150,000 for a 5-10 van start (estimate). Amazon advertises startup costs ["as low as" $10,000](https://m.media-amazon.com/images/G/01/DSP2022/assets/desktop/DSP_US_Brochure.pdf) and requires proof of [$30,000 in liquid assets](https://business.amazon.com/en/blog/amazon-delivery-service-partner-program); neither is a safe budget by itself.
 
 ### 4. Safety Is Non-Negotiable
-One serious accident can destroy your business. One seatbelt violation drops your scorecard. Build a safety-first culture from day one.
+One serious accident can destroy your business. Seatbelt, speeding and distraction events count against your scorecard. Build a safety-first culture from day one.
 
 ### 5. Amazon Is Your Only Customer
 Unlike other businesses, you can't diversify. Amazon controls your routes, your pay, and your future.
@@ -142,9 +147,9 @@ Unlike other businesses, you can't diversify. Amazon controls your routes, your 
 
 ## Key Success Factors
 
-Based on analysis of top-performing DSPs:
+The areas this guide emphasizes:
 
-1. **Scorecard Excellence** - Maintain Fantastic Plus status
+1. **Scorecard Excellence** - Aim for the top tiers and hold them
 2. **Driver Quality** - Recruit, train, and retain exceptional people
 3. **Operational Efficiency** - Optimize routes, fleet, and processes
 4. **Financial Discipline** - Maintain positive cash flow and margins
@@ -157,9 +162,13 @@ Based on analysis of top-performing DSPs:
 
 ## Available Templates
 
-We've built **12 ready-to-use templates** you can start using today:
+Adapt these to your state and agreement before you use them.
+
+### Pre-Launch
+- [Before You Sign Worksheet](./templates/pre-launch/01-before-you-sign-worksheet.md) - What to ask, and a break-even test
 
 ### Financial
+- [Financial Projection Spreadsheet](./templates/financial-projection-template.xlsx) - 12-month profit and cash, 13-week launch forecast, sensitivity
 - [Startup Budget Calculator](./templates/financial/01-startup-budget-calculator.md) - Calculate your real capital needs
 - [Weekly Cash Flow Tracker](./templates/financial/02-weekly-cash-flow-tracker.md) - Track cash weekly
 - [Monthly P&L Template](./templates/financial/03-monthly-pnl-template.md) - Profit & loss statement
@@ -171,7 +180,7 @@ We've built **12 ready-to-use templates** you can start using today:
 
 ### Operations
 - [Daily Operations Checklist](./templates/operations/01-daily-operations-checklist.md) - Daily execution
-- [Vehicle Inspection Form](./templates/operations/02-vehicle-inspection-form.md) - DOT-compliant DVIR
+- [Vehicle Inspection Form](./templates/operations/02-vehicle-inspection-form.md) - DVIR-style daily vehicle check
 
 ### Safety
 - [Accident Report Form](./templates/safety/01-accident-report-form.md) - Incident documentation
@@ -187,14 +196,14 @@ We've built **12 ready-to-use templates** you can start using today:
 
 ## State Compliance Guides
 
-Employment laws vary significantly by state. We've created detailed guides for the major DSP markets:
+Employment laws vary significantly by state. These guides cover four states; other states are not covered yet:
 
 | State | Complexity | Key Issues |
 |-------|------------|------------|
-| [California](./docs/state-guides/california.md) | Very High | Daily OT, meal breaks, strict pay stubs |
-| [Texas](./docs/state-guides/texas.md) | Low | Business-friendly, minimal state requirements |
-| [Florida](./docs/state-guides/florida.md) | Low-Medium | Rising minimum wage, hurricane prep |
-| [New York](./docs/state-guides/new-york.md) | High | Weekly pay required, paid family leave |
+| [California](./docs/state-guides/california.md) | Very High | Daily OT, meal breaks, pay stubs, required notices and safety plans |
+| [Texas](./docs/state-guides/texas.md) | Low | Business-friendly, fewer state rules, but pay-stub, workers' comp and franchise filings still apply |
+| [Florida](./docs/state-guides/florida.md) | Low-Medium | $15 minimum wage, E-Verify at 25+ employees, hurricane prep |
+| [New York](./docs/state-guides/new-york.md) | High | Weekly pay required, spread-of-hours, paid family leave |
 
 [View All State Guides →](./docs/state-guides/README.md)
 
@@ -204,8 +213,9 @@ Employment laws vary significantly by state. We've created detailed guides for t
 
 ### Month 1: Foundation
 - [ ] Complete Amazon application and onboarding
+- [ ] Have an attorney review the agreement before you sign
 - [ ] Form legal entity and obtain EIN
-- [ ] Secure financing ($75,000+ recommended)
+- [ ] Secure financing ($75,000+ suggested; estimate)
 - [ ] Set up business bank accounts and accounting
 - [ ] Obtain business licenses and permits
 - [ ] Secure commercial auto insurance
@@ -216,7 +226,7 @@ Employment laws vary significantly by state. We've created detailed guides for t
 - [ ] Complete Amazon and internal training
 - [ ] Establish safety protocols
 - [ ] Begin route operations
-- [ ] Monitor scorecard metrics daily
+- [ ] Monitor safety and delivery events daily, and the scorecard weekly
 - [ ] Build Amazon station relationships
 
 ### Month 4-12: Optimization
@@ -341,7 +351,7 @@ You should **always** consult with qualified professionals when:
 
 ## Acknowledgments
 
-This playbook represents the collective wisdom of hundreds of DSP owners, operators, Amazon station staff, and industry professionals who have generously shared their knowledge and experience.
+Thank you to everyone who has contributed knowledge, corrections and time to this playbook. It is an independent resource and is not affiliated with or endorsed by Amazon.
 
 ---
 
@@ -351,7 +361,7 @@ This playbook represents the collective wisdom of hundreds of DSP owners, operat
 
 **Have questions?** → [FAQ](./docs/faq.md)
 
-**Ready to dive deep?** → [Business Formation](./docs/01-business-formation.md)
+**Setting up the business?** → [Business Formation](./docs/01-business-formation.md)
 
 **Want to contribute?** → [Contributing Guidelines](CONTRIBUTING.md)
 

@@ -2,7 +2,7 @@
 
 ## Overview
 
-Employment law compliance protects your business from lawsuits, fines, and penalties. This chapter covers federal and state requirements, best practices, and common pitfalls for DSP employers.
+Employment law compliance protects your business from lawsuits, fines, and penalties. This chapter covers federal and state requirements, best practices, and common pitfalls for DSP employers. It is a checklist for talking with your employment attorney, not a substitute for one. Federal figures are current to December 2026 unless noted.
 
 ## Table of Contents
 
@@ -37,18 +37,18 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 - Wage and hour protections
 
 **Misclassification Consequences:**
-- Back taxes and penalties (IRS)
-- Back wages (DOL)
-- Fines ($5,000-$25,000 per violation)
-- Lawsuits
+- Back taxes and penalties (IRS), with possible personal liability for unpaid withheld taxes
+- Back wages, and often an equal amount as liquidated damages (DOL)
+- State penalties, which can be charged per violation
+- Lawsuits, including class actions
 - Amazon contract termination
 
 ### Full-Time vs. Part-Time
 
-**Full-Time (40 hours/week):**
-- Benefits eligible
-- Overtime after 40 hours
-- More expensive but more stable
+**Full-Time:**
+- For the ACA employer mandate, full-time means an average of **30 or more hours a week**, not 40
+- Overtime is owed after 40 hours for any non-exempt employee
+- Higher benefit cost but more stable
 - Better retention typically
 
 **Part-Time (under 30 hours/week):**
@@ -68,39 +68,49 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 ### Fair Labor Standards Act (FLSA)
 
 **Minimum Wage:**
-- Federal: $7.25/hour (as of 2024)
-- State may be higher (use highest)
+- Federal: $7.25/hour (unchanged as of December 2026)
+- State or city may be higher (use highest)
 - Must pay at least minimum
-- Includes training time
+- Training, load-out, pre-trip and post-trip inspections, and return-to-station time all count as hours worked
 
 **Overtime:**
 - Required for hours over 40/week
-- Rate: 1.5x regular hourly rate
-- No exceptions for drivers
+- Rate: 1.5x the **regular rate**, which includes most bonuses, not just the base wage
+- **Van drivers get federal overtime.** The motor carrier exemption does not apply in a week when a driver works in whole or part on vehicles of 10,000 lb or less, which covers most DSP cargo vans ([DOL Fact Sheet 19](https://www.dol.gov/agencies/whd/fact-sheets/19-flsa-motor-carrier)). For heavier step vans, ask counsel; state law may still require overtime
+- A day rate or "10 hours guaranteed" plan does not remove overtime
 - Must track accurately
 
-**Example:**
+**Example without a bonus:**
 - Regular rate: $20/hour
 - Hours worked: 48
 - Pay: (40 × $20) + (8 × $30) = $1,040
 
+**Same week with a $100 safety or scorecard bonus** (method: [DOL Fact Sheet 56C](https://www.dol.gov/agencies/whd/fact-sheets/56c-bonuses)):
+- Straight pay: (48 × $20) + $100 = $1,060
+- Regular rate: $1,060 ÷ 48 = $22.08
+- Extra half-time for 8 overtime hours: $22.08 ÷ 2 × 8 = $88.33
+- Total: **$1,148.33**, not $1,140
+
+**Overtime tax deduction:** for 2025-2028, employees may deduct qualified overtime premium pay of up to $12,500 ($25,000 on a joint return) on their own income tax returns, subject to income limits. You still withhold payroll taxes, and you report the amount in W-2 box 12, code TT, starting with 2026 ([IRS](https://www.irs.gov/newsroom/what-to-know-about-the-no-tax-on-overtime-deduction)).
+
 **Record Keeping:**
 - Track all hours worked
-- Break time (if unpaid)
+- Break time (if unpaid). Do not auto-deduct a meal break that was not actually taken
 - Overtime accurately
-- Retain 3 years
+- Retain payroll records 3 years and time cards 2 years at minimum ([DOL Fact Sheet 21](https://www.dol.gov/agencies/whd/fact-sheets/21-flsa-recordkeeping)); state law may be longer
 
 **Child Labor:**
-- Minimum age: 18 for drivers (DOT requirement)
-- Amazon requirement: 21 years
+- Federal child labor rules generally bar minors under 18 from driving as a regular part of the job
+- Program or insurer minimum: 21 is commonly cited; confirm in your agreement and policy
 
 ### Title VII Civil Rights Act
+(Applies at 15 or more employees; many state laws apply sooner.)
 
 **Prohibits Discrimination Based On:**
 - Race
 - Color
 - Religion
-- Sex (including pregnancy)
+- Sex (including pregnancy, sexual orientation, and gender identity in hiring and firing)
 - National origin
 
 **Applies To:**
@@ -134,7 +144,7 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 
 **Delivery Driver Considerations:**
 - Must meet essential functions
-- Can lift 50 lbs repeatedly
+- Lifting up to 50 lbs repeatedly, with or without accommodation
 - Can drive safely
 - Can navigate/read
 - Physical demands
@@ -164,10 +174,10 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 - 1,250 hours worked (past 12 months)
 - Work at location with 50+ employees within 75 miles
 
-**Many DSPs Don't Meet Threshold**
-- Under 50 employees often
-- May not apply
-- Check state laws (may be stricter)
+**Count Before You Assume You Are Exempt**
+- A DSP is covered once it has 50+ employees in 20 or more workweeks of the current or prior year. A 20-van operation running seven days a week can pass 50, especially at peak
+- If you are covered, tell employees and post the notice
+- State leave laws often cover smaller employers
 
 **If Applicable:**
 - 12 weeks unpaid leave per year
@@ -182,9 +192,9 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 
 ### Workers' Compensation
 
-**Federal Requirements:**
-- Varies by state
-- Required in all states
+**Requirements:**
+- Set by state law, not federal law
+- Required in nearly every state. Texas lets private employers opt out ("non-subscribers"), but they must notify the state and their employees, and they lose key defenses if sued ([Texas Department of Insurance](https://www.tdi.texas.gov/wc/nonsubscriber.html)). Amazon's insurance requirements may still require coverage
 - Covers on-the-job injuries
 - No-fault system
 
@@ -198,7 +208,7 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 **Employer Responsibilities:**
 - Maintain insurance
 - Post notices
-- Report injuries (24-48 hours typically)
+- Report injuries promptly (deadlines vary by state)
 - Provide claim forms
 - No retaliation
 
@@ -206,18 +216,18 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 - Based on payroll
 - Industry classification code
 - Claims history
-- $5,000-$15,000 per driver annually
+- Rates vary widely by state, class code, and claims history. Get a quote; see [Chapter 9](./09-insurance-risk.md)
 
 ### Unemployment Insurance
 
 **Federal-State Program:**
 - All employers must participate
 - Tax on wages paid
-- Covers involuntary termination
+- Covers workers who lose a job through no fault of their own
 
 **Employer Tax:**
-- FUTA: 6% on first $7,000 (with credits)
-- SUTA: Varies by state (0.5-10%)
+- FUTA: 6.0% on first $7,000, usually 0.6% ($42 per employee) after the state credit. California employers owe more for 2026: 2.1%, or $147, because of its federal loan balance ([Form 940 instructions](https://www.irs.gov/pub/irs-pdf/i940.pdf))
+- SUTA: Rate and wage base vary by state
 - Experience rating affects rate
 
 **Claims Management:**
@@ -246,35 +256,48 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 - No retaliation
 
 **EEO-1 Reporting:**
-- Required if 100+ employees
-- Annual demographic report
-- Due March 31
-- Track demographics
+- Used to be a yearly demographic report for employers with 100+ employees
+- The EEOC did not open the filing portal in 2026, and in December 2026 it adopted a final rule ending the report, reported as effective February 9, 2027 ([Ogletree](https://ogletree.com/insights-resources/blog-posts/eeoc-adopts-final-rule-eliminating-eeo-1-reporting/), [Foley Hoag](https://foleyhoag.com/news-and-insights/publications/alerts-and-updates/2026/december/eeoc-finalizes-rule-ending-eeo-1-and-other-employer-demographic-reporting-requirements/))
+- Lawsuits over the rule are possible, so check [eeoc.gov](https://www.eeoc.gov/) before you rely on it
+- State reporting (for example California's pay data report for 100+ employees), other record-keeping duties and discrimination law still apply
 
 ### Immigration Reform and Control Act
 
 **I-9 Employment Verification:**
-- All employees (first 3 days)
-- Review documents
-- Retain 3 years
+- All employees: Section 1 by the first day of work, Section 2 within 3 business days of the start date
+- Examine original documents the employee chooses
+- Retain until the **later** of 3 years after hire or 1 year after employment ends
 - E-Verify (if required by state)
 
 **Acceptable Documents:**
 - List A: ID + work authorization (passport, permanent resident card)
 - List B + C: ID + separate work authorization
-- No discrimination based on citizenship
+- Do not demand specific documents or treat people differently by citizenship or national origin
 
 **Penalties:**
-- Failure to complete: $234-$2,332 per form
-- Knowingly hiring unauthorized: $573-$22,927 per employee
+- Paperwork violations: $288-$2,861 per form
+- Knowingly hiring unauthorized workers: from $716 per worker, with much higher maximums for repeat violations
+- ICE's March 2026 guidance treats more errors as substantive violations ([Morgan Lewis](https://www.morganlewis.com/pubs/2026/04/ice-rewrites-the-rules-on-form-i-9-violations))
 - Pattern violations: Criminal penalties
 
 **Best Practices:**
-- I-9 within 3 days of hire
-- Copies of documents
+- Calendar the deadline for each hire
+- If you copy documents, copy them for everyone
 - Regular audits
 - Use E-Verify correctly
 - Don't discriminate
+
+### Joint Employment and Union Activity
+
+Amazon's level of control over DSP drivers is being argued in several places at once. As of December 29, 2026:
+
+- **NLRB:** returned in February 2026 to a standard that looks for substantial direct and immediate control ([Littler](https://www.littler.com/news-analysis/asap/nlrb-reinstates-2020-joint-employer-standard-return-direct-control)). A December 2026 regional complaint again alleges Amazon is a joint employer with DSPs. It is an allegation, not a ruling ([FreightWaves](https://www.freightwaves.com/news/nlrb-complaint-again-says-amazon-is-joint-employer-with-its-dsps))
+- **DOL:** announced a final joint-employer rule for wage and leave law on December 28, 2026, effective 60 days after publication ([DOL](https://www.dol.gov/newsroom/releases/whd/whd20261228))
+- **New York City:** the council passed the Delivery Protection Act on December 17, 2026, which would affect last-mile delivery contractors. Whether it was signed was not confirmed ([The City Reporter](https://www.thecityreporter.nyc/2026/12/17/amazon-council-mamdani-delivery-protection-act/))
+
+**What it means for you:**
+- You remain responsible for wages, overtime, and safety whatever happens to Amazon
+- Drivers have a legal right to discuss pay and conditions and to organize, with or without a union. Do not threaten, question, promise, or spy in response. Call labor counsel the same day you learn of organizing activity
 
 ## State Labor Laws
 
@@ -297,11 +320,11 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 - Meal breaks (30+ min, unpaid)
 - Rest breaks (10-15 min, paid)
 
-**Examples:**
-- **California:** 10 min rest per 4 hours, 30 min meal per 5 hours
-- **Washington:** 10 min rest per 4 hours, 30 min meal per 5 hours
+**Examples (summaries; check current rules and exceptions):**
+- **California:** 10 min paid rest per 4 hours or major fraction, 30 min meal when working over 5 hours, starting before the end of the fifth hour
+- **Washington:** 10 min paid rest per 4 hours, 30 min meal when working over 5 hours
 - **Texas:** No state requirement
-- **New York:** 30 min meal per 6 hours
+- **New York:** 30 min midday meal for shifts over 6 hours that span the midday period (different rules for factories and long shifts)
 
 **Paid Sick Leave:**
 - Required in many states/cities
@@ -310,9 +333,9 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 - Track carefully
 
 **Examples:**
-- **California:** 1 hour per 30 worked, 24 hours/year minimum
-- **Washington:** 1 hour per 40 worked
-- **Arizona:** 1 hour per 30 worked
+- **California:** 1 hour per 30 worked; at least 40 hours or 5 days a year
+- **Washington:** 1 hour per 40 worked, no annual accrual cap ([L&I](https://lni.wa.gov/workers-rights/leave/paid-sick-leave/paid-sick-leave-minimum-requirements))
+- **Arizona:** 1 hour per 30 worked, with annual caps by employer size
 
 ### State-Specific Considerations
 
@@ -334,13 +357,13 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 
 **Washington:**
 - Paid sick leave
-- Predictable scheduling requirements (Seattle)
+- Seattle's secure scheduling law covers large retail and food service employers, not typical DSPs ([Seattle](https://seattle.gov/laborstandards/ordinances/secure-scheduling))
 - Mandatory rest breaks
 - High minimum wage
 
 **Texas:**
 - Minimal state requirements
-- At-will employment strong
+- At-will employment, but federal anti-discrimination and anti-retaliation law still applies
 - Federal laws apply
 - Flexible environment
 
@@ -357,7 +380,7 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 **Federal Forms:**
 - [ ] W-4 (Federal tax withholding)
 - [ ] I-9 (Employment eligibility)
-- [ ] Form 8850 (WOTC screening - optional but valuable)
+- [ ] Form 8850 (WOTC screening): the credit does **not** apply to people who start work after December 31, 2025, and no renewal was found as of December 2026 ([status tracker](https://hubiq.com/resources/regulatory-watch/wotc-watch)). Ask your CPA whether to keep collecting forms in case Congress renews it retroactively
 
 **State Forms:**
 - [ ] State W-4 (if applicable)
@@ -367,7 +390,7 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 **Company Documents:**
 - [ ] Employment application
 - [ ] Job offer letter
-- [ ] Employment agreement
+- [ ] Employment agreement (if used; confirm it preserves at-will status)
 - [ ] Handbook acknowledgment
 - [ ] Background check authorization
 - [ ] Drug test consent
@@ -382,7 +405,6 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 **Personnel File (per employee):**
 - Application and resume
 - Offer letter
-- I-9 form (or separate I-9 file)
 - W-4 and state tax forms
 - Performance reviews
 - Disciplinary actions
@@ -394,9 +416,9 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 - Correspondence
 
 **Separate Files:**
-- Medical records (ADA, FMLA)
-- I-9 forms (immigration compliance)
-- Payroll records (3+ years)
+- Medical records (ADA, FMLA), kept confidential
+- I-9 forms (kept apart from personnel files)
+- Payroll records
 
 **Required Postings:**
 - FLSA minimum wage
@@ -416,27 +438,20 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 
 ### Record Retention
 
-**How Long to Keep:**
+**Federal Minimums (keep longer if your state requires it or a claim is open):**
 
-**3 Years:**
-- Payroll records
-- Time cards
-- Wage rate tables
-- Personnel files
+| Record | Keep at least |
+|------|------|
+| Payroll records | 3 years |
+| Time cards, schedules, wage rate tables | 2 years |
+| Employment tax records | 4 years after the tax is due or paid |
+| Personnel and hiring records | 1 year; for involuntary terminations, 1 year from termination |
+| FMLA records | 3 years |
+| I-9 forms | Later of 3 years after hire or 1 year after employment ends |
+| OSHA 300 logs, 300A, and 301 forms | 5 years after the year they cover |
+| Benefit plan records | 6 years or more |
 
-**4 Years:**
-- Tax records
-- FLSA compliance documents
-
-**7 Years:**
-- I-9 forms (after termination)
-- EEO-1 reports
-
-**Indefinitely:**
-- Accident reports
-- Injury reports
-- Exposure records
-- Some OSHA documents
+Many employers keep payroll and personnel files for 7 years as one simple rule. Do not do that with I-9s: destroy them once the retention period ends, because old forms can still produce fines.
 
 ## Workplace Policies
 
@@ -477,10 +492,9 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 - Break and meal periods
 - Use of company property
 - Vehicle use policy
-- Uniforms and appearance
+- Uniforms and appearance (allow religious and disability accommodation)
 - Technology use
-- Social media
-- Confidentiality
+- Social media and confidentiality (must not restrict talk about pay or working conditions)
 
 **Safety:**
 - Safety policy
@@ -518,18 +532,18 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 
 **Implementation:**
 - Written policy
-- Annual training
+- Annual training (mandatory in some states, including California, New York, and Illinois)
 - Multiple reporting options
 - Prompt investigations
 - Documented actions
-- Zero tolerance enforcement
+- Consistent enforcement
 
 ### Drug and Alcohol Policy
 
 **DSP Considerations:**
-- Safety-sensitive position
-- DOT regulations (if applicable)
-- Amazon requirements
+- Driving is safety-sensitive work, but typical DSP vans need no CDL, so **federal DOT drug and alcohol testing does not apply** ([49 CFR 382.103](https://www.fmcsa.dot.gov/regulations/drug-alcohol-testing/section-ss-382103-applicability))
+- Your authority to test comes from your written policy, your DSP agreement, and state law
+- Amazon requirements (check current terms)
 - Insurance requirements
 
 **Policy Elements:**
@@ -540,13 +554,13 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 - Employee assistance resources
 
 **Testing Program:**
-- Pre-employment: Always
-- Random: Recommended (20-50% annually)
-- Post-accident: Always (if significant)
-- Reasonable suspicion: When warranted
+- Pre-employment: after a conditional offer, if your program requires it
+- Random: only where state law allows it for non-DOT drivers
+- Post-accident: when there is an objectively reasonable basis to think drug or alcohol use contributed. Blanket testing after every reported injury can look like retaliation ([OSHA](https://www.osha.gov/laws-regs/standardinterpretations/2018-10-11))
+- Reasonable suspicion: based on documented observations by trained supervisors
 
 **Legal Requirements:**
-- Follow state laws (cannabis complications)
+- Follow state laws (several protect off-duty cannabis use or restrict cannabis tests)
 - Consistent application
 - Proper procedures
 - Confidentiality
@@ -566,6 +580,8 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 - 5 unexcused absences: Written warning
 - 7 unexcused absences: Final warning
 - 10 unexcused absences: Termination
+
+Never count legally protected absences (sick leave law, FMLA, ADA, workers' comp, military, jury duty) toward these steps.
 
 **Considerations:**
 - Flexibility for emergencies
@@ -591,9 +607,9 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 ### Per New Hire
 - [ ] Job application completed
 - [ ] Background check authorized and completed
-- [ ] Drug screen completed
+- [ ] Drug screen completed (if required and lawful)
 - [ ] Offer letter signed
-- [ ] I-9 completed (within 3 days)
+- [ ] I-9 completed (Section 1 by day one, Section 2 within 3 business days)
 - [ ] W-4 completed
 - [ ] State tax forms completed
 - [ ] Direct deposit set up
@@ -610,21 +626,24 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 - [ ] Incidents reported immediately
 
 ### Monthly
-- [ ] Payroll taxes deposited
-- [ ] Workers' comp audit
+- [ ] Payroll taxes deposited on your assigned schedule (often more frequent than monthly)
+- [ ] Workers' comp payroll and class code check
 - [ ] Personnel file audits
 - [ ] Policy compliance review
 
 ### Quarterly
-- [ ] Payroll tax returns filed
-- [ ] Workers' comp reconciliation
+- [ ] Payroll tax returns filed (Form 941)
+- [ ] Employee count check (ACA, FMLA, OSHA, and state thresholds)
 - [ ] Unemployment tax filing
 - [ ] I-9 audit
 - [ ] Policy updates reviewed
 
 ### Annually
-- [ ] W-2s issued (by Jan 31)
-- [ ] Annual tax filings (940, 941)
+See the [2027 compliance calendar](./compliance-calendar-2027.md) for dates.
+
+- [ ] W-2s issued and filed by January 31 (February 1, 2027 for 2026 forms, because January 31 is a Sunday)
+- [ ] Form 940 filed (same date); fourth-quarter 941 filed
+- [ ] OSHA 300A posted February 1 - April 30 if you had more than 10 employees at any time last year
 - [ ] Workers' comp audit
 - [ ] Policy review and updates
 - [ ] Handbook review and updates
@@ -684,7 +703,7 @@ Employment law compliance protects your business from lawsuits, fines, and penal
 
 ✅ **Compliance is Non-Negotiable:** Violations lead to fines, lawsuits, and business loss
 
-✅ **Stay Current:** Labor laws change frequently - review quarterly
+✅ **Stay Current:** Labor laws change frequently, so review quarterly
 
 ✅ **Document Everything:** If it's not documented, it didn't happen
 

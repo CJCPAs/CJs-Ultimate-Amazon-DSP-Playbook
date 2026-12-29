@@ -2,7 +2,9 @@
 
 ## The Essential Playbook for Your First 90 Days
 
-**Read this first.** This guide distills 200+ pages of DSP knowledge into the critical information you need to survive and thrive in your first 90 days.
+**Read this first.** This guide condenses the playbook into the critical information a new Amazon Delivery Service Partner (DSP) needs to survive the first 90 days.
+
+> **About the numbers.** Amazon does not publish DSP pay rates or scorecard cut-offs. Unless a figure in this guide has a source link, it is the author's planning estimate, not an Amazon term. Your DSP agreement and DSP portal control.
 
 ---
 
@@ -11,19 +13,19 @@
 Before anything else, understand these five truths:
 
 ### 1. Scorecard Is Everything
-Your Amazon scorecard determines your route allocation, bonuses, and contract renewal. A DSP at "Fantastic Plus" earns $500,000+ more annually than one at "Great." Every decision you make should consider scorecard impact.
+Your Amazon scorecard affects route allocation, incentive pay, and your standing with Amazon. More routes means more revenue: at this playbook's illustrative $450 of revenue per route per day, three extra daily routes are worth roughly $490,000 of revenue a year (revenue, not profit). See [the illustrative model](./02-financing.md#break-even-analysis).
 
 ### 2. Drivers Are Your Business
 You're not in the delivery business—you're in the people business. Your drivers' performance IS your scorecard. Invest in recruiting, training, and retaining good people.
 
-### 3. Cash Flow Kills More DSPs Than Bad Performance
-Amazon pays weekly, but you'll need 8-12 weeks of operating capital before you're cash-flow positive. Many DSPs fail not because they're bad at operations, but because they run out of money.
+### 3. Running Out of Cash Can End a Good Operation
+Amazon pays weekly, but expect to cover payroll, fuel, insurance, and van costs for several weeks before the first settlements arrive. DSPs can be good at operations and still run out of money. Ask Amazon for your first-payment date in writing.
 
 ### 4. Safety Is Non-Negotiable
-One serious accident can destroy your business. One seatbelt violation drops your scorecard. Build a safety-first culture from day one.
+One serious accident can destroy your business, and seatbelt and speeding events hurt your scorecard. Build a safety-first culture from day one.
 
 ### 5. Amazon Is Your Only Customer
-Unlike other businesses, you can't diversify. Amazon controls your routes, your pay, and your future. Manage this relationship carefully.
+Most DSPs have a single customer. Amazon controls your routes, your pay rates, and whether the agreement continues. Manage this relationship carefully, and get legal advice before you sign. Start with the [Before You Sign worksheet](../templates/pre-launch/01-before-you-sign-worksheet.md).
 
 ---
 
@@ -31,34 +33,36 @@ Unlike other businesses, you can't diversify. Amazon controls your routes, your 
 
 ### Startup Capital Reality
 
-| What Amazon Says | What You Actually Need |
+| What Amazon Publishes | What This Playbook Suggests |
 |------------------|----------------------|
-| $30,000 minimum | $75,000 - $150,000 |
+| Startup costs "as low as" $10,000, assuming about 5 vans and Amazon-negotiated deals ([brochure](https://m.media-amazon.com/images/G/01/DSP2022/assets/desktop/DSP_US_Brochure.pdf)). Separately, applicants must show $30,000 in liquid assets ([Amazon](https://business.amazon.com/en/blog/amazon-delivery-service-partner-program)) | $75,000 - $150,000 of accessible capital for a 5-10 van start (author's estimate, not an Amazon figure) |
 
 **Why the gap?**
-- Insurance deposits: $15,000-$25,000
-- 8-12 weeks operating capital before breakeven
-- Vehicle deposits/first payments
+- Insurance down payment: roughly $10,000-$25,000 for 10 vans (estimate)
+- Several weeks of operating costs before settlements catch up
+- Vehicle deposits/first payments, if your lessor requires them
 - Payroll before first Amazon payment
 
 ### Revenue & Profitability
 
-| Metric | Target | Reality Check |
+These are illustrative planning figures, not Amazon terms or survey data.
+
+| Metric | Planning figure | Reality Check |
 |--------|--------|---------------|
-| Revenue per route | $400-$500/day | Varies by market |
-| Gross margin | 25-35% | Before overhead |
-| Net margin | 8-15% | After everything |
+| Revenue per route | $400-$500/day, all-in | Your rate card decides. A route rate quoted on its own is only part of this |
+| Net margin | About 7% | Implied by Amazon's own brochure: $75K-$300K profit on $1M-$4.5M revenue at 20-40 vans. Treat 10%+ as a stretch, not a plan |
 | Payroll as % of revenue | 60-65% | Your biggest cost |
 
 ### Scorecard Targets
 
-| Metric | Fantastic Plus | Minimum Acceptable |
-|--------|---------------|-------------------|
-| On-Time Delivery | >98% | >95% |
-| POD (Photo on Delivery) | >99.5% | >98% |
-| DPMO (Defects) | <500 | <1500 |
-| Safety Score | >850 | >800 |
-| Seatbelt Violations | 0 | 0 (zero tolerance) |
+Use the current thresholds shown in your own DSP portal. Amazon does not publish them, and they change, so this guide does not print cut-offs. Watch these areas:
+
+| Area | What to watch |
+|--------|---------------|
+| Safety | Seatbelt, speeding, distraction, following distance |
+| Delivery quality | Delivery completion, delivered-not-received claims, photo on delivery |
+| Customer | Contact compliance, customer feedback |
+| Team and reliability | Covering every route you accepted |
 
 ---
 
@@ -69,18 +73,18 @@ Unlike other businesses, you can't diversify. Amazon controls your routes, your 
 **Priority Actions:**
 - [ ] Form LLC and get EIN
 - [ ] Open business bank account
-- [ ] Secure commercial insurance (start early—takes time)
-- [ ] Set up payroll system (Gusto recommended for new DSPs)
+- [ ] Secure commercial insurance (start early; it takes time, and vans cannot run without it)
+- [ ] Set up payroll system (compare providers in [Chapter 8](./08-payroll-benefits.md))
 - [ ] Complete Amazon onboarding requirements
 - [ ] Find your station and introduce yourself to management
 
 **Critical Decisions:**
-- Entity type (LLC recommended)
+- Entity type (an LLC is the common default; ask your CPA about an S election)
 - Payroll provider
 - Insurance broker
 - Accounting software
 
-**Budget This Week:** $5,000-$15,000 (legal, insurance deposits)
+**Budget:** about $12,000-$31,000 for 10 vans (legal plus insurance down payment; estimate)
 
 ---
 
@@ -91,22 +95,21 @@ Unlike other businesses, you can't diversify. Amazon controls your routes, your 
 - [ ] Screen applications (MVR is critical)
 - [ ] Conduct interviews (use scorecard in templates)
 - [ ] Road test EVERY candidate
-- [ ] Run background checks
+- [ ] Run background checks (written disclosure and consent first; follow FCRA notice steps and state law)
 - [ ] Make offers to best candidates
 
 **Hiring Targets:**
-- Hire 20% more drivers than routes (buffer for turnover/absences)
+- Size the roster by shifts, not vans: daily routes × operating days per week ÷ shifts per driver per week, plus 10-20%. Example: 10 daily routes, 7 days a week, 4 shifts per driver = 17.5, so hire about 20-21
 - Mix of experienced and trainable candidates
 - Prioritize reliability over experience
 
-**Red Flags - Don't Hire:**
-- Multiple jobs in past year (job hopper)
-- Any DUI/DWI in past 7 years
+**Red Flags:**
 - Can't pass road test
-- Negative about past employers
-- Can't work required schedule
+- License suspended, or driving record outside your insurer's written standards (many insurers exclude recent DUI/DWI)
+- Pattern of very short jobs with no explanation (ask before you reject)
+- Can't work the required schedule, after you have considered any legally required accommodation (for example disability or religion)
 
-**Budget This Week:** $2,000-$5,000 (advertising, background checks)
+**Budget:** $2,000-$5,000 (advertising, background checks; estimate)
 
 ---
 
@@ -122,7 +125,7 @@ Unlike other businesses, you can't diversify. Amazon controls your routes, your 
 
 **Training Must-Haves:**
 - Amazon Flex app proficiency
-- Mentor/Netradyne understanding
+- In-van camera and Mentor app understanding
 - Vehicle pre-trip inspection
 - Safety protocols (especially seatbelts)
 - Customer service expectations
@@ -140,7 +143,7 @@ Unlike other businesses, you can't diversify. Amazon controls your routes, your 
 **Priority Actions:**
 - [ ] Start with reduced routes (don't overcommit)
 - [ ] Owner/manager on-site daily
-- [ ] Monitor every metric in real-time
+- [ ] Monitor routes in real time and the scorecard every week when it is released
 - [ ] Deploy rescues proactively
 - [ ] Conduct daily debriefs
 - [ ] Address issues immediately
@@ -180,14 +183,14 @@ Unlike other businesses, you can't diversify. Amazon controls your routes, your 
 
 ## The 10 Commandments of DSP Success
 
-### 1. Check Your Scorecard Daily
-Not weekly. Daily. Every morning and every evening. Know your numbers cold.
+### 1. Watch Leading Indicators Daily, the Scorecard Weekly
+The scorecard is a weekly report. Route progress, safety events, and photo quality are visible sooner. Check those every day so the weekly score is never a surprise.
 
 ### 2. Never Compromise on Safety
-Fire drivers who violate seatbelt policy. No second chances on safety.
+Have a written seatbelt and phone policy, coach the first event the same day, escalate quickly, and apply it the same way to everyone.
 
 ### 3. Pay Your Drivers Well
-Top 25% of market rate. It's cheaper than turnover.
+Know your market. Amazon says its 2027 funding supports a national average of nearly $24/hour for DSP drivers ([September 2026](https://www.aboutamazon.com/news/transportation/amazon-dsp-program-investment-2026)). Turnover is expensive too.
 
 ### 4. Be at the Station
 Especially in your first 6 months. Relationships matter.
@@ -196,13 +199,13 @@ Especially in your first 6 months. Relationships matter.
 A rescue at 2 PM saves your scorecard. A rescue at 6 PM doesn't.
 
 ### 6. Maintain Cash Reserves
-3 months of operating expenses, minimum. No exceptions.
+Start with at least one month of operating expenses and build toward three.
 
 ### 7. Document Everything
 Performance issues, safety incidents, coaching conversations. If it's not documented, it didn't happen.
 
 ### 8. Communicate with Amazon
-Problems are expected. Silence is suspicious. Tell them what's happening.
+Problems are expected. Tell them what's happening before they ask.
 
 ### 9. Invest in Training
 Undertrained drivers hurt your scorecard. Training pays for itself.
@@ -216,7 +219,7 @@ DSP ownership is stressful. Don't burn out in year one.
 
 ### Mistake 1: Undercapitalization
 **Problem:** Running out of cash before becoming profitable
-**Solution:** Raise more capital than you think you need. Have a $50K line of credit as backup.
+**Solution:** Raise more capital than you think you need. Arrange a line of credit before you need it.
 
 ### Mistake 2: Hiring Too Fast
 **Problem:** Filling seats instead of finding quality
@@ -224,11 +227,11 @@ DSP ownership is stressful. Don't burn out in year one.
 
 ### Mistake 3: Ignoring Scorecard Until It's a Problem
 **Problem:** Discovering you've dropped to "Fair" after weeks of decline
-**Solution:** Daily monitoring, weekly deep dives, immediate action on trends.
+**Solution:** Daily leading indicators, weekly scorecard review, immediate action on trends.
 
 ### Mistake 4: Not Firing Fast Enough
 **Problem:** Keeping underperformers hoping they'll improve
-**Solution:** Clear expectations, documented coaching, decisive action. 30-60 days max.
+**Solution:** Clear expectations, documented coaching, decisive action. Check with HR or counsel first if the person has complained, been injured, or taken protected leave.
 
 ### Mistake 5: Owner Doing Driver Work
 **Problem:** Filling in on routes instead of managing the business
@@ -271,7 +274,7 @@ Build these relationships in your first month:
 1. Call/text driver immediately
 2. Activate backup drivers
 3. Consider splitting route among remaining drivers
-4. As last resort, cover route yourself
+4. As last resort, cover the route yourself (only if you are cleared, trained, and insured to drive)
 5. Document no-call/no-show
 
 ### Vehicle Breakdown
@@ -289,11 +292,12 @@ Build these relationships in your first month:
 4. Take photos of everything
 5. Call insurance immediately
 6. Complete accident report same day
-7. Drug test driver (required)
+7. Decide on a drug/alcohol test under your written policy, your program terms, and state law. Federal DOT testing rules do not cover drivers of vans that need no CDL (see [Chapter 14](./14-safety-compliance.md))
+8. If there is an injury to an employee, start the workers' comp claim and check the OSHA reporting deadlines
 
 ### Dropping Scorecard
 1. Identify which metrics are declining
-2. Daily monitoring (not weekly)
+2. Daily monitoring of the underlying events
 3. Emergency team meeting
 4. Individual driver coaching
 5. Communicate plan to Amazon
@@ -320,9 +324,7 @@ Build these relationships in your first month:
 
 ### Week 3-4: Hiring
 - [ ] Job postings live
-- [ ] 20+ candidates screened
-- [ ] 10+ interviews conducted
-- [ ] 5+ road tests completed
+- [ ] Candidates screened, interviewed, and road-tested to fill the roster (see the formula above)
 - [ ] Background checks clear
 - [ ] Offers extended
 
@@ -336,7 +338,7 @@ Build these relationships in your first month:
 
 ### Week 7-8: Launch
 - [ ] First routes completed
-- [ ] Daily scorecard monitoring started
+- [ ] Daily leading-indicator check and weekly scorecard review started
 - [ ] Rescue system operational
 - [ ] Daily debriefs happening
 - [ ] Issues being addressed
@@ -363,7 +365,7 @@ Build these relationships in your first month:
 - Amazon relationship positive
 
 ### Yellow Flags (Pay Attention)
-- Scorecard at "Fair" but improving
+- Scorecard at "Good" or "Fair" but improving
 - High driver turnover (>10%/month)
 - Regular rescues needed (>20%)
 - Cash getting tight
@@ -398,14 +400,14 @@ Build these relationships in your first month:
 
 ## Final Advice
 
-The first 90 days are the hardest. You'll question your decision. You'll have sleepless nights. You'll wonder if you can make this work.
+The first 90 days are hard. You'll question your decision. Some businesses should stop rather than borrow more to cover losses, so review your numbers with your CPA every month.
 
-**Keep going.**
+**If the numbers work, keep going.**
 
-The DSPs that succeed aren't the ones with the most experience or the most money. They're the ones who:
+What helps:
 - Learn fast
 - Adapt quickly
-- Don't give up
+- Know your cash position
 - Focus on the fundamentals
 
 You've got this. Now get to work.

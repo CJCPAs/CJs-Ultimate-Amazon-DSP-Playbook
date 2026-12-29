@@ -4,6 +4,10 @@
 
 Scaling from one territory to multiple requires fundamentally different capabilities. This chapter covers when to scale, how to scale systematically, and avoiding common pitfalls that destroy profitability.
 
+> **How to read the numbers.** Unless a source is linked, the capital, salary, margin and timeline figures in this chapter are planning estimates, not Amazon figures or market data. We found no public Amazon rule on how many Delivery Service Partner (DSP) contracts or stations one owner may hold, or on van caps. Ask your Amazon contact and read your program agreement before spending money on expansion.
+
+*Last updated: December 2026*
+
 ## Table of Contents
 
 1. [Readiness Assessment](#readiness-assessment)
@@ -20,13 +24,13 @@ Scaling from one territory to multiple requires fundamentally different capabili
 **Critical Questions:**
 
 **1. Performance Excellence**
-- [ ] Fantastic Plus for 6+ consecutive months?
+- [ ] Fantastic or Fantastic Plus for 6+ consecutive months? (Fantastic Plus became harder to earn after a scorecard update; a [trade-group survey](https://deft-us.com/amazon-dsp-fantastic-ratings-plunge-after-scorecard-update/) showed its frequency falling from 81.8% to 41.6%)
 - [ ] Scorecard metrics consistent and predictable?
 - [ ] Minimal firefighting or crisis management?
 - [ ] Operations running smoothly?
 
 **2. Financial Strength**
-- [ ] 12%+ net margin consistently?
+- [ ] Net margin steady and at or above plan? (Amazon's [brochure](https://m.media-amazon.com/images/G/01/DSP2022/assets/desktop/DSP_US_Brochure.pdf) projects $75K-$300K profit on $1M-$4.5M revenue, or roughly 7%)
 - [ ] 3-6 months cash reserves?
 - [ ] Access to $150K-$300K+ capital per new territory?
 - [ ] Strong financial management and tracking?
@@ -57,7 +61,7 @@ Scaling from one territory to multiple requires fundamentally different capabili
 ### When NOT to Scale
 
 **Red Flags:**
-- Scorecard below Fantastic Plus
+- Scorecard below Fantastic, or sliding
 - Cash flow challenges
 - High turnover (>60% annually)
 - You're overwhelmed managing current territory
@@ -105,7 +109,7 @@ Scaling from one territory to multiple requires fundamentally different capabili
 
 **Capital Required:**
 - $50K-$150K depending on route count
-- 2-5 additional vehicles typically
+- About one additional van per added daily route, plus spares
 
 **Timeline:**
 - 2-3 months from decision to launch
@@ -183,26 +187,26 @@ Scaling from one territory to multiple requires fundamentally different capabili
 ### Model 4: Acquisition
 
 **Description:**
-- Purchase existing DSP contract
-- Inherit routes, possibly fleet/staff
-- Amazon approval required
+- Purchase an existing DSP's business or assets
+- May take over routes, fleet and staff, but only if Amazon agrees
+- Amazon approval required; owners have [few contractual transfer rights](https://deft-us.com/built-to-last-built-to-sell-the-case-for-a-fairer-dsp-exit/), so make closing conditional on Amazon's written consent
 
 **Advantages:**
 - Immediate scale
 - Existing operations
 - May retain staff/vehicles
-- Faster than organic growth
+- Can be faster than organic growth
 
 **Challenges:**
-- Acquisition cost (1-2X annual revenue)
+- Acquisition cost (priced on earnings, not revenue; see [Exit Planning](./17-exit-planning.md#how-dsps-are-valued))
 - Integration challenges
 - Inherit problems
 - Cultural integration
 - Financing needs
 
 **Capital Required:**
-- $1M-$5M+ depending on size
-- Plus working capital
+- Illustration: a DSP with $250K EBITDA at 2X-4X is $500K-$1M
+- Plus working capital and deal costs
 
 **Timeline:**
 - 3-6 months due diligence and transition
@@ -328,7 +332,7 @@ Scaling from one territory to multiple requires fundamentally different capabili
 - Training management system
 
 **4. Reporting & Analytics**
-- Custom dashboards (Google Data Studio, Tableau)
+- Custom dashboards (Looker Studio, formerly Google Data Studio; Tableau)
 - KPI tracking
 - Performance monitoring
 - Financial reporting
@@ -349,8 +353,10 @@ Scaling from one territory to multiple requires fundamentally different capabili
 Owner/CEO
 ├── Operations Manager
 ├── Dispatcher
-└── Drivers (10-20)
+└── Drivers
 ```
+
+Amazon's brochure describes a full-size DSP as 20-40 vans and 40-100 employees. Expect roughly two drivers on payroll per daily route if routes run seven days a week.
 
 **Two Territories:**
 ```
@@ -388,7 +394,7 @@ Owner/CEO
 - Problem-solving
 
 **Compensation:**
-- $50K-$75K base
+- $50K-$75K base (estimate; check local pay and your state's minimum salary for overtime-exempt staff, which is higher in states such as California)
 - 10-20% bonus based on performance
 - Potential equity/profit sharing
 
@@ -507,8 +513,9 @@ Owner/CEO
 
 **3. SBA Loan**
 - $150K-$500K+ available
-- Lower interest rates
+- Often lower rates than unsecured lending (see [Financing](./02-financing.md))
 - Longer terms
+- Usually requires a personal guarantee
 - Requires strong financials and plan
 
 **4. Investors/Partners**
@@ -528,10 +535,10 @@ Owner/CEO
 - Working capital: $50K-$100K
 - Total: $200K-$400K per new territory
 
-**ROI Timeline:**
+**ROI Timeline (planning assumptions, not a forecast):**
 - Break-even: 3-6 months
 - Profitable: 6-12 months
-- ROI: 25-40% annually once mature
+- ROI: model your own. Divide expected annual profit by the full capital at risk, including working capital, and test a case where routes come in 20% below plan
 
 ### Financial Management
 
@@ -572,9 +579,11 @@ Consolidated P&L
 ### Profitability Management
 
 **Target Margins by Maturity:**
-- Year 1 (ramp-up): 3-8% net margin
-- Year 2: 10-15% net margin
-- Year 3+: 12-18% net margin
+- Year 1 (ramp-up): break-even to 5% net margin
+- Year 2+: 5-10% net margin
+- Above 10%: strong; double-check that owner pay, repairs and insurance are fully counted
+
+These are estimates. The one public anchor is Amazon's own [brochure](https://m.media-amazon.com/images/G/01/DSP2022/assets/desktop/DSP_US_Brochure.pdf), whose profit and revenue ranges imply roughly 7%.
 
 **Scale Advantages:**
 - Shared overhead (HR, finance, leadership)
@@ -589,9 +598,9 @@ Consolidated P&L
 - Management layer costs
 
 **Profitability Goal:**
-- Each territory should achieve 10%+ margin by year 2
-- Corporate overhead: 2-3% of revenue
-- Consolidated: 8-15% net margin
+- Each territory should cover its own costs and contribute to overhead by year 2
+- Corporate overhead: aim for 2-3% of revenue
+- Consolidated: 5-10% net margin
 
 ## Common Pitfalls
 
@@ -716,9 +725,9 @@ Consolidated P&L
 
 ## Key Takeaways
 
-✅ **Perfect Before Scale:** Get to Fantastic Plus and stay there 6+ months
+✅ **Perfect Before Scale:** Hold Fantastic or better for 6+ months
 
-✅ **Capital is King:** Need $200K-$400K per new territory
+✅ **Capital is King:** Plan for roughly $200K-$400K per new territory (estimate)
 
 ✅ **Management Matters:** Develop strong operations managers first
 
@@ -730,7 +739,7 @@ Consolidated P&L
 
 ✅ **Financial Discipline:** Each territory must be profitable independently
 
-✅ **Patience Pays:** Rushing to scale destroys more DSPs than anything else
+✅ **Patience Pays:** Scaling before the first operation is stable puts both at risk
 
 ## Next Steps
 

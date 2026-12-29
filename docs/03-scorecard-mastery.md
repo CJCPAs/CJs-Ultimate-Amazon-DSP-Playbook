@@ -2,7 +2,9 @@
 
 ## Overview
 
-Your DSP scorecard is the single most important operational dashboard. It determines route allocation, bonus payments, territory expansion opportunities, and ultimately, contract renewal. This chapter covers every scorecard metric and proven strategies to achieve and maintain Fantastic Plus status.
+Your scorecard is the main way Amazon measures you as a Delivery Service Partner (DSP). It affects route allocation, incentive pay, growth opportunities, and your standing under the agreement. This chapter covers the main metric areas and practical ways to improve them.
+
+> **Read this before using any target.** Amazon does not publish scorecard weights, formulas, or cut-offs. They sit in your DSP portal and they change. Earlier versions of this chapter printed cut-offs for each tier; no source supported them, so they were removed. **Use the targets shown in your own portal.** Metric names below follow vendor write-ups and may not match your current scorecard.
 
 ## Table of Contents
 
@@ -18,40 +20,45 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 ### Scorecard Basics
 
 **What It Is:**
-- Real-time performance tracking across 8-10 key metrics
-- Updated daily (or more frequently)
+- A **weekly** performance report, usually released midweek ([Zerity](https://zerity.co.uk/blog/2026-03-21-amazon-dsp-fantastic-plus-scorecard-uk), a vendor writing about the UK)
+- Covers safety and compliance, reliability, team, and quality
 - Accessible via DSP portal
 - Used for route allocation and incentives
 
+It is not real-time. What you can watch daily are the events that feed it: route progress, camera and app safety alerts, photo rejections, and customer contacts.
+
 **Why It Matters:**
-- Determines daily route count (more routes = more revenue)
-- Qualifies for performance bonuses ($5K-$25K+ quarterly)
+- Can influence daily route count (more routes = more revenue)
+- Affects performance incentives
 - Influences territory expansion opportunities
-- Impacts contract renewal decisions
+- Affects contract standing
 - Can trigger warnings or termination if poor
 
-**Tier Levels:**
-1. **Fantastic Plus** (Top 20%): Maximum routes + bonuses
-2. **Fantastic** (Top 40%): Full route allocation
-3. **Great** (Top 60%): Reduced route allocation
-4. **Fair** (Bottom 40%): Significantly reduced routes
-5. **At Risk** (Bottom 20%): Warning status, possible termination
+**Tier Levels** ([Automate Boring](https://www.automateboring.ai/amazon-dsp-scorecard-explained), a vendor):
+1. **Fantastic Plus**
+2. **Fantastic**
+3. **Great**
+4. **Good**
+5. **Fair**
+6. **At Risk**
+
+Tiers are reported to be based on standards, not on your percentile rank against other DSPs. Safety is reported to act as a ceiling: weak safety can cap the overall tier even when delivery metrics are strong. Standards also get tougher. A DSP trade group's survey reported Fantastic Plus ratings falling from 81.8% to 41.6% after one update ([DEFT](https://deft-us.com/amazon-dsp-fantastic-ratings-plunge-after-scorecard-update/)).
 
 ### Scorecard Components
 
-**The Big 8 Metrics:**
-1. Delivered and Received (DPMO - Defects Per Million Opportunities)
-2. On-Time Delivery
-3. Seatbelt Off-Compliance  
+**Metric Areas Covered in This Chapter** ([vendor list](https://lastmilesupport.com/amazon-dsp-scorecard-metrics/)):
+1. Delivery quality defects (sometimes expressed as DPMO, Defects Per Million Opportunities)
+2. Delivery completion and timeliness
+3. Seatbelt compliance
 4. Photo On Delivery (POD)
-5. Fantastic Plus Delivery
-6. Customer Escalations (Contacts)
-7. DNR (Delivered Not Received) Rate
-8. Mentor/Netradyne Safety Score
+5. Contact compliance and delivery experience
+6. Customer escalations and feedback
+7. Delivered Not Received (DNR) claims
+8. Driving safety (speeding, following distance, distraction, signs and signals)
 
-**Additional Tracked Metrics:**
+**Also Worth Tracking Yourself:**
 - Accidents and incidents
-- Customer feedback scores
+- Scan compliance
 - Attendance and route completion
 - Rescued packages
 - RTS (Return to Station) rate
@@ -62,19 +69,14 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 ### 1. DPMO (Defects Per Million Opportunities)
 
 **What It Measures:**
-- Package handling errors per million opportunities
-- Includes: Missing packages, wrong addresses, damaged items, late deliveries
+- Delivery errors per million opportunities
+- Which errors count is defined in your portal. Examples: missing packages, wrong addresses, damaged items
 
-**Calculation:**
+**General DPMO arithmetic:**
 - (Number of defects × 1,000,000) ÷ Total opportunities
 - Example: 10 defects out of 10,000 packages = 1,000 DPMO
 
-**Targets:**
-- Fantastic Plus: < 500 DPMO
-- Fantastic: 500-1,000 DPMO
-- Great: 1,000-2,000 DPMO
-- Fair: 2,000-3,000 DPMO
-- At Risk: > 3,000 DPMO
+**Target:** Use your portal's current threshold. Track your own trend by driver and by route.
 
 **How to Achieve:**
 - Load accuracy verification at station
@@ -109,39 +111,34 @@ Your DSP scorecard is the single most important operational dashboard. It determ
    - Damage inspection
    - Proper organization check
 
-### 2. On-Time Delivery
+### 2. Delivery Completion and Timeliness
 
 **What It Measures:**
-- Packages delivered within committed delivery window
-- Typically between 10 AM and 9 PM
+- Share of dispatched packages actually delivered, and whether they arrive within the promised window
 
-**Calculation:**
-- (Packages delivered on-time ÷ Total packages) × 100
+**Calculation (for your own tracking):**
+- (Packages delivered ÷ Packages dispatched) × 100
 
-**Targets:**
-- Fantastic Plus: > 98%
-- Fantastic: 95-98%
-- Great: 92-95%
-- Fair: 88-92%
-- At Risk: < 88%
+**Target:** Use your portal's current threshold.
 
 **Contributing Factors:**
 - Route planning efficiency
 - Driver speed and experience
 - Traffic and road conditions
+- Realistic load sizes
 - Package volume and density
 - Break compliance
 
 **Improvement Strategies:**
 
 1. **Route Optimization:**
-   - Use Mentor/Flex app guidance
+   - Use the Flex app's route guidance
    - Group deliveries by area
    - Plan for traffic patterns
    - Identify shortcuts and parking
 
 2. **Driver Efficiency:**
-   - Establish pace expectations (15-20 stops/hour)
+   - Set realistic pace expectations. Pushing speed raises crash, injury, and missed-break risk
    - Minimize time at each stop
    - Reduce searching for packages
    - Optimize walking paths
@@ -155,28 +152,20 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 4. **Time Management:**
    - Complete highest-priority stops first
    - Save difficult deliveries for when ahead
-   - Take breaks strategically
+   - Take legally required meal and rest breaks on time, not "when ahead"
    - Communicate delays immediately
 
 ### 3. Seatbelt Off-Compliance
 
 **What It Measures:**
-- Instances where driver unbuckles seatbelt while vehicle is in motion
-- Tracked via Netradyne cameras
+- Instances where the driver is unbelted while the vehicle is in motion
+- Commonly tracked by in-van cameras
 
-**Calculation:**
-- Number of violations per 1,000 miles driven
-
-**Targets:**
-- Fantastic Plus: 0 violations
-- Fantastic: 0-0.5 violations per 1,000 miles
-- Great: 0.5-1.5 violations
-- Fair: 1.5-3 violations
-- At Risk: > 3 violations
+**Target:** Zero. Check your portal for how events are counted.
 
 **Why It Matters:**
-- #1 safety violation
-- Immediate tier drop possible
+- Protects the driver's life
+- Can limit your overall tier
 - Legal liability concern
 - Insurance implications
 
@@ -215,18 +204,13 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 ### 4. Photo On Delivery (POD)
 
 **What It Measures:**
-- Percentage of deliveries with valid delivery photo
+- Percentage of eligible deliveries with an acceptable delivery photo
 - Photo quality and compliance with requirements
 
 **Calculation:**
 - (Deliveries with valid photos ÷ Total deliveries requiring photos) × 100
 
-**Targets:**
-- Fantastic Plus: > 99.5%
-- Fantastic: 98-99.5%
-- Great: 95-98%
-- Fair: 92-95%
-- At Risk: < 92%
+**Target:** Use your portal's current threshold.
 
 **Photo Requirements:**
 - Shows delivered package(s)
@@ -263,22 +247,16 @@ Your DSP scorecard is the single most important operational dashboard. It determ
    - Recognize excellent execution
    - Track by driver for patterns
 
-### 5. Fantastic Plus Delivery Score
+### 5. Contact Compliance and Delivery Experience
 
 **What It Measures:**
-- Overall customer delivery experience composite score
-- Includes multiple factors: on-time, condition, accuracy, professionalism
+- Whether drivers contact the customer (call or text through the app) when required, such as before marking a package undeliverable
+- How customers rate the delivery
 
 **Calculation:**
-- Proprietary Amazon algorithm
-- Weighs multiple customer experience factors
+- Defined in your portal
 
-**Targets:**
-- Fantastic Plus: > 95
-- Fantastic: 85-95
-- Great: 75-85
-- Fair: 65-75
-- At Risk: < 65
+**Target:** Use your portal's current threshold.
 
 **Contributing Factors:**
 - On-time delivery
@@ -315,15 +293,10 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 - Customer complaints and contacts to Amazon about deliveries
 - Severity and frequency
 
-**Calculation:**
-- Number of escalations per 10,000 deliveries
+**Calculation (for your own tracking):**
+- Escalations ÷ deliveries × 10,000
 
-**Targets:**
-- Fantastic Plus: < 5 per 10,000
-- Fantastic: 5-10 per 10,000
-- Great: 10-20 per 10,000
-- Fair: 20-35 per 10,000
-- At Risk: > 35 per 10,000
+**Target:** Use your portal's current threshold.
 
 **Common Complaints:**
 - Package missing/not received
@@ -362,12 +335,7 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 **Calculation:**
 - (DNR reports ÷ Total deliveries) × 100
 
-**Targets:**
-- Fantastic Plus: < 0.1%
-- Fantastic: 0.1-0.25%
-- Great: 0.25-0.5%
-- Fair: 0.5-1%
-- At Risk: > 1%
+**Target:** Use your portal's current threshold. A DNR claim is an allegation, not proof of driver error.
 
 **Causes:**
 - Package theft after delivery
@@ -388,7 +356,7 @@ Your DSP scorecard is the single most important operational dashboard. It determ
    - Identify theft-prone locations
    - Extra care with delivery placement
    - Consider delivery notes
-   - Add to "Delivered" in-person if possible
+   - Hand the package to the customer when practical
 
 3. **Investigation:**
    - Review every DNR claim
@@ -399,26 +367,20 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 
 4. **Driver Accountability:**
    - Clear policy against fraud
-   - Immediate termination if confirmed
+   - Terminate for confirmed fraud after a documented investigation
    - Random audits of deliveries
    - Technology monitoring
 
-### 8. Mentor/Netradyne Safety Score
+### 8. Driving Safety (Cameras and Apps)
 
 **What It Measures:**
-- Driver safety behaviors captured by in-cab cameras
-- Includes: Following distance, hard braking, speeding, distraction, etc.
+- Driver safety behaviors captured by in-van cameras (such as Netradyne Driver-i) and by the phone-based Mentor app
+- Includes: following distance, speeding, distraction, signs and signals, seatbelt
 
 **Calculation:**
-- Composite score based on multiple safety events
-- Weighted by severity
+- Each vendor scores differently, and Amazon decides which events count toward the scorecard
 
-**Targets:**
-- Fantastic Plus: > 850 (out of 850-900+)
-- Fantastic: 800-850
-- Great: 750-800
-- Fair: 700-750
-- At Risk: < 700
+**Target:** Use your portal's current threshold. Do not mix up a camera vendor's driver score with your Amazon scorecard.
 
 **Tracked Behaviors:**
 - Following distance too close
@@ -439,7 +401,7 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 **Excellence Strategy:**
 
 1. **Driver Selection:**
-   - Screen for safety record
+   - Screen for driving record
    - Assess driving skills in interview
    - Road test mandatory
    - MVR review (Motor Vehicle Record)
@@ -458,7 +420,7 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 
 4. **Accountability:**
    - Progressive discipline for repeated violations
-   - Tie safety score to bonuses
+   - Tie safety performance to bonuses (include those bonuses in the overtime regular rate; see [Chapter 8](./08-payroll-benefits.md))
    - Recognize top performers
    - Remove unsafe drivers quickly
 
@@ -466,70 +428,41 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 
 ### Tier Definitions & Impact
 
-**Fantastic Plus (Top 20%)**
-- Route allocation: 100%+ (first priority for extra routes)
-- Quarterly bonuses: $15,000-$25,000+
-- Growth opportunities: First for territory expansion
-- Contract security: Highest renewal priority
-- Amazon support: Preferred partner status
+Amazon does not publish what each tier is worth. Treat this as a general guide, and rely on your agreement and portal.
 
-**Fantastic (21-40%)**
-- Route allocation: 100%
-- Quarterly bonuses: $8,000-$15,000
-- Growth opportunities: Considered for expansion
-- Contract security: Strong renewal position
-- Amazon support: Good partnership
+| Tier | What it generally means for you |
+|------|------|
+| **Fantastic Plus** | Strongest position for extra routes, incentives, and growth |
+| **Fantastic** | Strong position; reported to earn a smaller incentive than Fantastic Plus |
+| **Great / Good** | Acceptable, but weaker case for more routes |
+| **Fair** | Expect scrutiny and an improvement plan |
+| **At Risk** | Agreement at risk; get advice and act immediately |
 
-**Great (41-60%)**
-- Route allocation: 85-95%
-- Quarterly bonuses: $3,000-$8,000
-- Growth opportunities: Maintain current size
-- Contract security: Adequate
-- Amazon support: Meeting expectations
-
-**Fair (61-80%)**
-- Route allocation: 70-85%
-- Quarterly bonuses: $0-$3,000
-- Growth opportunities: None
-- Contract security: At risk
-- Amazon support: Improvement plan required
-
-**At Risk (Bottom 20%)**
-- Route allocation: 50-70%
-- Quarterly bonuses: $0
-- Growth opportunities: None, may reduce fleet
-- Contract security: Termination risk
-- Amazon support: Corrective action plan, monitoring
+**Incentive pay:** an industry consultant reports a per-package incentive, settled weekly: 7 cents at Fantastic and 15 cents at Fantastic Plus ([Route Consultant](https://routeconsultant.com/industry-insights/how-are-amazon-dsps-paid); may be out of date). This playbook found no source for a quarterly tier bonus.
 
 ### Financial Impact
 
-**Example: 10-Vehicle DSP**
+**Example 1: incentive pay (if the reported rates apply to you)**
+- 20 routes × 180 packages × 7 days = 25,200 packages a week
+- At 7 cents: $1,764 a week
+- At 15 cents: $3,780 a week
+- Difference: $2,016 a week, about $105,000 a year at steady volume
 
-**Fantastic Plus:**
-- Daily routes: 25-30
-- Monthly revenue: $150K-$180K
-- Quarterly bonus: $20K
-- Annual revenue: $2M-$2.2M
+**Example 2: more routes.** Using this playbook's [illustrative model](./02-financing.md#break-even-analysis) ($450 revenue and $118.50 contribution per route-day, 30 days a month):
+- One extra daily route: $162,000 of revenue and about $42,700 of contribution a year
+- Three extra daily routes: $486,000 of revenue and about $128,000 of contribution a year, before any added van, insurance, or dispatch cost
 
-**Great:**
-- Daily routes: 20-23
-- Monthly revenue: $120K-$140K
-- Quarterly bonus: $5K
-- Annual revenue: $1.5M-$1.7M
-
-**Difference:** $500K+ annual revenue ($50K+ net profit)
-
-**The math is simple:** Fantastic Plus = More routes = More revenue = More profit
+**The point:** revenue is not profit. Extra routes help only if the contribution covers the added fixed cost.
 
 ## Daily Monitoring & Management
 
 ### Morning Routine
 
 **6:00 AM - Pre-Departure**
-- [ ] Check scorecard current status
+- [ ] Check overnight alerts and yesterday's safety and quality events
 - [ ] Review yesterday's issues/violations
 - [ ] Brief drivers on focus areas
-- [ ] Assign routes to strongest performers for critical days
+- [ ] Match drivers to routes by experience
 
 **10:00 AM - Mid-Route**
 - [ ] Monitor real-time delivery progress
@@ -538,33 +471,33 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 - [ ] Plan rescues if needed
 
 **2:00 PM - Afternoon Check**
-- [ ] Review on-time delivery progress
+- [ ] Review delivery progress and driver breaks
 - [ ] Verify no safety violations
 - [ ] Check package handling issues
 - [ ] Adjust support as needed
 
 **6:00 PM - Evening Review**
-- [ ] Final scorecard check
+- [ ] Final check of the day's events
 - [ ] Document day's performance
 - [ ] Plan tomorrow's improvements
 - [ ] Schedule driver coaching if needed
 
 ### Weekly Review Process
 
-**Monday Morning:**
+**When the Weekly Scorecard Is Released (often midweek):**
 - Deep dive on previous week's metrics
 - Identify trends and patterns
 - Set weekly improvement goals
 - Team meeting to address issues
 
-**Wednesday Mid-Week:**
+**A Few Days Later:**
 - Progress check on weekly goals
 - Course correction if needed
 - Individual driver check-ins
 - Celebrate wins
 
 **Friday Afternoon:**
-- Week-end scorecard review
+- Review the week's daily event logs
 - Document lessons learned
 - Plan next week's focus
 - Recognize top performers
@@ -591,7 +524,7 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 5. Pause any expansion plans
 
 **Week 1 Recovery Plan:**
-1. **Daily Scorecard Reviews**
+1. **Daily Event Reviews**
    - Morning and evening
    - Track each metric
    - Document improvements
@@ -629,13 +562,13 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 
 ### Specific Metric Recovery
 
-**DPMO Too High:**
+**Delivery Defects Too High:**
 - Implement package count verification
 - Add quality control inspector role
 - Driver retraining on scanning
 - Station load verification
 
-**On-Time Issues:**
+**Completion or Timeliness Issues:**
 - Analyze route efficiency
 - Deploy rescues earlier
 - Reduce stops per route temporarily
@@ -675,7 +608,7 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 
 **A-Players (Top 20%):**
 - Consistently excellent metrics
-- Minimal supervision needed
+- Light supervision needed
 - Trust with difficult routes
 - Leadership opportunities
 
@@ -704,19 +637,19 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 - A-players: Critical metrics days
 - Struggling drivers: Controlled environment
 
-**Critical Days:**
-- End of week (scorecard calculation)
-- End of month (bonus calculations)
-- After poor days (recovery needed)
-- Station watching closely
+**Extra Attention:**
+- First days on a new route or for a new driver
+- Severe weather
+- Days after a serious incident
+- Apply assignments fairly; do not steer routes in ways that disadvantage a protected group
 
 ### Technology Leverage
 
 **Amazon Tools:**
-- DSP Portal (daily)
+- DSP Portal
 - Flex App (driver-level)
-- Mentor/Netradyne (safety)
-- Cortex (analytics) - if available
+- Mentor app and in-van cameras (safety)
+- Cortex (route monitoring), if available
 
 **Third-Party:**
 - Route optimization software
@@ -747,14 +680,14 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 ## Scorecard Checklist
 
 ### Daily (Every Day)
-- [ ] Morning scorecard check
+- [ ] Morning check of alerts and events
 - [ ] Review overnight updates
 - [ ] Brief team on focus areas
 - [ ] Monitor metrics throughout day
-- [ ] Evening scorecard review
+- [ ] Evening event review
 - [ ] Document issues and improvements
 
-### Weekly (Monday)
+### Weekly (When the Scorecard Is Released)
 - [ ] Comprehensive scorecard analysis
 - [ ] Individual driver performance review
 - [ ] Trend identification
@@ -771,13 +704,13 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 
 ## Key Takeaways
 
-✅ **Scorecard = Revenue:** Fantastic Plus status means 20-30% more revenue
+✅ **Scorecard Affects Revenue:** Better standing supports more routes and incentive pay
 
-✅ **Daily Discipline:** Monitor and manage scorecard metrics every single day
+✅ **Daily Discipline:** Manage the underlying events every day; review the scorecard every week
 
 ✅ **Driver Quality:** Your drivers' performance IS your scorecard performance
 
-✅ **Safety First:** Seatbelt and safety violations drop tiers immediately
+✅ **Safety First:** Weak safety can cap your overall tier
 
 ✅ **Proactive, Not Reactive:** Fix problems before they tank your score
 
@@ -785,14 +718,14 @@ Your DSP scorecard is the single most important operational dashboard. It determ
 
 ✅ **Team Culture:** Everyone must understand scorecard importance
 
-✅ **Recovery Is Possible:** With focused effort, you can climb back quickly
+✅ **Recovery Is Possible:** Focused effort helps, but it takes several weekly cycles
 
 ## Next Steps
 
 Master your scorecard, then optimize operations:
 
 1. Move to [Chapter 4: Route Optimization](./04-route-optimization.md)
-2. Set up daily scorecard monitoring routine
+2. Set up daily event monitoring and a weekly scorecard review
 3. Create driver performance tracking system
 4. Implement weekly review meetings
 

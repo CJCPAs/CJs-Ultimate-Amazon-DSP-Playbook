@@ -6,6 +6,35 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [Unreleased] - December 2026
+
+### Added
+- **Financial projection spreadsheet** (`templates/financial-projection-template.xlsx`): assumptions, 12-month profit and loss, cash flow, 13-week launch forecast, sensitivity and checks, with illustrative inputs from Chapter 2. Fills a link that pointed to a missing file
+- **Before You Sign worksheet** (`templates/pre-launch/01-before-you-sign-worksheet.md`): what to find out about the offer and agreement, and a break-even test
+- **2027 compliance calendar** (`docs/compliance-calendar-2027.md`): federal dates plus California, Texas, Florida and New York
+- FAQ, HR and New York sections on joint employment, union activity and the New York City Delivery Protection Act
+
+### Changed
+- All chapters, state guides, templates and case studies reviewed for accuracy. Unsourced Amazon figures (scorecard cut-offs, tier bonuses, tier percentiles) removed; remaining planning figures labelled as estimates
+- Financing, cash flow, peak season, insurance, and fuel examples rebuilt on one illustrative model (Chapter 2) and recalculated
+- Payroll, benefit, and retirement figures updated for 2026 and 2027
+- State guides updated: minimum wages, paid leave, Texas workers' compensation and franchise tax filings, Florida E-Verify, New York drug testing and pay frequency
+- Net margin targets lowered to a 5-10% planning range; Amazon's published ranges imply roughly 7%
+- README rewritten where it overclaimed; case studies marked illustrative and unverified
+
+### Fixed
+- DOT rules: most DSP vans are under the 10,001 lb threshold; DOT drug testing covers CDL drivers, not typical van drivers
+- Overtime, I-9, workers' compensation, record retention, WOTC, and OSHA recordkeeping corrections
+- Break-even example that produced a negative result
+- EEO-1: the EEOC adopted a final rule in December 2026 ending the federal report
+- Vehicle inspection form no longer described as DOT-compliant; it is a general form that has not been reviewed for FMCSA compliance
+
+### Known limits
+- Most sources were read through search results, not in full. Open the linked page before relying on a figure
+- Not reviewed by an attorney as part of this update, and not checked against an actual DSP agreement or portal
+
+---
+
 ## [1.1.0] - 2024
 
 ### Added

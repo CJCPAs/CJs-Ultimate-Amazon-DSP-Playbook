@@ -2,33 +2,43 @@
 
 ## Overview
 
-This directory contains **ready-to-use templates, forms, and checklists** for DSP operations. Unlike placeholder lists, these are actual, fillable documents you can use immediately.
+This directory contains templates, forms, and checklists for Delivery Service Partner (DSP) operations. Fill them in after you adapt them to your state, your Amazon agreement and your own numbers.
 
-**Total Templates Available:** 12+ comprehensive templates across 5 categories
+**What is here:** 13 fill-in documents and 1 spreadsheet, in 6 categories
 
 ---
 
 ## Quick Start: Most Critical Templates
 
-Start with these 5 templates to establish your core operations:
+Not signed yet? Start with the [Before You Sign worksheet](./pre-launch/01-before-you-sign-worksheet.md). Once you are committed, these 5 establish your core operations:
 
 | Priority | Template | Purpose | Location |
 |----------|----------|---------|----------|
 | 1 | **Startup Budget Calculator** | Plan your capital needs | [financial/01-startup-budget-calculator.md](./financial/01-startup-budget-calculator.md) |
 | 2 | **New Hire Checklist** | Ensure compliant onboarding | [hr/02-new-hire-checklist.md](./hr/02-new-hire-checklist.md) |
 | 3 | **Daily Operations Checklist** | Consistent daily execution | [operations/01-daily-operations-checklist.md](./operations/01-daily-operations-checklist.md) |
-| 4 | **Vehicle Inspection Form** | Safety and DOT compliance | [operations/02-vehicle-inspection-form.md](./operations/02-vehicle-inspection-form.md) |
+| 4 | **Vehicle Inspection Form** | Daily safety checks and records | [operations/02-vehicle-inspection-form.md](./operations/02-vehicle-inspection-form.md) |
 | 5 | **Driver Scorecard Tracker** | Monitor individual performance | [driver-management/01-driver-scorecard-tracker.md](./driver-management/01-driver-scorecard-tracker.md) |
 
 ---
 
 ## Template Directory
 
+### 📝 Pre-Launch
+*Decide before you commit*
+
+| Template | Description | File |
+|----------|-------------|------|
+| **Before You Sign Worksheet** | Questions to answer about the offer and agreement, a break-even test and stop signs | [View](./pre-launch/01-before-you-sign-worksheet.md) |
+
+---
+
 ### 📊 Financial Management
 *Templates for budgeting, cash flow, and financial tracking*
 
 | Template | Description | File |
 |----------|-------------|------|
+| **Financial Projection Spreadsheet** | Excel file with live formulas: assumptions, 12-month profit and loss, cash flow, 13-week launch forecast, sensitivity. Illustrative inputs | [Download](./financial-projection-template.xlsx) |
 | **Startup Budget Calculator** | Calculate total capital requirements with detailed cost breakdown | [View](./financial/01-startup-budget-calculator.md) |
 | **Weekly Cash Flow Tracker** | Track weekly cash inflows/outflows and maintain reserves | [View](./financial/02-weekly-cash-flow-tracker.md) |
 | **Monthly P&L Template** | Full profit & loss statement with variance analysis | [View](./financial/03-monthly-pnl-template.md) |
@@ -42,7 +52,7 @@ Start with these 5 templates to establish your core operations:
 |----------|-------------|------|
 | **Driver Interview Scorecard** | Structured interview evaluation with scoring rubric and road test | [View](./hr/01-driver-interview-scorecard.md) |
 | **New Hire Checklist** | Complete 90-day onboarding checklist from Day 1 to certification | [View](./hr/02-new-hire-checklist.md) |
-| **Performance Review Form** | Comprehensive annual/90-day review with metrics and goals | [View](./hr/03-performance-review-form.md) |
+| **Performance Review Form** | Annual/90-day review with metrics and goals | [View](./hr/03-performance-review-form.md) |
 
 ---
 
@@ -52,7 +62,7 @@ Start with these 5 templates to establish your core operations:
 | Template | Description | File |
 |----------|-------------|------|
 | **Daily Operations Checklist** | Full shift checklist from pre-shift to closeout | [View](./operations/01-daily-operations-checklist.md) |
-| **Vehicle Inspection Form (DVIR)** | DOT-compliant pre/post-trip inspection form | [View](./operations/02-vehicle-inspection-form.md) |
+| **Vehicle Inspection Form (DVIR)** | Pre/post-trip inspection form (DVIR style) | [View](./operations/02-vehicle-inspection-form.md) |
 
 ---
 
@@ -61,7 +71,7 @@ Start with these 5 templates to establish your core operations:
 
 | Template | Description | File |
 |----------|-------------|------|
-| **Accident Report Form** | Comprehensive incident documentation with investigation | [View](./safety/01-accident-report-form.md) |
+| **Accident Report Form** | Incident documentation with investigation | [View](./safety/01-accident-report-form.md) |
 | **Weekly Safety Meeting Agenda** | Structured 15-20 minute safety meeting with topics | [View](./safety/02-weekly-safety-meeting-agenda.md) |
 
 ---
@@ -121,11 +131,13 @@ Start with these 5 templates to establish your core operations:
 
 | Document Type | Minimum Retention | Notes |
 |---------------|-------------------|-------|
-| **Employment Records** | 7 years after termination | I-9s: 3 years after hire or 1 year after termination |
-| **Payroll Records** | 4 years | Some states require longer |
+| **Employment Records** | 7 years after termination (recommended) | Legal minimums are often shorter |
+| **Form I-9** | 3 years after hire **or** 1 year after employment ends, whichever is **later** | Store separately from personnel files |
+| **Medical and drug-test records** | Follow counsel's advice | Keep confidential and separate from personnel files |
+| **Payroll Records** | 4 years | Some states require longer (New York: 6 years) |
 | **Tax Records** | 7 years | Keep indefinitely if possible |
-| **Vehicle Inspections (DVIR)** | 90 days minimum | 3 months per FMCSA |
-| **Accident Reports** | 5 years | Longer if litigation |
+| **Vehicle Inspections (DVIR)** | 3 months or longer | [FMCSA's 3-month rule](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-396/section-396.11) covers commercial motor vehicles (generally 10,001+ lb GVWR). Good practice for lighter vans; keep longer after an accident |
+| **Accident Reports** | 5 years | OSHA injury logs: 5 years after the year they cover. Keep longer if litigation |
 | **Safety Meeting Records** | 3 years | Document attendance |
 | **Performance Reviews** | Duration + 7 years | Keep entire employment file |
 
@@ -156,7 +168,6 @@ Have a great template to share? We'd love to include it!
 
 ### How to Submit:
 - **GitHub:** Submit via pull request
-- **Email:** Send to [project maintainer]
 - **Issue:** Open an issue with template attached
 
 ---
@@ -180,6 +191,7 @@ The authors and contributors are not responsible for any losses, damages, or leg
 | Version | Date | Changes |
 |---------|------|---------|
 | 1.0 | 2024 | Initial release with 12 templates |
+| 1.1 | December 2026 | Added the projection spreadsheet and Before You Sign worksheet. Accuracy review: unsourced Amazon targets removed, legal notes and budget math corrected |
 
 ---
 

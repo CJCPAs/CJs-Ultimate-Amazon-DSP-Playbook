@@ -21,12 +21,12 @@
 | [ ] Offer letter signed and returned | | | |
 | [ ] Background check cleared | | | |
 | [ ] MVR (Motor Vehicle Record) reviewed | | | |
-| [ ] Drug screen completed and passed | | | |
-| [ ] Employment eligibility verified (I-9 ready) | | | |
+| [ ] Drug screen completed, if used (after conditional offer; follow state cannabis law) | | | |
+| [ ] I-9 instructions and list of acceptable documents sent (employee chooses which documents to show) | | | |
 | [ ] Add to payroll system | | | |
 | [ ] Set up direct deposit | | | |
 | [ ] Add to scheduling system | | | |
-| [ ] Create employee file | | | |
+| [ ] Create employee file, plus separate restricted files for I-9 and for medical/drug-test records | | | |
 | [ ] Assign employee ID number | | | |
 
 ### Equipment & Supplies
@@ -59,7 +59,7 @@
 | Time | Activity | Completed | Notes |
 |------|----------|-----------|-------|
 | 8:00 AM | Welcome & introductions | [ ] | |
-| 8:30 AM | Complete I-9 (original documents required) | [ ] | |
+| 8:30 AM | I-9: employee completes Section 1 today; employer reviews original documents and completes Section 2 within 3 business days of the first day | [ ] | |
 | 8:45 AM | Complete W-4 tax form | [ ] | |
 | 9:00 AM | Complete state tax form (if applicable) | [ ] | |
 | 9:15 AM | Review and sign employee handbook | [ ] | |
@@ -85,6 +85,8 @@
 | 4:15 PM | Questions & Day 2 preview | [ ] | |
 | 4:30 PM | End of Day 1 | [ ] | |
 
+*All orientation and training time is paid time. State meal and rest break rules apply from Day 1. If you use E-Verify (required in some states, such as Florida at 25+ employees), open the case within 3 business days of the first day.*
+
 ### Day 1 Documents Completed
 
 | Document | Signed | Filed |
@@ -96,10 +98,14 @@
 | [ ] Safety Policy Acknowledgment | | |
 | [ ] Direct Deposit Authorization | | |
 | [ ] Emergency Contact Form | | |
-| [ ] Confidentiality Agreement | | |
+| [ ] State and local hire notices (for example, California wage notice, sick leave and Know Your Rights notices; New York wage notice) | | |
+| [ ] New hire reported to the state (usually within 20 days) | | |
+| [ ] Confidentiality Agreement (must not bar workers from discussing pay or working conditions) | | |
 | [ ] Drug & Alcohol Policy Acknowledgment | | |
 | [ ] At-Will Employment Acknowledgment | | |
-| [ ] Arbitration Agreement (if applicable) | | |
+| [ ] Arbitration Agreement (only if your attorney approves it) | | |
+
+*Arbitration caution: in* Flowers Foods v. Brock *(May 2026) the U.S. Supreme Court held that the Federal Arbitration Act's exemption for transportation workers can cover last-mile drivers ([summary](https://www.hklaw.com/en/insights/publications/2026/06/food-delivery-drivers-misclassification-suit-can-proceed-in-court)). An agreement may not be enforceable against your drivers under federal law. Get legal advice first.*
 
 ---
 
@@ -173,7 +179,7 @@
 | [ ] Arrive at station on time | | Time: |
 | [ ] Observe loadout process | | |
 | [ ] Review route with trainer | | |
-| [ ] Ride along - observe trainer deliveries | | |
+| [ ] Ride along - observe trainer deliveries (only in a van with a second approved seat and seatbelt) | | |
 | [ ] Attempt supervised deliveries (trainer watches) | | # Stops: |
 | [ ] Practice POD photos | | |
 | [ ] Practice customer interactions | | |
@@ -241,12 +247,14 @@
 
 | Metric | Target | Actual | Status |
 |--------|--------|--------|--------|
-| Attendance | 100% | % | |
-| On-Time Delivery | >95% | % | |
-| POD Compliance | >99% | % | |
-| Safety Score | >800 | | |
+| Attendance (excluding protected leave) | 100% | % | |
+| On-Time Delivery | Portal | % | |
+| POD Compliance | Portal | % | |
+| Safety Score | 800+ (Mentor) | | |
 | Customer Escalations | 0 | | |
-| DPMO | <1500 | | |
+| DPMO | Portal | | |
+
+*"Portal" = use the current target in your DSP portal.*
 
 ### Competency Assessment
 
@@ -285,10 +293,10 @@
 
 | Decision | Check |
 |----------|-------|
-| [ ] Continue employment - performing well |
-| [ ] Continue employment - additional training needed |
-| [ ] Extend probation (30 more days) |
-| [ ] Terminate employment |
+| Continue employment - performing well | [ ] |
+| Continue employment - additional training needed | [ ] |
+| Extend probation (30 more days) | [ ] |
+| Terminate employment | [ ] |
 
 ---
 
@@ -320,9 +328,9 @@
 
 | Decision | Check |
 |----------|-------|
-| [ ] Successfully completed probation - regular employee status |
-| [ ] Probation extended - 30 additional days |
-| [ ] Employment terminated |
+| Successfully completed probation - regular employee status | [ ] |
+| Probation extended - 30 additional days | [ ] |
+| Employment terminated | [ ] |
 
 ---
 
@@ -348,5 +356,5 @@
 
 ---
 
-*Template Version: 1.0*
-*Retain in employee personnel file*
+*Template Version: 1.0 | Last Updated: December 2026*
+*Retain in employee personnel file (keep the I-9 and medical records separately)*

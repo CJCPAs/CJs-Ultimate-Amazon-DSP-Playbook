@@ -2,7 +2,9 @@
 
 ## Overview
 
-Excellent training transforms new hires into productive, safe drivers quickly. This chapter covers comprehensive training programs, skill development, career paths, and creating a culture of continuous learning.
+Good training helps new hires become productive, safe drivers sooner. This chapter covers new-hire training, skill development, career paths, and continuous learning. Schedules, pace targets, and costs are the author's suggestions, not Amazon standards. Amazon sets its own onboarding and training requirements for delivery associates; complete those first.
+
+**All required training is paid time.** Classroom hours, online modules, ride-alongs, and required meetings count as hours worked and toward overtime ([DOL Fact Sheet 22](https://www.dol.gov/agencies/whd/fact-sheets/22-flsa-hours-worked)). Do not deduct training costs from pay or require repayment without checking state law.
 
 ## Table of Contents
 
@@ -33,11 +35,10 @@ Excellent training transforms new hires into productive, safe drivers quickly. T
 - Stronger culture
 - Competitive advantage
 
-**ROI:**
+**The Economics (author's estimates):**
 - Training cost: $1,500-$3,000 per driver
-- Cost of one preventable accident: $5,000-$50,000+
-- Retention improvement: $2,000+ per driver saved
-- ROI: 3X-10X minimum
+- One preventable accident can cost far more than that, before any injury claim
+- Compare your own accident, turnover, and rework costs before and after a change. This playbook found no reliable DSP return-on-investment figure
 
 ### Adult Learning Principles
 
@@ -119,7 +120,7 @@ Excellent training transforms new hires into productive, safe drivers quickly. T
 - Smith System or equivalent
 - Vehicle familiarization
 - Pre-trip inspection training
-- Netradyne camera system
+- In-van camera system and the Mentor app, as your program requires
 - Emergency procedures
 - Safe lifting techniques
 
@@ -152,12 +153,12 @@ Excellent training transforms new hires into productive, safe drivers quickly. T
 **Day 4: Supervised Route (8-10 hours)**
 
 **Full Day:**
-- Ride along with experienced driver (mentor)
+- Ride along with experienced driver (mentor), in a proper seat with a seatbelt
 - Observe complete route
 - Ask questions throughout
 - Understand full day flow
 - See best practices
-- Learn shortcuts and tips
+- Learn practical tips (never unsafe shortcuts)
 - Get comfortable with process
 
 **Focus:**
@@ -250,7 +251,7 @@ Excellent training transforms new hires into productive, safe drivers quickly. T
 
 ### Skill Progression
 
-**Months 1-3: Developing Driver**
+**Months 1-3: Developing Driver** (SPH = stops per hour; all SPH figures here are illustrative and depend on route density)
 - Focus: Safety and accuracy
 - Target: 13-16 SPH
 - Routes: Simpler, residential focus
@@ -270,7 +271,7 @@ Excellent training transforms new hires into productive, safe drivers quickly. T
 
 **Year 2+: Senior Driver**
 - Focus: Excellence and mentorship
-- Target: 22-25+ SPH
+- Target: consistent, safe performance; 22-25 SPH only where route density allows. Never reward pace over safety or breaks
 - Routes: Most challenging
 - Support: Peer leader
 
@@ -359,7 +360,7 @@ Excellent training transforms new hires into productive, safe drivers quickly. T
 - 6+ months experience minimum
 
 **Mentor Benefits:**
-- Pay premium ($1-$3/hour extra)
+- Pay premium ($1-$3/hour extra; included in the overtime regular rate)
 - Leadership development
 - Recognition
 - Career advancement path
@@ -451,12 +452,13 @@ Driver → Fleet Coordinator / Safety Lead / Training Specialist
 - 6+ months experience
 - Top 20% performance
 - Excellent safety record
+- Clear, written, consistent selection criteria
 - Strong interpersonal skills
 - Desire to develop others
 
 **Compensation:**
 - Base pay: +$1-$3/hour
-- Leadership bonus: $100-$300/month
+- Leadership bonus: $100-$300/month (also part of the regular rate)
 - Recognition and visibility
 
 ### Continuous Learning
@@ -498,7 +500,7 @@ Driver → Fleet Coordinator / Safety Lead / Training Specialist
 
 **Quick Reference Guides:**
 - Flex app cheat sheet
-- Common access codes
+- How to find access instructions in the Flex app (never keep your own list of customer access codes)
 - Emergency procedures
 - Problem-solving flowcharts
 - Customer service scripts
@@ -521,8 +523,7 @@ Driver → Fleet Coordinator / Safety Lead / Training Specialist
 - Quiz and assessment tools
 - Progress tracking
 
-**Recommended Platforms:**
-- Lessonly
+**Platforms to Compare:**
 - Trainual
 - TalentLMS
 - Custom Google Sites
@@ -563,7 +564,7 @@ Driver → Fleet Coordinator / Safety Lead / Training Specialist
 - Incidents during training
 
 **Retention:**
-- Keep for duration of employment + 3 years
+- Keep for duration of employment + 3 years (a practical rule; check state and insurer requirements)
 - Digital preferred
 - Accessible for audits
 
@@ -588,17 +589,16 @@ Driver → Fleet Coordinator / Safety Lead / Training Specialist
 
 **Training Costs:**
 - Trainer wages: $20-$30/hour
+- Trainee wages: 80 hours over two weeks × $24 = $1,920, plus payroll tax
 - Materials: $50-$100 per trainee
 - Technology: $50-$200/month
 - Certifications: $50-$400 per driver
 - Lost productivity: $500-$1,000 per trainee
-- **Total per Driver: $1,500-$3,000**
-
-**Worth Every Penny**
+- **Total per Driver: about $2,700-$3,600** for a two-week program, before trainer or mentor time (estimate). The $1,500-$3,000 figure used elsewhere assumes a shorter program or credits the deliveries trainees complete
 
 ## Key Takeaways
 
-✅ **Training is Investment:** Best ROI of any business investment
+✅ **Training is Investment:** Measure it against accidents, turnover, and rework
 
 ✅ **Competency-Based:** Focus on mastery, not just time served
 

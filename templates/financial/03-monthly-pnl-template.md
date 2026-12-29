@@ -3,6 +3,8 @@
 ## DSP Name: _______________________
 ## Month/Year: _______________________
 
+*Use accrual timing: record revenue when routes run and wages when worked, not when cash moves. Margin targets are planning estimates. For context, Amazon's [brochure](https://m.media-amazon.com/images/G/01/DSP2022/assets/desktop/DSP_US_Brochure.pdf) ranges imply roughly 7% profit on revenue.*
+
 ---
 
 ## Revenue
@@ -10,8 +12,8 @@
 | Revenue Source | Budget | Actual | Variance | % of Total |
 |----------------|--------|--------|----------|------------|
 | Amazon Route Revenue | $ | $ | $ | % |
-| Performance Bonuses | $ | $ | $ | % |
-| Peak Season Bonus | $ | $ | $ | % |
+| Performance Incentives | $ | $ | $ | % |
+| Peak Season Payments | $ | $ | $ | % |
 | Other Revenue | $ | $ | $ | % |
 | **TOTAL REVENUE** | **$** | **$** | **$** | **100%** |
 
@@ -58,7 +60,11 @@
 | Phone Accessories | $ | $ | $ | % |
 | **Total Supplies** | **$** | **$** | **$** | **%** |
 
-### **TOTAL COST OF SERVICES** | **$** | **$** | **$** | **%** |
+### TOTAL COST OF SERVICES
+
+| | Budget | Actual | Variance | % of Revenue |
+|---|--------|--------|----------|--------------|
+| **TOTAL COST OF SERVICES** | **$** | **$** | **$** | **%** |
 
 ---
 
@@ -71,7 +77,7 @@
 | **GROSS PROFIT** | **$** | **$** | **$** |
 | **Gross Margin %** | **%** | **%** | |
 
-**Target Gross Margin: 25-35%**
+**Planning Target for Gross Margin: set it from your own budget.** This template counts dispatch, workers' comp and all fleet costs as direct costs, so expect a lower figure than guides that leave them out. The [Chapter 2 model](../../docs/02-financing.md#break-even-analysis) works out at about 6% (10 vans) to 8% (20 vans) on this basis.
 
 ---
 
@@ -110,7 +116,11 @@
 | Team Events/Recognition | $ | $ | $ | % |
 | **Total Marketing/Training** | **$** | **$** | **$** | **%** |
 
-### **TOTAL OPERATING EXPENSES** | **$** | **$** | **$** | **%** |
+### TOTAL OPERATING EXPENSES
+
+| | Budget | Actual | Variance | % of Revenue |
+|---|--------|--------|----------|--------------|
+| **TOTAL OPERATING EXPENSES** | **$** | **$** | **$** | **%** |
 
 ---
 
@@ -123,7 +133,7 @@
 | **NET OPERATING INCOME (EBITDA)** | **$** | **$** | **$** |
 | **Operating Margin %** | **%** | **%** | |
 
-**Target Operating Margin: 8-15%**
+**Planning Target for Operating Margin: 6-12%** (the Chapter 2 model gives about 3% at 10 vans and 6% at 20, before owner pay)
 
 ---
 
@@ -132,8 +142,8 @@
 | Item | Budget | Actual | Variance |
 |------|--------|--------|----------|
 | Interest Income | $ | $ | $ |
-| Interest Expense | $ | $ | $ |
-| Depreciation | $ | $ | $ |
+| Interest Expense (subtract) | $ | $ | $ |
+| Depreciation and Amortization (subtract) | $ | $ | $ |
 | Other | $ | $ | $ |
 | **Total Other** | **$** | **$** | **$** |
 
@@ -148,7 +158,9 @@
 | **NET INCOME (Pre-Tax)** | **$** | **$** | **$** |
 | **Net Margin %** | **%** | **%** | |
 
-**Target Net Margin: 5-12%**
+**Planning Target for Net Margin: 5-10%**
+
+If your business is an LLC taxed as a sole proprietorship or partnership, owner draws are not an expense. To compare fairly, also show net income after a market wage for the owner.
 
 ---
 
@@ -158,14 +170,14 @@
 |-----|------------|------------|-----|--------|
 | Revenue | $ | $ | $ | $ |
 | Routes Completed | | | | |
-| Revenue per Route | $ | $ | $ | $450+ |
+| Revenue per Route | $ | $ | $ | Your budget (model: $450) |
 | Packages Delivered | | | | |
-| Revenue per Package | $ | $ | $ | $2.00+ |
+| Revenue per Package | $ | $ | $ | Your budget |
 | Total Drivers (FTE) | | | | |
-| Revenue per Driver | $ | $ | $ | $8,000+ |
+| Revenue per Driver | $ | $ | $ | Your budget |
 | Payroll % of Revenue | % | % | % | <65% |
-| Fleet % of Revenue | % | % | % | <20% |
-| Net Margin % | % | % | % | >8% |
+| Fleet % of Revenue | % | % | % | <25% |
+| Net Margin % | % | % | % | 5-7%+ |
 
 ---
 
@@ -203,5 +215,5 @@
 
 ---
 
-*Template Version: 1.0*
+*Template Version: 1.0 | Last Updated: December 2026*
 *Complete by the 10th of each month for the prior month*

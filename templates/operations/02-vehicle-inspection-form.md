@@ -1,5 +1,7 @@
 # Daily Vehicle Inspection Report (DVIR)
 
+*Federal inspection-report rules ([49 CFR 396.11](https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-396/section-396.11)) apply to commercial motor vehicles, generally 10,001 lb GVWR or more in interstate commerce. Most delivery vans are lighter, so for them this form is a safety practice. This generic form has not been reviewed for FMCSA compliance; if you run step vans or box trucks, confirm the form with a compliance adviser. Use Amazon's inspection process where required.*
+
 ## Vehicle Information
 
 | Field | Information |
@@ -102,8 +104,8 @@
 
 **Severity Guide:**
 - **Minor:** Does not affect safety or operation (cosmetic damage, small scratches)
-- **Major:** Should be repaired soon but vehicle can operate (small light out, minor leak)
-- **Critical:** Vehicle CANNOT be operated until repaired (brake issues, major lights out, unsafe tires)
+- **Major:** Should be repaired soon but vehicle can operate (worn trim, slow washer pump)
+- **Critical:** Vehicle CANNOT be operated until repaired (brakes, steering, seatbelt, horn, mirrors, any required light out, unsafe tires, fuel or brake-fluid leak)
 
 ---
 
@@ -112,7 +114,7 @@
 | Status | Check |
 |--------|-------|
 | [ ] Vehicle passed inspection - cleared for route | |
-| [ ] Vehicle has minor defects - cleared with noted issues | |
+| [ ] Vehicle has minor defects - no safety item affected; cleared with noted issues | |
 | [ ] Vehicle NOT cleared - critical defects found | |
 
 **If not cleared, replacement vehicle assigned:** _______________
@@ -235,6 +237,6 @@
 
 ---
 
-*Template Version: 1.0*
-*Retain for minimum 90 days per FMCSA requirements*
+*Template Version: 1.0 | Last Updated: December 2026*
+*Retain for at least 3 months (FMCSA's rule for covered vehicles; good practice for all). Keep longer after an accident or claim*
 *Report all critical defects immediately to supervisor*

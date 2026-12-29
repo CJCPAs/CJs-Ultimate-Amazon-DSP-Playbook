@@ -2,7 +2,13 @@
 
 ## Overview
 
-Understanding Amazon and logistics industry terminology is essential for DSP success. This comprehensive glossary covers terms you'll encounter daily.
+Understanding Amazon and logistics industry terminology is essential for DSP success. This glossary covers terms you may encounter.
+
+> Scorecard names, metrics and tier rules change, and Amazon does not publish its weights or thresholds. Use the definitions and targets in your own DSP portal. Volumes and percentages below are planning estimates.
+>
+> **Name clash:** "Amazon DSP" is also Amazon's Demand-Side Platform for advertising. In this playbook DSP always means Delivery Service Partner.
+
+*Last updated: December 2026*
 
 ## A
 
@@ -12,8 +18,8 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 - Critical for successful deliveries
 
 **At-Risk Status**
-- Bottom 20% scorecard performance
-- Reduced route allocation
+- Lowest scorecard tier (tiers are reported to be standards-based, not percentiles)
+- Can lead to fewer routes
 - Risk of contract termination
 - Requires immediate improvement plan
 
@@ -37,16 +43,16 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 - Must be properly documented
 
 **Base Route**
-- Standard contracted daily routes
-- Guaranteed volume
+- Routes you normally run each day
+- Not guaranteed: check what your agreement promises about minimum volume
 - Foundation of DSP business model
 - Scales with performance
 
 **Break Compliance**
 - Following required break schedules
-- State and federal law requirements
-- Tracked by Amazon
-- Impacts driver welfare and safety scores
+- State law requirement in states such as California and New York; federal law does not require meal breaks for adults, but short breaks you allow are paid time
+- You, the employer, are responsible for compliance
+- Impacts driver welfare
 
 ## C
 
@@ -63,10 +69,9 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 - Amazon's routing algorithm creates
 
 **Cortex**
-- Amazon's analytics platform for DSPs
-- Performance data and insights
-- Not available to all DSPs
-- Advanced reporting tool
+- Amazon's web tool for DSPs
+- Used to follow routes and performance data
+- Access and features are set by Amazon
 
 **Customer Escalation**
 - Formal customer complaint to Amazon
@@ -92,19 +97,19 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 - Quality metric
 - Measures delivery errors
 - Lower is better
-- Key scorecard component
+- Exact defects counted are defined in your portal
 
 **DNR (Delivered Not Received)**
 - Package marked delivered but customer claims not received
-- Indicates theft or misdelivery
-- Critical metric tracked
-- Can indicate driver fraud
+- Possible causes: misdelivery, theft after delivery, or a mistaken claim
+- Closely tracked
+- Investigate before accusing a driver
 
 **DOT (Department of Transportation)**
 - Federal agency regulating commercial vehicles
-- Some DSP vehicles require DOT compliance
-- Drug testing requirements
-- Safety regulations
+- Its motor carrier rules generally start at 10,001 lb GVWR in interstate commerce ([49 CFR 390.5](https://www.ecfr.gov/current/title-49/section-390.5)); most delivery vans are lighter
+- DOT drug and alcohol testing applies to drivers of [vehicles requiring a CDL](https://www.fmcsa.dot.gov/regulations/drug-alcohol-testing/section-ss-382103-applicability)
+- See USDOT Number and GVWR
 
 **DSP (Delivery Service Partner)**
 - Independent business owner contracted by Amazon
@@ -135,10 +140,9 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 ## F
 
 **Fantastic Plus**
-- Top 20% scorecard tier
-- Maximum route allocation
-- Highest bonuses
-- Preferred partner status
+- Highest scorecard tier
+- Standards set by Amazon in the DSP portal; not a fixed percentage of DSPs
+- Associated with the highest performance pay
 
 **Flex App**
 - Amazon's delivery driver app
@@ -149,7 +153,7 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 **FMLA (Family and Medical Leave Act)**
 - Federal law providing unpaid leave
 - Job protection for qualifying events
-- May not apply to smaller DSPs
+- Applies to private employers with 50+ employees; workers also need 12 months and 1,250 hours of service
 - State laws may differ
 
 **Flex Block**
@@ -181,8 +185,14 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 **Gross Margin**
 - Revenue minus direct costs
 - Profitability indicator
-- Target: 15-25% for DSPs
+- Planning range: 15-25%, depending on which costs you count as direct
 - Before overhead expenses
+
+**GVWR (Gross Vehicle Weight Rating)**
+- Maximum loaded weight set by the manufacturer; printed on the door-jamb label
+- 10,000 lb or less: federal overtime applies ([DOL Fact Sheet 19](https://www.dol.gov/agencies/whd/fact-sheets/19-flsa-motor-carrier))
+- 10,001 lb or more, interstate: federal motor carrier rules generally apply
+- 26,001 lb or more: CDL generally required
 
 ## H
 
@@ -219,6 +229,10 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 - Can be adjusted by driver (within limits)
 
 ## J
+
+**Joint Employer**
+- Two businesses legally responsible for the same workers
+- Whether Amazon is a joint employer of DSP drivers is contested; see the [FAQ](./faq.md)
 
 **Jumper**
 - Helper who assists driver during peak season
@@ -270,16 +284,16 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 - Reconciled at end of shift
 
 **Mentor**
-- Amazon's driver safety app/system
+- Driver safety app made by eDriving and used by Amazon DSPs
 - Tracks driving behaviors
-- Safety scoring
+- Produces a driving score with a reported top value of 850 ([CNBC, 2021](https://www.cnbc.com/2021/02/12/amazon-mentor-app-tracks-and-disciplines-delivery-drivers.html))
 - Also refers to experienced driver training new DAs
 
 **MVR (Motor Vehicle Record)**
 - Driving history report
 - Shows accidents, violations, suspensions
-- Required for hiring
-- Reviewed annually
+- Check before hire, with the driver's written consent
+- Review at least annually
 
 **Multi-Stop Route**
 - Route with numerous delivery locations
@@ -292,14 +306,15 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 - In-cab camera system
 - AI-powered driver monitoring
 - Safety event detection
-- Amazon required in most markets
-- Also called "Driveri"
+- Installed in Amazon-branded vans
+- Product name: Driver-i ("Driveri")
+- Its GreenZone score uses a [1-1,000 scale](https://www.netradyne.com/blog/the-greenzone-score-how-it-works-and-why-you-need-it), different from Mentor's
 
 **Net Margin**
 - Profit after all expenses
 - Key profitability metric
-- Target: 8-15% for DSPs
-- After owner salary
+- Planning range: 5-10%; Amazon's [brochure](https://m.media-amazon.com/images/G/01/DSP2022/assets/desktop/DSP_US_Brochure.pdf) figures imply roughly 7%
+- State whether it is before or after owner salary
 
 **Nursery Route**
 - Easier route for new drivers
@@ -317,14 +332,14 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 
 **On-Time Delivery**
 - Package delivered within promised window
-- Critical scorecard metric
-- Target: >98%
-- Affects route allocation
+- Use the target shown in your portal
 
 **Overtime (OT)**
 - Hours worked over 40/week
 - Paid at 1.5x regular rate
-- Required by federal law
+- Required by federal law for van drivers (see GVWR)
+- Some states add daily overtime, notably California
+- Bonuses can raise the regular rate
 - Significant cost factor
 
 **Overflow**
@@ -343,9 +358,9 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 
 **Peak Season**
 - High-volume period (Nov-Dec)
-- Up to 2-3X normal volume
+- Extra volume varies by station; ask Amazon for your forecast
 - Requires extra staff and vehicles
-- Most profitable period
+- Highest revenue, but also highest labor and rental cost
 
 **Photo On Delivery (POD)**
 - Picture proof of delivery
@@ -357,7 +372,7 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 - Vacation and sick time
 - Benefit for employees
 - Accrual rates vary
-- State requirements vary
+- Paid sick leave is required in some states and cities
 
 **Prime Now/Fresh**
 - Same-day delivery service
@@ -403,9 +418,9 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 
 **Scorecard**
 - Performance dashboard
-- Tracks 8-10 key metrics
-- Determines route allocation and bonuses
-- Reviewed daily
+- Covers safety, reliability, team and quality measures
+- Affects performance pay and standing with Amazon
+- Issued weekly; coach on daily data
 - Critical to DSP success
 
 **Service Level Agreement (SLA)**
@@ -441,16 +456,14 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 - Maintenance diagnostics
 
 **Territory**
-- Geographic area assigned to DSP
+- Area a DSP's routes cover, usually around one delivery station
 - May include multiple zip codes
-- Can expand with good performance
-- Defined in Amazon contract
+- Not necessarily exclusive or permanent; check your agreement
 
 **Tier**
 - Scorecard performance level
-- Fantastic Plus, Fantastic, Great, Fair, At Risk
-- Determines route allocation
-- Impacts bonuses
+- Fantastic Plus, Fantastic, Great, Good, Fair, At Risk
+- Affects performance pay
 
 **Tote**
 - Yellow bag containing multiple packages
@@ -476,13 +489,13 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 - Department of Transportation identifier
 - Required for some commercial vehicles
 - Regulatory compliance
-- May be needed depending on GVWR
+- Generally needed at 10,001 lb GVWR and above in interstate commerce; some states require one for lighter or in-state fleets
 
 ## V
 
 **Van**
 - Primary delivery vehicle
-- Mercedes Sprinter or Ford Transit most common
+- Mercedes Sprinter, Ford Transit, Ram ProMaster and Rivian electric vans
 - Amazon-branded
 - Core DSP asset
 
@@ -490,13 +503,13 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 - Daily safety check
 - Driver responsibility
 - Documents vehicle condition
-- Required by law and policy
+- Good practice for every van; federally required for commercial motor vehicles (10,001+ lb GVWR, interstate)
 
 ## W
 
 **W-2**
 - Tax form for employees
-- Issued annually by Jan 31
+- Due by January 31 (for 2026 forms, Monday, February 1, 2027)
 - Shows wages and taxes withheld
 - Amazon requires W-2 employment for DAs
 
@@ -514,7 +527,7 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 
 **Workers' Compensation**
 - Insurance for on-the-job injuries
-- Required in all states
+- Required in nearly every state; Texas lets most private employers opt out
 - Covers medical and lost wages
 - Significant DSP expense
 
@@ -563,6 +576,7 @@ Understanding Amazon and logistics industry terminology is essential for DSP suc
 | EIN | Employer Identification Number | Legal/Tax |
 | FMLA | Family and Medical Leave Act | Legal/HR |
 | GPS | Global Positioning System | Technology |
+| GVWR | Gross Vehicle Weight Rating | Vehicle/Regulatory |
 | HVAC | Heating, Ventilation, Air Conditioning | Vehicle |
 | KPI | Key Performance Indicator | Metrics |
 | MVR | Motor Vehicle Record | HR/Safety |

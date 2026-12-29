@@ -17,16 +17,16 @@
 
 ## Section 1: Performance Metrics (40 points)
 
-*Based on actual data from the review period*
+*Based on actual data from the review period. The point bands below are examples, not Amazon standards. Reset them each year using the targets in your DSP portal, and use the same bands for every driver.*
 
 ### Delivery Performance
 
 | Metric | Target | Actual | Score |
 |--------|--------|--------|-------|
 | **On-Time Delivery Rate** | | | |
-| >98% = 10 pts | 97-98% = 8 pts | 95-97% = 6 pts | <95% = 4 pts |
+| >98% = 10 pts | 97-98% = 8 pts | 95% to <97% = 6 pts | <95% = 4 pts |
 | **Photo on Delivery (POD)** | | | |
-| >99.5% = 10 pts | 98-99.5% = 8 pts | 95-98% = 6 pts | <95% = 4 pts |
+| >99.5% = 10 pts | 98-99.5% = 8 pts | 95% to <98% = 6 pts | <95% = 4 pts |
 | **DPMO (Defects Per Million)** | | | |
 | <500 = 10 pts | 500-1000 = 8 pts | 1000-2000 = 6 pts | >2000 = 4 pts |
 | **DNR Rate (Delivered Not Received)** | | | |
@@ -51,10 +51,10 @@
 
 | Metric | Target | Actual | Score |
 |--------|--------|--------|-------|
-| **Mentor/Netradyne Score** | | | |
-| >850 = 15 pts | 800-850 = 12 pts | 750-800 = 9 pts | <750 = 6 pts |
+| **Mentor Score** (top score 850; if you use Netradyne's 1,000-point GreenZone, set your own bands) | | | |
+| 800-850 = 15 pts | 750-799 = 12 pts | 700-749 = 9 pts | <700 = 6 pts |
 | **Seatbelt Compliance** | | | |
-| 100% = 10 pts | 1 violation = 5 pts | 2+ violations = 0 pts |
+| 100% = 10 pts | 1 violation = 5 pts | 2+ violations = 0 pts | |
 
 **Safety Score:** ___/25
 
@@ -81,10 +81,12 @@
 
 ## Section 3: Attendance & Reliability (15 points)
 
+*Leave out protected absences (such as FMLA, legally required sick leave, workers' comp, disability accommodation, military leave or jury duty). Counting them against an employee can be illegal.*
+
 | Metric | Data | Score |
 |--------|------|-------|
 | **Attendance Rate** | | |
-| 100% = 10 pts | 97-99% = 8 pts | 94-97% = 6 pts | <94% = 4 pts |
+| 100% = 10 pts; 97-99.9% = 8 pts | 94-96.9% = 6 pts | <94% = 4 pts |
 | **On-Time to Shift** | | |
 | 100% = 5 pts | 1-2 late = 3 pts | 3+ late = 1 pt |
 
@@ -307,5 +309,5 @@
 
 ---
 
-*Template Version: 1.0*
+*Template Version: 1.0 | Last Updated: December 2026*
 *Retain in employee personnel file for duration of employment + 7 years*

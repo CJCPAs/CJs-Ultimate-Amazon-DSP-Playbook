@@ -2,7 +2,9 @@
 
 ## Overview
 
-California has the most complex employment laws in the United States. Operating a DSP in California requires careful attention to state-specific requirements that go far beyond federal standards. **Non-compliance can result in significant penalties, lawsuits, and even business closure.**
+California has some of the most complex employment laws in the United States. Operating a DSP in California requires careful attention to state-specific requirements that go far beyond federal standards. **Non-compliance can result in significant penalties, lawsuits, and even business closure.**
+
+*Last updated: December 2026. Linked figures come from the source shown; confirm them on the agency's page before you act, because rates change during the year.*
 
 ---
 
@@ -12,30 +14,34 @@ California has the most complex employment laws in the United States. Operating 
 
 | Requirement | California | Most Other States |
 |-------------|------------|-------------------|
-| **Minimum Wage** | $16.00/hour (2024) | Federal $7.25 |
+| **Minimum Wage** | $16.90/hour; [$17.40 from January 1, 2027](https://calmatters.org/politics/2026/12/new-law-california-minimum-wage/) | Federal $7.25 |
 | **Overtime** | Daily AND weekly | Weekly only |
 | **Meal Breaks** | Required, strict timing | Often flexible |
-| **Sick Leave** | 5 days minimum | Varies or none |
+| **Sick Leave** | 5 days or 40 hours minimum | Varies or none |
 | **Pay Stub Requirements** | Extremely detailed | Basic |
 
 ---
 
 ## Wage & Hour Compliance
 
-### Minimum Wage (2024)
+### Minimum Wage (2026 and 2027)
 
-| Location | Minimum Wage |
-|----------|--------------|
-| State of California | $16.00/hour |
-| Los Angeles (City) | $16.78/hour |
-| Los Angeles (County) | $16.90/hour |
-| San Francisco | $18.07/hour |
-| San Jose | $17.55/hour |
-| Oakland | $16.50/hour |
-| Berkeley | $18.07/hour |
-| Other cities | Check local ordinance |
+| Location | December 2026 | From January 1, 2027 |
+|----------|---------------|----------------------|
+| State of California | $16.90/hour | [$17.40/hour](https://calmatters.org/politics/2026/12/new-law-california-minimum-wage/) |
+| Los Angeles (City) | $18.42/hour | $18.42 (next change July 1, 2027) |
+| Los Angeles County (unincorporated areas) | $18.47/hour | $18.47 (next change July 1, 2027) |
+| San Francisco | $19.61/hour | $19.61 (next change July 1, 2027) |
+| Berkeley | $19.61/hour | $19.61 (next change July 1, 2027) |
+| San Jose | $18.45/hour | [$19.00/hour](https://fedratecalc.com/minimum-wage/city/san-jose/) (secondary source; confirm with the city) |
+| Oakland | $17.34/hour | [$17.85/hour](https://www.oaklandca.gov/files/assets/city/v/1/workplace-employment-standards/documents/download-posters/minwage_measureff_english_posterset_2027.pdf) |
+| Other cities | Check local ordinance | Check local ordinance |
 
-**Important:** You must pay the HIGHEST applicable minimum wage (state, county, or city).
+The UC Berkeley Labor Center keeps an [inventory of local minimum wages](https://laborcenter.berkeley.edu/inventory-of-us-city-and-county-minimum-wage-ordinances).
+
+**Important:** You must pay the HIGHEST applicable minimum wage (state, county, or city). Local rates follow where the driver works, so a route through a higher-wage city can trigger that city's rate.
+
+**Salaried managers:** To be overtime-exempt in California, a manager must earn at least twice the state minimum wage for full-time work and mainly do exempt duties. At $17.40 that is $72,384 a year ($17.40 × 2 × 2,080 hours) from January 1, 2027; at $16.90 it was $70,304.
 
 ### California Overtime Rules
 
@@ -46,10 +52,10 @@ California requires overtime pay earlier than federal law:
 | **Over 8 hours in a day** | 1.5x regular rate |
 | **Over 12 hours in a day** | 2x regular rate |
 | **Over 40 hours in a week** | 1.5x regular rate |
-| **7th consecutive day worked** | 1.5x (first 8 hours) |
-| **7th day over 8 hours** | 2x regular rate |
+| **7th consecutive day in a workweek** | 1.5x (first 8 hours) |
+| **7th consecutive day, over 8 hours** | 2x regular rate |
 
-**DSP Impact:** A driver working a 10-hour route gets 2 hours of daily OT, even if they only work 4 days that week.
+**DSP Impact:** A driver working a 10-hour route gets 2 hours of daily OT, even if they only work 4 days that week. A valid alternative workweek schedule can change this, but it requires a formal employee vote and filing; get legal help first.
 
 **Example Calculation:**
 - Driver works Mon-Thur, 10 hours each day
@@ -67,7 +73,8 @@ California requires overtime pay earlier than federal law:
 | Over 10 hours | Second 30-minute meal break |
 
 **Rules:**
-- Must be provided before end of 5th hour
+- First meal must begin before the end of the 5th hour; second before the end of the 10th hour
+- First meal can be waived by mutual consent only if the shift is 6 hours or less. The second can be waived only if the shift is 12 hours or less and the first was taken
 - Must be uninterrupted (no work at all)
 - Employee must be relieved of all duties
 - Cannot be "on call" during meal break
@@ -77,8 +84,8 @@ California requires overtime pay earlier than federal law:
 | Work Duration | Requirement |
 |---------------|-------------|
 | 3.5 - 6 hours | One 10-minute paid break |
-| 6 - 10 hours | Two 10-minute paid breaks |
-| 10+ hours | Three 10-minute paid breaks |
+| Over 6 - 10 hours | Two 10-minute paid breaks |
+| Over 10 - 14 hours | Three 10-minute paid breaks |
 
 **Rules:**
 - Must be in middle of each 4-hour period (when practical)
@@ -86,7 +93,7 @@ California requires overtime pay earlier than federal law:
 - If missed: 1 hour penalty pay
 
 **DSP Best Practice:**
-- Schedule 30-minute meal break at hour 5
+- Schedule the 30-minute meal to start well before the end of hour 5 (for example, by hour 4.5)
 - Drivers must stop working completely
 - Document break times
 - Train drivers on requirements
@@ -96,8 +103,8 @@ California requires overtime pay earlier than federal law:
 
 | Violation | Penalty |
 |-----------|---------|
-| Missed meal break | 1 hour of pay at regular rate |
-| Missed rest break | 1 hour of pay at regular rate |
+| Missed meal break | 1 hour of pay at the regular rate of compensation (includes nondiscretionary bonuses) |
+| Missed rest break | 1 hour of pay at the regular rate of compensation (includes nondiscretionary bonuses) |
 | Both in same day | 2 hours total (max per day) |
 | Pattern of violations | Class action lawsuit risk |
 
@@ -124,8 +131,8 @@ California requires incredibly detailed pay stubs. Missing information = penalti
 
 | Violation | Penalty |
 |-----------|---------|
-| First violation | $50 per employee per pay period |
-| Subsequent violations | $100 per employee per pay period |
+| First pay period with a violation | $50 per employee |
+| Later pay periods | $100 per employee per pay period |
 | Maximum | $4,000 per employee |
 | Plus | Actual damages and attorney's fees |
 
@@ -135,12 +142,13 @@ California requires incredibly detailed pay stubs. Missing information = penalti
 
 ### California Paid Sick Leave Requirements
 
-**Effective 2024:**
-- **Minimum:** 5 days (40 hours) per year
+**In effect since January 1, 2024** (see the [Labor Commissioner's FAQ](https://www.dir.ca.gov/dlse/Paid_Sick_Leave.htm)):
+- **Minimum:** 5 days or 40 hours per year. The greater amount applies: the state's FAQ says a worker on 10-hour days may use at least **50 hours**
 - **Accrual:** 1 hour for every 30 hours worked
-- **Alternative:** Front-load 40 hours at start of year
-- **Cap:** Can cap accrual at 80 hours
-- **Usage cap:** Can limit use to 40 hours per year
+- **Alternative:** Front-load the full 5 days or 40 hours, whichever is greater, at start of year
+- **Cap:** Can cap accrual at [80 hours or 10 days, whichever is greater](https://www.shrm.org/topics-tools/employment-law-compliance/california-sick-leave)
+- **Usage cap:** Can limit use to 5 days or 40 hours per year, whichever is greater (50 hours on 10-hour shifts)
+- **Local rules:** Some cities, including Los Angeles, San Francisco and Oakland, require more
 - **Carryover:** Required if using accrual method
 - **Payout at termination:** Not required (unless company policy says otherwise)
 
@@ -152,7 +160,7 @@ California requires incredibly detailed pay stubs. Missing information = penalti
 ### Permitted Uses
 - Employee's own illness/injury
 - Family member's illness/injury
-- Domestic violence, sexual assault, stalking
+- Needs of victims of domestic violence, sexual assault, stalking and other qualifying acts of violence
 - Preventive care appointments
 
 ---
@@ -167,11 +175,11 @@ California requires incredibly detailed pay stubs. Missing information = penalti
 | **Coverage trigger** | First day of employment |
 | **Waiting period** | 3 days (waived if hospitalized) |
 | **Temporary disability** | 2/3 of wages, up to state max |
-| **Medical treatment** | Employer chooses provider first 30 days |
+| **Medical treatment** | Employer generally directs care for the first 30 days, unless the employee predesignated a doctor; different rules apply with a medical provider network |
 
 ### Cost Considerations
 California has some of the highest workers' comp rates in the nation:
-- Delivery drivers: Approximately $8-15 per $100 of payroll
+- Delivery drivers: roughly $8-15 per $100 of payroll (estimate; get quotes). Brokers cite California class code [7198](https://audit1.com/class-codes/state/california.html), parcel delivery
 - Can vary based on claims history
 - Shop rates annually
 
@@ -188,24 +196,27 @@ Display these where employees can see them:
 | California Minimum Wage | DIR website |
 | Payday Notice | DIR website |
 | Safety and Health Protection | Cal/OSHA |
-| Discrimination/Harassment | DFEH |
+| Discrimination/Harassment | Civil Rights Department (CRD, formerly DFEH) |
 | Whistleblower Protections | DIR |
 | Workers' Compensation | Your insurer |
 | Emergency Information | Local requirements |
 | Paid Sick Leave | DIR website |
-| Transgender Rights | DFEH |
-| Family Leave | If 5+ employees |
+| Transgender Rights | CRD |
+| Family Care, Medical and Pregnancy Leave (5+ employees) | CRD |
 
 ### Required Written Notices to Employees
 
 **At Hire (within first day):**
 - Wage Theft Prevention Notice (rate, pay day, employer info)
 - Paid Sick Leave notice
-- Rights of Victims of Domestic Violence/Sexual Assault/Stalking
+- Rights of victims of qualifying acts of violence
+- [Workplace Know Your Rights notice](https://www.dir.ca.gov/NewLaborLaws) (SB 294)
+- Chance to name an emergency contact, and to say whether that person should be told if the employee is arrested or detained at work
 - EDD pamphlets (UI, DI, PFL)
 
 **Ongoing:**
-- Any changes to wage rate (before change takes effect)
+- Changes to wage-notice information (within 7 days of the change, unless shown on the next timely pay stub)
+- Workplace Know Your Rights notice again **by February 1 every year**. Keep proof for three years; penalties can reach [$500 per employee](https://www.littler.com/news-analysis/asap/california-workplace-know-your-rights-notice-requirement-effect)
 - Itemized pay stub each pay period
 
 ---
@@ -219,12 +230,12 @@ Display these where employees can see them:
 | Employee is fired | Immediately (same day) |
 | Employee quits (no notice) | Within 72 hours |
 | Employee quits (72+ hours notice) | On last day of work |
-| Seasonal employment ending | Within 24 hours |
+| Seasonal (peak) driver laid off or released | Immediately (same day); treated as a discharge |
 
 **Penalty for Late Final Pay:**
 - Waiting time penalties: 1 day of wages for each day late
 - Maximum: 30 days of wages
-- Plus penalties and attorney's fees
+- Plus possible attorney's fees
 
 **What Must Be Included:**
 - All unpaid wages
@@ -266,12 +277,14 @@ Employers must reimburse employees for all necessary business expenses.
 | Expense | Must Reimburse? |
 |---------|-----------------|
 | Personal cell phone used for work | Yes (reasonable portion) |
-| Personal vehicle for work | Yes (IRS rate or actual) |
+| Personal vehicle for work | Yes (IRS mileage rate is commonly used) |
 | Required tools/equipment | Yes |
 | Uniforms (if required) | Yes |
 | Parking/tolls for work | Yes |
 
-**DSP Note:** Since Amazon typically provides vehicles and equipment, most DSPs don't have significant §2802 exposure. However, if drivers use personal phones for Amazon apps, consider a cell phone stipend.
+**DSP Note:** If drivers must use their own phones for Amazon's apps, you must reimburse a reasonable share of the cost. A stipend is the usual method. This is a common class-action claim, so document the amount and how you set it.
+
+**Training repayment ("stay or pay"):** For contracts signed from January 1, 2026, AB 692 restricts clauses that make workers repay training or other costs if they leave. Do not use them without legal review.
 
 ---
 
@@ -284,6 +297,7 @@ Employers must reimburse employees for all necessary business expenses.
 | 5+ employees | Required |
 | Supervisory employees | 2 hours training, within 6 months of hire |
 | Non-supervisory employees | 1 hour training, within 6 months of hire |
+| Seasonal and temporary (under 6 months) | Within 30 days of hire or 100 hours worked, whichever is first |
 | Frequency | Every 2 years |
 
 **Training Must Include:**
@@ -310,7 +324,26 @@ California uses the "ABC Test" to determine if a worker is an employee or indepe
 | **B** | Work is outside usual course of business |
 | **C** | Engaged in independently established trade |
 
-**For DSP Drivers:** Drivers must be W-2 employees in California. The ABC test makes 1099 classification virtually impossible for DSP operations.
+**For DSP Drivers:** Drivers must be W-2 employees in California. Delivery is your usual course of business, so a driver cannot pass factor B.
+
+---
+
+## State Payroll Taxes
+
+| Tax | 2026 | 2027 |
+|-----|------|------|
+| **State Disability Insurance (SDI, employee-paid)** | 1.3%, no wage cap | [1.4%, no wage cap](https://edd.ca.gov/en/payroll_taxes/tax-rated-employers/) |
+| **Unemployment insurance (employer-paid)** | First $7,000 of wages per employee; rate on your EDD notice | Same wage base; rate on your EDD notice |
+| **Federal unemployment (FUTA)** | $147 per employee, because of a [credit reduction](https://www.irs.gov/pub/irs-pdf/i940.pdf) (normally $42) | Announced late 2027 |
+
+---
+
+## Cannabis, Drug Testing & Background Checks
+
+- Since January 1, 2024, [AB 2188](https://sjud.senate.ca.gov/sites/sjud.senate.ca.gov/files/ab_2188_quirk_sjud_analysis.pdf) bars employers from penalizing off-duty, off-site cannabis use, including a test that only finds nonpsychoactive metabolites. SB 700 bars asking applicants about past use
+- You can still ban use and impairment at work
+- Exceptions exist where federal or state law requires testing. DOT testing covers drivers of [vehicles that require a CDL](https://www.fmcsa.dot.gov/regulations/drug-alcohol-testing/section-ss-382103-applicability), not standard delivery vans
+- Employers with 5+ employees generally may not ask about criminal history before a conditional offer (Fair Chance Act). Some local rules are stricter
 
 ---
 
@@ -324,17 +357,19 @@ Beyond federal OSHA, Cal/OSHA has additional requirements:
 |-------------|---------|
 | **Injury & Illness Prevention Program (IIPP)** | Written program required |
 | **Heat Illness Prevention** | Required for outdoor workers |
-| **COVID-19 Prevention** | Follow current regulations |
+| **Workplace Violence Prevention Plan** | Written plan, training and incident log since July 1, 2024, with [limited exceptions](https://dir.ca.gov/dosh/Workplace-Violence/Laws-in-General-Industry.html) |
+| **COVID-19** | The specific Cal/OSHA rules have [largely expired](https://dir.ca.gov/DIRNews/2025/2025-14.html); treat it as a hazard under your IIPP where relevant |
 | **Ergonomics** | Repetitive motion injury prevention |
 
 ### Heat Illness Prevention (Critical for Drivers!)
 
-**Requirements when temperature exceeds 80°F:**
-- Access to potable water (1 quart per hour minimum)
-- Access to shade
-- High-heat procedures (>95°F)
-- Training on heat illness symptoms
-- Acclimatization procedures for new workers
+Cal/OSHA's [outdoor heat rule](https://www.dir.ca.gov/dosh/heatIllnessInfo.html) has steps that apply at different points:
+
+- **Whenever people work outdoors:** a written plan, training before heat exposure, free drinking water (enough for 1 quart per hour per person), cool-down rest on request, emergency procedures, and close watch of new workers while they acclimatize
+- **Above 80°F:** shade available
+- **95°F and above:** extra high-heat procedures for certain industries. Whether they cover your work depends on what is delivered and how; ask Cal/OSHA Consultation or counsel, and adopt them anyway as good practice
+
+Vans get hotter than the outside air. A separate indoor heat rule (section [3396](https://www.dir.ca.gov/Title8/3396.html)) can apply to stations and other indoor areas.
 
 ---
 
@@ -356,7 +391,10 @@ Beyond federal OSHA, Cal/OSHA has additional requirements:
 - [ ] Issue compliant pay stubs every pay period
 - [ ] Track sick leave accrual and usage
 - [ ] Maintain IIPP (Injury & Illness Prevention Program)
+- [ ] Maintain workplace violence prevention plan and annual training
+- [ ] Give the Know Your Rights notice by February 1 each year
 - [ ] Complete harassment training every 2 years
+- [ ] File the state pay data report if you have 100+ employees ([due May 12, 2027](https://www.littler.com/news-analysis/asap/california-releases-preliminary-guidance-2027-pay-data-reporting))
 - [ ] Post all required notices
 - [ ] Respond to EDD notices promptly
 
@@ -390,7 +428,7 @@ Beyond federal OSHA, Cal/OSHA has additional requirements:
 
 ### Mistake 5: Deducting for Accidents
 **Problem:** Deducting from wages for vehicle damage
-**Solution:** You cannot deduct; address through coaching/termination
+**Solution:** Generally you cannot deduct for ordinary accidents; address through coaching or discipline
 
 ---
 
@@ -399,17 +437,16 @@ Beyond federal OSHA, Cal/OSHA has additional requirements:
 ### State Agencies
 - **DIR (Dept. of Industrial Relations):** dir.ca.gov
 - **EDD (Employment Development Dept.):** edd.ca.gov
-- **DFEH (Dept. of Fair Employment & Housing):** dfeh.ca.gov
+- **CRD (Civil Rights Department, formerly DFEH):** calcivilrights.ca.gov
 - **Cal/OSHA:** dir.ca.gov/dosh
 
 ### Required Forms & Notices
 - **Wage Theft Prevention Notice:** dir.ca.gov
-- **Required Postings:** dir.ca.gov/wpnodb.html
+- **Required Postings:** dir.ca.gov/wpnodb.html (workplace postings)
 - **EDD Forms:** edd.ca.gov/employers
 
 ### Penalties Information
 - **Labor Commissioner's Office:** dir.ca.gov/dlse
-- **Penalty calculator:** Available through DIR
 
 ---
 

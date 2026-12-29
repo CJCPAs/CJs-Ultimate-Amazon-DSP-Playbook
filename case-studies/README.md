@@ -2,11 +2,13 @@
 
 ## Overview
 
-Real-world examples from DSP owners sharing their challenges, solutions, and results. Learn from others' successes and mistakes.
+These are scenarios about Amazon Delivery Service Partners (DSPs), written to show common challenges and responses.
 
-## Featured Case Studies
+> **Unverified and illustrative.** This repository contains no source, consent record, or financial documents for these stories. Read them as teaching scenarios, not as proof of what a DSP earns or how fast it improves. Several results below are well above Amazon's own published ranges ($75K-$300K of profit on $1M-$4.5M of revenue at 20-40 vans, about 7%; [brochure](https://m.media-amazon.com/images/G/01/DSP2022/assets/desktop/DSP_US_Brochure.pdf)). Do not use them in a loan application or business plan.
 
-### Startup Success Stories
+## Illustrative Case Studies
+
+### Startup Scenarios
 
 #### Case Study 1: From Zero to Fantastic Plus in 6 Months
 **DSP Profile:**
@@ -22,7 +24,7 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 **Strategy:**
 - Leased vehicles to minimize upfront cost
 - Focused exclusively on scorecard metrics from day one
-- Hired experienced drivers from competing DSPs
+- Hired experienced drivers in an open market (check your agreement for any hiring restrictions between DSPs)
 - Invested heavily in training and driver support
 
 **Results:**
@@ -32,9 +34,9 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 - Expanded to second territory in Year 2
 
 **Key Lessons:**
-- "Scorecard obsession pays off immediately"
-- "Hire quality over quantity"
-- "Invest in your people and they'll deliver"
+- Consistent attention to the scorecard pays off
+- Hire for quality over quantity
+- Invest in your people
 
 ---
 
@@ -52,8 +54,8 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 **Strategy:**
 - Leveraged military leadership experience
 - Created disciplined, process-driven operation
-- Recruited veteran drivers aggressively
-- Used SBA veteran loan program
+- Recruited through veteran organizations
+- Used an SBA loan (ask lenders about current fee relief for veterans)
 
 **Results:**
 - Profitable by Month 4
@@ -62,9 +64,9 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 - Strong safety culture (zero at-fault accidents Year 1)
 
 **Key Lessons:**
-- "Military discipline translates well to DSP operations"
-- "Systems and processes prevent chaos"
-- "Veteran hiring pools are underutilized"
+- Military discipline can translate well to DSP operations
+- Systems and processes prevent chaos
+- Veteran hiring pools are underused
 
 ---
 
@@ -80,6 +82,7 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 - Scaling without losing quality
 - Managing multiple locations
 - Financing rapid growth
+- Amazon must approve any added territory; limits on multiple DSPs are not public
 - Hiring and training operations managers
 
 **Strategy:**
@@ -95,10 +98,10 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 - Built management team allowing owner to step back
 
 **Key Lessons:**
-- "Don't scale until you're consistently excellent"
-- "Systems are everything when multi-site"
-- "Promote your best people or lose them"
-- "Each new territory is 80% harder than it looks"
+- Don't scale until you're consistently excellent
+- Systems matter most when you run several sites
+- Promote your best people or lose them
+- Each new territory is harder than it looks
 
 ---
 
@@ -119,8 +122,8 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 
 **Strategy:**
 - Immediate safety stand-down (2 days)
-- Terminated bottom 20% of drivers
-- Doubled starting pay ($17 → $20/hour)
+- Replaced drivers who did not improve after documented coaching
+- Raised starting pay ($17 → $20/hour, about 18%). The scenario is undated: $17 would now be below Washington's minimum wage ([$17.13 in 2026, $17.73 in 2027](https://www.lni.wa.gov/news-events/article/26-17))
 - Hired experienced operations manager
 - Daily scorecard reviews with all drivers
 
@@ -132,10 +135,10 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 - Profitable within 8 months
 
 **Key Lessons:**
-- "Sometimes you need to clean house"
-- "Pay matters - a lot"
-- "Quick wins build momentum"
-- "Turnarounds are possible with discipline"
+- Some roles need new people
+- Pay matters
+- Quick wins build momentum
+- Turnarounds take discipline
 
 ---
 
@@ -167,10 +170,10 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 - Safety bonus paid to 80% of drivers monthly
 
 **Key Lessons:**
-- "Safety culture starts at the top"
-- "Incentives work better than punishment (mostly)"
-- "Training investment pays for itself"
-- "Quick action on violations prevents escalation"
+- Safety culture starts at the top
+- Incentives often work better than punishment. Do not tie bonuses to unreported injuries, which can discourage reporting
+- Training can pay for itself
+- Quick action on violations prevents escalation
 
 ---
 
@@ -183,7 +186,7 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 - Known for peak season excellence
 
 **Challenge:**
-- Volume doubles during peak
+- Volume rises sharply during peak
 - Hiring seasonal workers
 - Training compressed timeline
 - Maintaining scorecard performance
@@ -202,14 +205,14 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 - Peak profit funded entire next year's growth
 
 **Key Lessons:**
-- "Start peak prep 3 months early"
-- "Pay premium during peak to retain staff"
-- "Keep seasonals on simple routes"
-- "Peak can make or break your year"
+- Start peak prep 3 months early
+- Pay a premium during peak to retain staff, after checking that the peak rate covers it
+- Keep seasonals on simple routes
+- Peak can make or break your year
 
 ---
 
-## Common Themes Across Success Stories
+## Common Themes Across the Scenarios
 
 ### 1. Scorecard Focus
 - Top performers obsess over scorecard metrics daily
@@ -251,12 +254,12 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 ### Common Failure Patterns
 
 **Undercapitalization**
-- Started with minimum $30K
+- Started with only the $30K liquid-asset minimum
 - Ran out of cash in Month 3
 - Couldn't cover payroll
 - Lost contract
 
-**Lesson:** Need $75K+ minimum, ideally $100K+
+**Lesson:** The liquid-asset test is not a budget. This playbook estimates $75K-$150K for a 5-10 van start ([Chapter 2](../docs/02-financing.md))
 
 **Ignoring Scorecard**
 - Focused on volume over quality
@@ -264,7 +267,7 @@ Real-world examples from DSP owners sharing their challenges, solutions, and res
 - Lost 40% of routes
 - Couldn't recover financially
 
-**Lesson:** Scorecard is everything
+**Lesson:** Volume without quality does not last
 
 **Poor Driver Management**
 - Lowest market pay
@@ -295,7 +298,7 @@ Want to share your DSP journey?
 - Mistakes made (we learn from these too!)
 
 **Submission Guidelines:**
-1. Use case study template (coming soon)
+1. Use the case study format in the [Contributing Guidelines](../CONTRIBUTING.md#case-studies)
 2. Be specific with numbers (anonymized if needed)
 3. Include timeframes
 4. Share both successes AND failures
@@ -303,7 +306,7 @@ Want to share your DSP journey?
 
 **How to Submit:**
 - Open a GitHub issue with "Case Study" label
-- Email your story (if you prefer privacy)
+- For privacy, remove identifying details first; issues and pull requests are public
 - Submit via pull request
 
 **Privacy:**

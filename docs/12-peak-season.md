@@ -2,7 +2,9 @@
 
 ## Overview
 
-Peak season (November-December) can make or break your year. Volume doubles or triples, requiring flawless execution. This chapter covers preparation, staffing, operations, and maximizing profitability during the most critical 8 weeks.
+Peak season (November-December) can strengthen or sink your year. Volume rises sharply and requires careful execution. This chapter covers preparation, staffing, operations, and the financial side of peak.
+
+> **Peak is not automatically profitable.** How much volume rises, how long it lasts, and what Amazon pays for it depend on your station and your current terms. Percentages, multipliers, and dollar amounts here are the author's illustrations. Get the route forecast and peak rates in writing before you hire or lease.
 
 ## Table of Contents
 
@@ -24,18 +26,16 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 - Total: 5-8 weeks
 
 **Volume Characteristics:**
-- 150-300% increase over normal
-- Your 20 routes become 40-60 routes
+- Large increase over normal; ask Amazon for your station's forecast
+- Added routes and larger routes can both occur
 - Package counts surge
 - Delivery windows tighter
 - Customer expectations highest
 
 **Why It Matters:**
-- 30-40% of annual revenue
-- 40-50% of annual profit
-- Opportunity to prove excellence
-- Foundation for next year's growth
-- Make or break financially
+- Extra volume spreads your fixed costs, if the rate covers the extra labor
+- Opportunity to prove reliability
+- Mistakes are expensive: overtime, accidents, and idle vans can turn peak into a loss
 
 ### Peak Season Challenges
 
@@ -47,7 +47,7 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 - Vehicle capacity constraints
 
 **Staffing:**
-- Need 50-100% more staff
+- Need more staff roughly in proportion to added route-days
 - Hiring in competitive market
 - Compressed training timeline
 - Retention during stress
@@ -63,7 +63,7 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 **Amazon Expectations:**
 - Maintain or improve scorecard
 - Handle all volume assigned
-- No excuses for weather
+- Early, documented communication about weather. The decision to stop for unsafe conditions is yours to support
 - Professional execution
 - Partnership mindset
 
@@ -81,7 +81,7 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 - [ ] Set peak season goals
 
 **Financial:**
-- [ ] Build cash reserves ($20K-$50K)
+- [ ] Build cash reserves (the example below needs about $112K for 10 added routes)
 - [ ] Secure line of credit if needed
 - [ ] Budget for additional costs
 - [ ] Plan for delayed cash flow
@@ -102,7 +102,7 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 - [ ] Increase job ad spending (50-100%)
 - [ ] Partner with temp agencies
 - [ ] Activate employee referral program
-- [ ] Target college students, second-job seekers
+- [ ] Reach students, second-job seekers, and others with open advertising (no age-based targeting)
 - [ ] Consider previous seasonal workers
 
 **Compensation:**
@@ -139,7 +139,7 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 - Week 2: Ride-alongs with mentors
 - Week 3: Assisted routes
 - Week 4: Independent routes (light)
-- Ready for peak: November 1
+- Ready for peak: mid-November (start earlier if background checks run slow)
 
 **Vehicles:**
 - [ ] Take delivery of additional vehicles
@@ -208,45 +208,43 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 
 ### Determining Staffing Needs
 
-**Volume Analysis:**
+**Volume Analysis (illustrative):**
 - Current daily routes: 20
-- Peak multiplier: 2.5X
-- Peak daily routes: 50
-- Current drivers: 20
-- Additional needed: 30
-- **Total peak drivers: 50**
+- Peak daily routes: 30 (1.5×)
+- Shifts: routes × 7 days ÷ 4 shifts per driver
+- Normal drivers needed: 20 × 7 ÷ 4 = 35
+- Peak drivers needed: 30 × 7 ÷ 4 = 52.5, so 53
+- Additional needed: 18
+- **Hire about 20-22** with the 10-20% allowance below
 
 **Overhiring:**
 - Hire 10-20% extra to cover turnover
-- Peak needs 30? Hire 33-36
+- Peak needs 18? Hire 20-22
 - Some won't make it through peak
-- Better to have extra than short
-- Can reduce hours if overstaffed
+- Do not overdo it: idle seasonal staff cost money and lose trust. State law may require pay for canceled or shortened shifts
 
-**Helpers/Jumpers:**
-- Alternative to full drivers
-- Ride along with experienced driver
-- Increase productivity 30-50%
-- Lower skill requirement
-- Faster onboarding
+**Helpers/Jumpers (only if Amazon and your insurer allow them):**
+- Ride along with a driver to speed up dense routes
+- Must be employees on your payroll, trained, insured, and in a proper seat with a seatbelt
+- Test the productivity gain before you budget for it
+- Easier to train than drivers
 - Use for: Dense residential areas
 
 ### Seasonal Worker Profile
 
-**Ideal Candidates:**
-- College students (on break)
-- Teachers (winter break)
-- Retail workers (second job)
+**Where to Look (open to all qualified applicants):**
+- Colleges and universities
+- Schools
+- Retail workers seeking a second job
 - Previous seasonal workers
-- Semi-retired individuals
-- Anyone seeking extra income
+- Community and veteran groups
 
 **Different from Regular Hires:**
 - Temporary duration (clear expectation)
-- May not need full benefits
-- Higher risk tolerance on experience
-- More volume, less perfection
-- Shorter training timeline
+- Benefits: ACA, state sick leave, and overtime rules still apply to seasonal staff. Count their hours toward the 50-employee test and ask your broker about the seasonal exceptions
+- Same safety, licensing, and background standards as regular drivers
+- Smaller, simpler routes until quality is proven
+- Shorter training timeline, never shorter safety training
 
 **Retention Tactics:**
 - Clear end date (reduces "quit early")
@@ -259,7 +257,7 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 ### Training Seasonal Drivers
 
 **Condensed Timeline:**
-- Full training: 2-3 weeks (vs. normal 4-6 weeks)
+- Full training: 2-3 weeks before independent full routes
 - Focus on essentials
 - Pair with experienced mentors
 - Simple routes initially
@@ -287,9 +285,11 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 
 ### Peak Compensation
 
+**Put these payments in the overtime calculation.** Hourly premiums, completion bonuses promised in advance, and attendance or safety incentives all raise the regular rate ([DOL Fact Sheet 56C](https://www.dol.gov/agencies/whd/fact-sheets/56c-bonuses)). A completion bonus has to be spread back over the weeks it covers. Set your payroll system up before peak.
+
 **Premium Pay:**
 - Base pay + $1-$3/hour premium
-- Example: $20/hour base → $22/hour peak
+- Example: $24/hour base → $26/hour peak
 - Communicated as "earning potential"
 - Makes hiring competitive
 
@@ -300,8 +300,8 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 - Example: $500 bonus = $62.50/week over 8 weeks
 
 **Daily/Weekly Incentives:**
-- Perfect attendance: $25-$50/week
-- Zero violations: $25-$50/week
+- Attendance: $25-$50/week (never penalize protected leave)
+- Zero preventable safety events: $25-$50/week
 - Top performer: $50-$100/week
 - Team goals: $20-$50/day
 
@@ -311,50 +311,50 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 - Factor into budget
 - Communicate expectations upfront
 
-**Total Earnings Example:**
-- Base: $20/hour + $2 peak premium = $22/hour
-- Regular: 40 hours × $22 = $880
-- Overtime: 10 hours × $33 = $330
-- Bonuses: $100/week
-- **Weekly Total: $1,310**
-- **8 weeks: $10,480 + $500 completion = $10,980**
+**Total Earnings Example (50-hour week):**
+- Base: $24/hour + $2 peak premium = $26/hour
+- Straight pay: 50 hours × $26 = $1,300
+- Weekly bonus: $100
+- Regular rate: $1,400 ÷ 50 = $28.00
+- Overtime premium: 10 hours × $14.00 = $140
+- **Weekly Total: $1,540**
+- 8 weeks: $12,320, plus a $500 completion bonus
+- The $500 bonus adds more overtime: $500 ÷ 400 hours = $1.25; half of that × 80 overtime hours = $50
+- **8-week Total: $12,870**
 
 ## Fleet Management
 
 ### Vehicle Needs
 
-**Calculating Requirements:**
+**Calculating Requirements (illustrative):**
 - Normal fleet: 20 vehicles
-- Peak routes: 50 routes
-- Need: 50 vehicles
-- Additional: 30 vehicles
-- Spare ratio (10%): 3 vehicles
-- **Total: 53 vehicles needed**
+- Peak routes: 30 routes
+- Additional for routes: 10 vehicles
+- Spares: 1 more here (a 10% spare ratio would be 3)
+- **Total: 31 vehicles in this example**
 
 ### Acquiring Additional Vehicles
 
 **Options:**
 
 **1. Short-Term Lease (Best for Most)**
-- 2-3 month lease
-- Turnkey vehicles (branded, equipped)
-- Maintenance included
-- Higher monthly cost but no commitment
+- 2-3 month lease, if you can find one
+- Ask whether vans come branded and equipped, and whether Amazon will accept them
+- Check who pays for maintenance and damage
+- Higher monthly cost but shorter commitment
 - Return after peak
 
 **Providers:**
 - Enterprise Fleet
 - Penske
 - Ryder
-- Amazon partners
+- Vendors listed by Amazon
 
-**Cost:** $1,200-$1,800/vehicle/month
+**Cost:** $1,200-$1,800/vehicle/month (estimate; get quotes)
 
-**2. Amazon Rental Program**
-- Week-to-week rental
-- Amazon-branded vehicles ready
-- Deducted from settlements
-- Very convenient if available
+**2. Vans Arranged Through Amazon (if offered)**
+- Ask your business coach what is available for peak and on what terms
+- Confirm how charges are collected
 - Limited availability
 
 **3. Traditional Rental (Last Resort)**
@@ -370,9 +370,9 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 - Not recommended for pure peak needs
 
 **Recommendation:**
-- Primary: Short-term lease with fleet provider
-- Backup: Amazon rental program
-- Reserve vehicles: 90 days before peak
+- Get quotes for short-term leases and any Amazon option side by side
+- Reserve vehicles about 90 days before peak
+- Confirm insurance is active on each van before it moves
 
 ### Fleet Preparation
 
@@ -427,7 +427,7 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 
 **Evening (6:00-9:00 PM):**
 - [ ] Monitor RTS times
-- [ ] Review scorecard
+- [ ] Review the day's safety and quality events
 - [ ] Debrief with team
 - [ ] Recognize top performers
 - [ ] Prepare for tomorrow
@@ -462,7 +462,7 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 - No question is stupid
 
 **4. Daily Reviews**
-- Scorecard checks AM and PM
+- Event and route-progress checks AM and PM; full scorecard review weekly
 - Immediate issue addressing
 - Driver accountability
 - Coaching on the spot
@@ -470,15 +470,17 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 ### Managing Stress & Fatigue
 
 **Long Hours:**
-- 10-12 hour days common
-- 6-7 days/week possible
+- 10-12 hour days are common in peak
+- Give every driver at least one full day off in seven. Some states require it, and program hour limits may apply
+- Long hours raise crash and injury risk
 - Fatigue safety risk
 - Burnout risk
 
 **Mitigation:**
 
 **For Drivers:**
-- Enforce break requirements
+- Enforce break requirements (state meal and rest rules still apply in peak)
+- Set a maximum shift and a weekly hour cap
 - Monitor for exhaustion
 - Rotate difficult routes
 - Offer mental health resources
@@ -519,122 +521,85 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 - Weather training
 - Slow down expectations
 - Safety over speed
-- Cancel routes if too dangerous
+- Stop or recall routes if conditions are dangerous. No package is worth a life
 - Communicate with Amazon
 
 ## Financial Planning
 
+All figures extend the 20-van [Chapter 2 model](./02-financing.md#break-even-analysis) to **30 routes a day for a 30-day peak month (900 route-days)**. They are illustrations. Replace every input.
+
 ### Revenue Projections
 
-**Volume Increase:**
-- Normal monthly revenue: $150,000
-- Peak multiplier: 2.5X
-- Peak monthly revenue: $375,000
-- 2-month peak: $750,000
+| Revenue per route | Peak month revenue |
+|---|---|
+| $450 (no peak increase) | $405,000 |
+| $500 (assumed peak increase) | $450,000 |
 
-**Performance Bonuses:**
-- Quarterly bonus available
-- Peak performance heavily weighted
-- Potential: $15K-$25K
-
-**Total Peak Revenue:**
-- 2 months: $750,000
-- Bonus: $20,000
-- **Peak Total: $770,000**
+No bonus from Amazon is included. This playbook found no source for a quarterly bonus.
 
 ### Expense Projections
 
-**Labor:**
-- Normal monthly: $55,000
-- Peak multiplier: 2.5X
-- Peak monthly: $137,500
-- Overtime premium: +$25,000
-- Seasonal bonuses: +$10,000
-- **Peak Labor: $172,500/month**
-
-**Vehicles:**
-- Normal: $30,000
-- Additional vehicles: $40,000
-- **Peak Vehicles: $70,000/month**
-
-**Fuel:**
-- Normal: $15,000
-- Peak multiplier: 2.5X
-- **Peak Fuel: $37,500/month**
-
-**Insurance:**
-- Additional coverage for seasonal drivers: $5,000
-- **Peak Insurance: $5,000**
-
-**Other Operating:**
-- Supplies, uniforms, etc.: +$3,000
-- **Peak Other: $3,000**
-
-**Total Peak Expenses:**
-- Labor: $172,500
-- Vehicles: $70,000
-- Fuel: $37,500
-- Insurance: $5,000
-- Other: $3,000
-- **Total: $288,000/month**
+| Peak month cost | Amount | How calculated |
+|---|---|---|
+| Driver wages and payroll tax | $257,400 | 9,000 hours × $26 × 1.10 |
+| Overtime premium | $12,870 | 10% of hours × $13 × 1.10 |
+| Completion bonuses | $5,500 | 20 seasonal × $500 × 1.10, half per month |
+| Dispatch (4 people) | $16,500 | $4,125 each |
+| Vans | $41,500 | 20 × $1,250 + 11 × $1,500 |
+| Fuel | $47,250 | 900 × $52.50 |
+| Maintenance and supplies | $13,500 | 900 × $15 |
+| Insurance | $19,375 | $12,500 + 11 × $625 |
+| Office and other | $4,000 | |
+| Recruiting and training | $15,000 | 20 seasonal × $1,500, half per month |
+| **Total** | **$432,895** | |
 
 ### Profitability Analysis
 
-**Peak Month:**
-- Revenue: $375,000
-- Expenses: $288,000
-- **Profit: $87,000**
-- Profit Margin: 23%
+| | At $450 per route | At $500 per route |
+|---|---|---|
+| Revenue | $405,000 | $450,000 |
+| Expenses | $432,895 | $432,895 |
+| **Profit before owner pay and tax** | **-$27,895** | **$17,105 (3.8%)** |
 
-**2-Month Peak:**
-- Revenue: $750,000
-- Expenses: $576,000
-- **Profit: $174,000**
-
-**Peak as % of Annual:**
-- Annual revenue: $2.0M
-- Peak revenue: $750K (37.5%)
-- Annual profit (10% margin): $200K
-- Peak profit: $174K (87% of annual profit!)
+**Break-even is about $481 per route.** A normal 20-route month in the same model earns $17,225. So with these inputs, peak at the normal rate loses money, and peak at $500 only matches a normal month.
 
 **Key Insight:**
-- **Peak season is 37% of revenue but 87% of profit**
-- Peak success determines annual success
-- Must execute flawlessly
+- Peak profit depends on the rate, not just the volume
+- Before accepting routes, work out your own break-even rate with premiums, overtime, vans, and training included
+- If the peak rate does not cover it, use fewer premiums, limit overtime, or take fewer routes if your agreement allows
 
 ### Cash Flow Management
 
-**Upfront Costs (November 1):**
-- Additional vehicle deposits: $15,000
-- First month additional payroll: $117,500
-- Insurance down payment: $5,000
+**Cash needed before the extra revenue arrives (same example):**
+- First month on 11 extra vans: $16,500
+- Insurance on those vans: $6,875
+- Recruiting and training 20 seasonal drivers: $30,000
+- Two weeks of added payroll: $56,075
 - Supplies and equipment: $3,000
-- **Total Upfront: $140,500**
+- **Total: about $112,450**
 
-**Weekly Cash Flow (During Peak):**
-- Weekly revenue: $93,750
-- Weekly expenses: $72,000
-- **Weekly Cash Flow: +$21,750**
+**Weekly Cash Flow During Peak (at $500 per route):**
+- Weekly revenue: $105,000
+- Weekly expenses: about $101,000
+- **Weekly Cash Flow: about +$4,000**
 
 **Critical:**
-- Need $140K+ in reserves to start peak
-- Cash flow positive after Week 1
-- But large outlays before revenue
-- Line of credit helpful as safety net
+- At that pace, eight weeks adds about $32,000 after all costs, including those paid up front. Do not count on peak to refill an empty account
+- Arrange a credit line before peak
 
 ### Post-Peak Wind-Down
 
 **After Christmas:**
 - Volume drops quickly
-- Return rental vehicles (immediately)
-- Reduce seasonal staff (thank and pay bonuses)
+- Return rental vehicles on time and photograph their condition
+- End seasonal jobs as agreed, pay final wages on your state's deadline, and pay completion bonuses
 - Return to normal operations
-- Collect final peak bonuses from Amazon
+- Reconcile peak settlements and dispute errors promptly
 
 **January-February:**
-- Slowest months typically
-- Volume may be 70-80% of normal
-- Use peak profits to weather slow period
+- Often the slowest months
+- Volume may be 70-80% of normal (estimate)
+- Use saved cash to weather the slow period
 - Time for maintenance, training, optimization
 
 **Financial Reconciliation:**
@@ -651,7 +616,7 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 
 ✅ **Overhire:** Hire 10-20% extra to cover turnover
 
-✅ **Cash Reserves:** Need $100K-$150K reserves before peak
+✅ **Cash Reserves:** The 10-added-route example needs about $112K of cash or credit before peak
 
 ✅ **Training:** Start in October to be ready for Thanksgiving
 
@@ -659,7 +624,7 @@ Peak season (November-December) can make or break your year. Volume doubles or t
 
 ✅ **Completion Bonus:** Keeps seasonal workers through the end
 
-✅ **Peak Profit:** 87% of annual profit happens in 8 weeks
+✅ **Peak Profit Is Not Guaranteed:** Know your break-even rate per route before you accept volume
 
 ✅ **Support Systems:** Over-communicate, over-support during peak
 

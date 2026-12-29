@@ -2,7 +2,7 @@
 
 ## Overview
 
-Your relationship with Amazon determines route allocation, expansion opportunities, support quality, and ultimately, your business success. This chapter covers building and maintaining a strong partnership with Amazon station leadership and operations teams.
+Your relationship with Amazon affects route allocation, expansion opportunities, support quality, and your business results. This chapter covers working well with Amazon station leadership and operations teams. Job titles, processes, and expansion rules vary by station and change over time. What follows is general guidance, not Amazon policy. **Your DSP agreement controls.**
 
 ## Table of Contents
 
@@ -21,7 +21,7 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 - Independent business owner
 - Contracted service provider
 - Performance-based partner
-- At-will relationship (either side can terminate)
+- Bound by a written agreement. Read its term, renewal, and termination clauses; do not assume either side's rights are equal
 
 **Amazon Is:**
 - Your primary (often only) customer
@@ -31,16 +31,21 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 - Holds significant leverage
 
 **Key Insight:**
-- This is a partnership, not employment
-- But Amazon has more leverage
-- Performance is everything
+- Amazon calls this a partnership, but it is a commercial contract
+- Amazon has far more leverage
+- Performance matters
 - Professionalism matters
-- Relationships open doors
+- Good relationships help, but they do not replace written terms
+
+**Stay an Independent Employer:**
+- You hire, pay, schedule, and discipline your own team, and you answer for wage and safety compliance
+- Whether Amazon is also a joint employer of DSP drivers is being litigated. A December 2026 NLRB regional complaint alleges it is; that is an allegation, not a ruling ([FreightWaves](https://www.freightwaves.com/news/nlrb-complaint-again-says-amazon-is-joint-employer-with-its-dsps)). See [Chapter 7](./07-hr-compliance.md)
+- If Amazon staff give your drivers direct orders, or an instruction conflicts with wage, break, or safety law, write it down and call counsel
 
 ### What Amazon Wants
 
 **Priorities:**
-1. **Scorecard Excellence:** Consistent Fantastic Plus performance
+1. **Scorecard Excellence:** Consistently strong performance
 2. **Reliability:** Handle assigned volume without issues
 3. **Professionalism:** Well-run operation, professional team
 4. **Scalability:** Ability to grow when needed
@@ -73,6 +78,8 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 - Build goodwill for tough times
 
 ## Key Amazon Contacts
+
+*Titles and duties below are typical examples. Ask who fills each role at your station, including your assigned business coach or account contact.*
 
 ### Station Manager
 
@@ -205,7 +212,7 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 - Build rapport
 
 **Bi-Weekly Formal:**
-- Scheduled meeting with Station Manager
+- Scheduled meeting with your main Amazon contact
 - Review performance
 - Discuss any issues
 - Plan ahead
@@ -248,7 +255,7 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 - Non-urgent matters
 - Summary of discussions
 
-**Chime/Amazon Chat (If Available):**
+**Amazon's Current Chat Tool:**
 - Quick coordination
 - Group communication
 - Real-time updates
@@ -273,13 +280,14 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 - Make demands
 - Burn bridges
 - Communicate when emotional (cool off first)
+- Rely on a verbal promise. Confirm it by email the same day
 
 ## Building Partnership
 
 ### Demonstrating Excellence
 
 **Scorecard Performance:**
-- Maintain Fantastic Plus consistently
+- Maintain strong performance consistently
 - Quick recovery if drop
 - Transparent about challenges
 - Proactive problem-solving
@@ -293,7 +301,7 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 
 **Reliability:**
 - Meet all commitments
-- Handle assigned volume
+- Handle the volume you accepted, and say early if you cannot do it safely
 - No surprises
 - Backup plans in place
 - Peak season execution
@@ -308,16 +316,18 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 ### Being a Team Player
 
 **Help Others:**
-- Support new DSPs with advice
-- Share best practices
-- Fill in if another DSP has emergency
+- Support new DSPs with general advice
+- Share safety and operating practices
+- Fill in if another DSP has an emergency, through Amazon and with insurance confirmed
 - Positive station culture
+
+**Antitrust caution:** other DSPs compete with you for drivers. Do **not** discuss or agree on wages, bonuses, or hiring each other's people. New Jersey's suit against Amazon challenges alleged no-poach limits in the DSP program ([case page](https://www.naag.org/multistate-case/new-jersey-v-amazon-com-inc-et-al/)).
 
 **Flexibility:**
 - Accommodate route changes when possible
 - Help during peak or special needs
-- Take challenging routes
-- Last-minute adjustments
+- Take challenging routes when you can staff them safely
+- Last-minute adjustments, if they pay enough to cover the cost
 
 **Station Culture:**
 - Friendly with all DSPs and Amazon staff
@@ -376,12 +386,12 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 - Show urgency
 
 **2. Take Ownership**
-- Accept responsibility
-- No excuses
+- Accept responsibility for what you control
+- State facts and causes plainly
 - Focus on solutions
 
 **3. Communicate Proactively**
-- Notify Amazon before they notice
+- Notify Amazon before they notice (for accidents, injuries, or legal claims, talk to your insurer and counsel first, then give any notice the agreement requires on time)
 - Explain situation
 - Share action plan
 
@@ -396,7 +406,7 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 - Show results
 
 **Example:**
-"Hi [Station Manager], wanted to give you a heads up that our safety score dipped this week due to two seatbelt violations. I've already met with both drivers, provided retraining, and implemented daily safety briefings. I'll update you Friday on this week's results."
+"Hi [Station Manager], a heads up that our safety results dipped this week because of two seatbelt events. I've met with both drivers, provided retraining, and started daily safety briefings. I'll update you Friday."
 
 ### Managing Difficult Conversations
 
@@ -405,7 +415,7 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 2. Express your view respectfully
 3. Use data to support your position
 4. Seek compromise or middle ground
-5. Accept decisions gracefully even if disagree
+5. Accept business decisions gracefully, but keep written objections to anything that affects pay, safety, or your contract rights
 
 **When You're Wrong:**
 1. Admit it quickly
@@ -419,7 +429,7 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 2. Raise respectfully
 3. Provide evidence
 4. Suggest solutions
-5. Accept if they don't agree
+5. If money or contract rights are at stake, use the written dispute process before its deadline
 
 ### Escalation Process
 
@@ -436,21 +446,23 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 3. Contact Area Manager or Regional Lead
 4. Present factually, professionally
 5. Propose solutions
-6. Follow escalation path (don't skip levels)
+6. Follow the escalation path, except for urgent safety or legal issues
 
 **What Not to Do:**
-- Go over head immediately
-- Threaten or ultimatum
-- Emotional escalation
-- Social media complaints
-- Lawyer involvement prematurely
+- Skip the station without reason
+- Make threats or ultimatums
+- Escalate while emotional
+- Post on social media about a dispute
+- Miss a contract deadline while waiting for an informal answer
+
+**Call Your Attorney Early** if you receive a breach or termination notice, a large deduction, an indemnity demand, a lawsuit or agency letter, a request to sign an amendment or release, or a claim involving your drivers. Quiet legal advice is not an escalation, and Amazon does not need to know you asked.
 
 ## Expansion & Growth
 
 ### Earning Growth Opportunities
 
-**Prerequisites:**
-- Consistent Fantastic Plus (6+ months)
+**Usually Helpful (Amazon does not publish the criteria):**
+- Sustained strong scorecard results
 - Strong financial position
 - Operational excellence
 - Management capacity
@@ -466,12 +478,13 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 ### Types of Expansion
 
 **Route Addition (Same Station):**
-- Easiest expansion
-- Add 5-20 routes
+- Simplest expansion
+- Check the added contribution per route against new vans, insurance, and dispatch ([Chapter 2 model](./02-financing.md#break-even-analysis))
 - Prove you can handle more
 - Foundation for larger growth
 
 **Second Station (Same Market):**
+- Ask whether your program terms allow it; limits on running multiple DSPs or sites are not public
 - Two stations, one market
 - More complexity
 - Tests multi-site capability
@@ -483,18 +496,17 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 - Highest complexity
 - Requires proven excellence
 
-**Acquisition:**
-- Buy another DSP's contract
-- Amazon must approve
-- Integration challenges
-- Fast growth option
+**Acquisition or Sale:**
+- Transfer rights are limited. Do not assume you can buy or sell a DSP contract; check the assignment clause and get Amazon's written consent first ([DEFT, a DSP owners' group](https://deft-us.com/built-to-last-built-to-sell-the-case-for-a-fairer-dsp-exit/))
+- Review payroll taxes, wage claims, accidents, leases, and loss history before buying
+- A business with one customer and a contract that can end is hard to value and finance
 
 ### Expansion Process
 
 **1. Express Interest**
 - Talk with Station Manager
 - Explain readiness
-- Show financials
+- Share financials only as your agreement requires or after advice
 - Timeline discussion
 
 **2. Amazon Evaluation**
@@ -512,7 +524,7 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 
 **4. Approval & Contracting**
 - Amazon decision
-- New contract or amendment
+- New contract or amendment (have counsel read it before signing)
 - Terms and conditions
 - Vehicle commitments
 
@@ -546,7 +558,7 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 
 ## Key Takeaways
 
-✅ **Performance First:** Nothing matters more than scorecard results
+✅ **Performance First:** Strong scorecard results support everything else, but never at the cost of safety or wage law
 
 ✅ **Communicate Proactively:** Keep Amazon informed, especially on issues
 
@@ -560,7 +572,7 @@ Your relationship with Amazon determines route allocation, expansion opportuniti
 
 ✅ **Earn Trust:** Consistency, transparency, and integrity
 
-✅ **Think Partnership:** Win-win mindset creates opportunities
+✅ **Think Partnership, Read the Contract:** Cooperate day to day and rely on written terms
 
 ## Next Steps
 

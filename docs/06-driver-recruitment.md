@@ -2,7 +2,7 @@
 
 ## Overview
 
-Your drivers are your business. They directly control your scorecard, customer satisfaction, and profitability. This chapter covers strategies to attract, hire, and retain exceptional delivery associates.
+Your drivers are your business. They directly affect your scorecard, customer satisfaction, and profitability. This chapter covers strategies to attract, hire, and retain good delivery associates. Pay ranges, costs, and percentages without a source link are the author's estimates. Hiring rules vary by state; have employment counsel review your process.
 
 ## Table of Contents
 
@@ -18,10 +18,10 @@ Your drivers are your business. They directly control your scorecard, customer s
 ### Understanding the Labor Market
 
 **Delivery Associate Profile:**
-- Age: Typically 21-40
+- Age: do not target or screen by age beyond a lawful minimum (workers 40+ are protected by federal law)
 - Background: Retail, food service, warehouse, drivers
 - Motivation: Pay, benefits, schedule, independence
-- Requirements: Clean driving record, physical capability
+- Requirements: Valid license, acceptable driving record, able to perform the essential functions with or without accommodation
 
 **Market Challenges:**
 - High competition (Amazon Flex, gig economy, other DSPs)
@@ -36,35 +36,37 @@ Your drivers are your business. They directly control your scorecard, customer s
 - Consistent schedule
 - Team environment
 - Growth opportunities
-- Better pay than retail
+- Pay that can beat local retail (check your market)
 
 ### Compensation Strategy
 
-**Base Pay Recommendations:**
+**National reference point:** Amazon says its 2027 funding for DSPs supports national average driver pay of nearly $24/hour, up from nearly $23 a year earlier ([September 2026](https://www.aboutamazon.com/news/transportation/amazon-dsp-program-investment-2026)). That is an average, not a required wage. Check your agreement and your local market.
+
+**Illustrative Structure (adjust to your market):**
 
 **Entry Level:**
-- $17-$21/hour (market dependent)
-- Benchmark: 15-20% above local minimum wage
-- Must compete with Amazon warehouses, retail, fast food
+- $20-$23/hour
+- Never below the state or local minimum wage (some cities and states are close to or above $17)
+- Must compete with Amazon warehouses, other DSPs, retail, fast food
 
 **Experienced:**
-- $19-$24/hour
+- $22-$25/hour
 - Reward tenure and performance
 - Retain top performers
 
 **Lead Drivers/Mentors:**
-- $21-$26/hour
+- $24-$28/hour
 - Leadership responsibilities
 - Training new drivers
 
 **Market Analysis:**
 - Research local wages: Indeed, Glassdoor, ZipRecruiter
-- Call competing DSPs (discreetly)
+- Use public postings and published surveys. Do **not** call competing DSPs to compare or agree on pay, and do not agree not to hire each other's drivers. Wage-fixing and no-poach agreements can be antitrust crimes
 - Check Amazon Flex rates
 - Survey local warehouse/retail pay
 - Adjust quarterly
 
-**Additional Comp:**
+**Additional Comp (most of these must be included in the overtime rate; see [Chapter 8](./08-payroll-benefits.md)):**
 - Performance bonuses ($25-$200/week)
 - Perfect attendance bonuses ($50-$100/month)
 - Safety bonuses (quarterly)
@@ -75,14 +77,14 @@ Your drivers are your business. They directly control your scorecard, customer s
 
 **Online Job Boards (Primary):**
 
-**Indeed (Best ROI):**
+**Indeed:**
 - Sponsored posts: $5-$15/day
 - Resume database access
 - Applicant tracking
-- Most job seekers use it
+- Widely used by hourly job seekers
 
 **Strategy:**
-- Sponsored listing always
+- Test sponsored listings against free ones
 - Compelling job description
 - Quick response to applications
 - A/B test descriptions
@@ -91,16 +93,16 @@ Your drivers are your business. They directly control your scorecard, customer s
 - Posts to multiple boards
 - Good reach
 - Applicant matching
-- $299-$499/month
+- Check current pricing
 
 **Craigslist:**
 - Local reach
-- Low cost ($25-$75/post)
+- Low cost per post
 - Some quality issues
 - Good for volume
 
 **Facebook/Instagram Ads:**
-- Targeted demographics
+- Do not target or exclude by age, sex, race, or other protected traits (use the platform's employment-ad category)
 - Local geographic targeting
 - Visual appeal
 - $300-$1,000/month budget
@@ -112,10 +114,10 @@ Your drivers are your business. They directly control your scorecard, customer s
 
 **Other Channels:**
 
-**Employee Referrals (Best Quality):**
+**Employee Referrals (Often Strong Quality):**
 - $500-$1,000 bonus per hire (after 90 days)
 - Current employees know job requirements
-- Cultural fit more likely
+- Pair with open advertising so referrals do not narrow your applicant pool
 - Pre-screened candidates
 
 **Walk-Ins/Drop-Ins:**
@@ -146,7 +148,7 @@ Your drivers are your business. They directly control your scorecard, customer s
 
 **Compelling Job Title:**
 ❌ "Delivery Driver"
-✅ "Delivery Driver - $20/hr + Benefits - Weekly Pay"
+✅ "Delivery Driver - $23/hr + Benefits - Weekly Pay"
 
 **Strong Opening:**
 - Lead with pay and benefits
@@ -154,14 +156,14 @@ Your drivers are your business. They directly control your scorecard, customer s
 - Be clear about role
 - Professional but friendly tone
 
-**Example:**
+**Example (advertise only what you actually offer; several states require a pay range in the posting):**
 ```
-Earn $20-22/hour + Full Benefits as a Delivery Driver!
+Earn $22-24/hour + Benefits as a Delivery Driver!
 
 Are you looking for a stable, W-2 job with great pay, benefits, and a team environment? Join our growing delivery team!
 
 What We Offer:
-✅ $20-22/hour starting pay
+✅ $22-24/hour starting pay
 ✅ Health, dental, and vision insurance
 ✅ Paid time off and holidays
 ✅ Weekly paychecks
@@ -178,11 +180,11 @@ What You'll Do:
 • Work independently with team support
 
 Requirements:
-• 21+ years old
-• Valid driver's license (clean record)
-• Pass background check and drug screen
-• Lift 50 lbs repeatedly
-• Smartphone capable
+• Meet the program's minimum age (confirm with Amazon and your insurer)
+• Valid driver's license and acceptable driving record
+• Background check, and drug screen where required, after a conditional offer
+• Able to lift up to 50 lbs repeatedly, with or without reasonable accommodation
+• Comfortable using a smartphone app
 
 Schedule:
 • Full-time, 4-5 days/week
@@ -203,19 +205,17 @@ Apply today and start your new career!
 ### Application Screening
 
 **Initial Review (5 minutes):**
-- [ ] Age 21+ (insurance requirement)
-- [ ] Has driver's license
-- [ ] Can pass background check
-- [ ] Physically capable
-- [ ] Reliable transportation (to/from work)
+- [ ] Meets the minimum age (21 is commonly cited as a program or insurer rule, not a federal law for these vans; confirm)
+- [ ] Has a valid driver's license
+- [ ] Understands a background check follows a conditional offer
+- [ ] Can perform the essential functions, with or without accommodation (do not ask about medical conditions or disabilities)
+- [ ] Can reliably get to work (do not require car ownership)
 - [ ] Can work required schedule
 
-**Red Flags:**
+**Ask About (not automatic rejections):**
 - Multiple jobs in short period
-- Gaps in employment (needs explanation)
+- Gaps in employment (often caregiving, illness, or military service; do not press for medical details)
 - Multiple accidents/violations
-- Spelling/grammar issues (attention to detail)
-- Unprofessional email address
 
 **Green Flags:**
 - Stable employment history
@@ -239,16 +239,16 @@ Apply today and start your new career!
 3. "What's your experience with physical work?"
 4. "Describe your customer service philosophy."
 5. "What's your availability?"
-6. "Do you have a clean driving record?"
-7. "Can you pass a background check and drug screen?"
-8. "What are your salary expectations?"
+6. "Is your license currently valid? Any violations or accidents in the last three years?"
+7. "This job requires a background check and may require a drug screen after an offer. Any questions about that?"
+8. "The pay range for this role is $X-$Y. Does that work for you?" (many states ban asking about pay history)
 
 **Listen For:**
 - Communication clarity
 - Professionalism
 - Genuine interest
 - Realistic expectations
-- Red flags (too many questions about breaks, time off, etc.)
+- Fit with the schedule and duties. Questions about breaks, pay, or time off are normal and must not count against a candidate
 
 ### In-Person Interview (30-45 minutes)
 
@@ -297,9 +297,10 @@ Apply today and start your new career!
 - Negative about previous employers
 - Can't provide specific examples
 - Late to interview
-- Unprofessional appearance
 - Phone use during interview
-- Poor eye contact/communication
+- Cannot describe how they would handle basic job situations
+
+Score answers against the same written questions for everyone. Eye contact, accent, dress, and "culture fit" are poor predictors, and they can hide disability, religious, or national-origin bias.
 
 **Green Flags:**
 - Specific, detailed examples
@@ -312,7 +313,7 @@ Apply today and start your new career!
 
 ### Road Test (45-60 minutes)
 
-**Critical Step - Never Skip**
+**Critical Step - Never Skip** (check insurance coverage for applicants driving your van, and whether your state treats the test as paid time)
 
 **Components:**
 
@@ -359,35 +360,38 @@ Apply today and start your new career!
 - No improvement with coaching
 
 ### Background & Screening
+Before ordering any report from a screening company, federal law (FCRA) requires a stand-alone written disclosure and the applicant's written authorization. Before rejecting someone because of a report, give them a copy, a summary of rights, and time to respond; then send a final adverse action notice ([FTC guidance](https://www.ftc.gov/business-guidance/resources/using-consumer-reports-what-employers-need-know)). State and local "fair chance" laws may delay the check until after an offer and require an individual assessment.
 
 **Motor Vehicle Record (MVR):**
 - Check with DMV or third-party service
 - Review last 3-5 years
 - Look for: Accidents, violations, suspensions
 
-**Acceptable:**
+**Example Standards (your insurer and Amazon may set stricter ones; put yours in writing):**
 - Minor violations (1-2 over 3 years)
 - Old incidents (5+ years)
 - Defensive driving completion
 
-**Disqualifiers:**
-- DUI/DWI (past 7 years minimum)
+**Commonly Disqualifying:**
+- Recent DUI/DWI (the lookback period depends on your insurer and program)
 - Multiple at-fault accidents
 - Reckless driving
-- License suspensions
+- Current license suspension
 - Too many points
 
 **Criminal Background:**
 - Required by Amazon
 - Check county, state, federal
-- 7-10 year lookback typical
+- Lookback limits vary by state
 
-**Disqualifiers:**
+**Consider the Nature, Age, and Job Relevance of Each Conviction:**
 - Violent crimes
 - Theft/property crimes
 - Fraud
 - Sex offenses
 - Drug trafficking
+
+An arrest is not proof of conduct. Blanket bans create discrimination risk. The EEOC withdrew its 2012 guidance on criminal records in 2026, but Title VII, the FCRA, and state fair-chance laws still apply ([Jackson Lewis](https://www.jacksonlewis.com/node/33285)). Follow Amazon's program criteria and document the reason for each decision.
 
 **May Be Okay (case by case):**
 - Old misdemeanors
@@ -396,10 +400,10 @@ Apply today and start your new career!
 - Be consistent in standards
 
 **Drug Screening:**
-- DOT 5-panel or 10-panel
-- Pre-employment required
-- Random testing program
-- Post-accident testing
+- This is an **employer or program policy**, not federal DOT testing. DOT drug and alcohol rules cover drivers of vehicles that require a CDL ([49 CFR 382.103](https://www.fmcsa.dot.gov/regulations/drug-alcohol-testing/section-ss-382103-applicability)), which typical DSP vans do not. Do not tell applicants or use forms saying it is a "DOT test"
+- Follow Amazon's current requirement and your state's law. Several states limit cannabis testing or random testing
+- Test after a conditional offer, with written consent, on the same terms for everyone
+- Post-accident testing needs a reasonable basis (see [Chapter 14](./14-safety-compliance.md))
 
 **Employment Verification:**
 - Last 2-3 employers
@@ -430,7 +434,7 @@ Apply today and start your new career!
 - Meet the team
 
 **9:00-10:00 AM: Paperwork**
-- I-9 and employment verification
+- I-9: employee completes Section 1 by the first day of work; you examine documents within 3 business days
 - W-4 tax withholding
 - Direct deposit setup
 - Benefits enrollment
@@ -450,7 +454,7 @@ Apply today and start your new career!
 - Informal Q&A
 - Build relationships
 
-**1:00-5:00 PM: Ride-Along**
+**1:00-5:00 PM: Ride-Along (paid, seated in a proper seat with a seatbelt)**
 - Shadow experienced driver
 - Observe full route
 - Ask questions
@@ -516,12 +520,12 @@ Apply today and start your new career!
 
 ### Why Drivers Leave
 
-**Top Reasons:**
-1. Better pay elsewhere (40%)
-2. Better schedule/work-life balance (25%)
-3. Physical demands too high (15%)
-4. Poor management/culture (10%)
-5. Better benefits elsewhere (10%)
+**Common Reasons (no reliable DSP-wide percentages found; track your own from exit interviews):**
+1. Better pay elsewhere
+2. Better schedule/work-life balance
+3. Physical demands too high
+4. Poor management/culture
+5. Better benefits elsewhere
 
 **Your Control:**
 - Pay competitively (regular market checks)
@@ -533,7 +537,7 @@ Apply today and start your new career!
 ### Compensation & Benefits
 
 **Regular Pay Reviews:**
-- Annual raises (3-7% for performers)
+- Annual raises for performers, budgeted against your rate card
 - Market adjustments (quarterly review)
 - Performance bonuses
 - Tenure rewards
@@ -548,7 +552,7 @@ Apply today and start your new career!
 
 **Non-Financial Perks:**
 - Flexible scheduling
-- Preferred route assignments
+- Preferred route assignments (use consistent criteria)
 - Growth opportunities
 - Equipment quality
 - Nice break rooms
@@ -561,7 +565,7 @@ Apply today and start your new career!
 **Recognition:**
 - Employee of the month
 - Safety leader awards
-- Perfect attendance recognition
+- Attendance recognition that does not penalize protected leave
 - Top performer bonuses
 - Public praise (team meetings)
 
@@ -707,14 +711,14 @@ Apply today and start your new career!
 - Document thoroughly
 - Conduct properly
 
-**Immediate Termination Offenses:**
+**Offenses That May Justify Immediate Termination (investigate and document first):**
 - Theft
 - Violence or threats
 - Fraud (package delivery)
-- DUI/serious traffic violation
-- Positive drug test
-- Gross insubordination
-- Safety violations (repeated)
+- DUI or another serious traffic violation
+- Drug policy violation, handled as your written policy and state law require
+- Gross insubordination (complaints about pay, safety, or working conditions are legally protected and are not insubordination)
+- Repeated or serious safety violations
 
 ## Driver Engagement
 
@@ -755,14 +759,14 @@ Apply today and start your new career!
 
 **Tools for Engagement:**
 - Group chat (Slack, WhatsApp)
-- Team app (Crew, Deputy)
+- Team or scheduling app (for example Deputy)
 - Recognition platform
 - Scheduling software
 - Feedback systems
 
 ## Key Takeaways
 
-✅ **Pay Competitively:** Top 25% of market ensures quality hiring and retention
+✅ **Pay Competitively:** Know your market, then check that your rate card can carry the wage
 
 ✅ **Never Skip Road Test:** Driving ability is non-negotiable
 

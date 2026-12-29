@@ -2,7 +2,9 @@
 
 ## Overview
 
-Insurance is your safety net and second-largest expense. Inadequate coverage can bankrupt your business. This chapter covers required insurance, optional coverage, risk mitigation, and claims management.
+Insurance is your safety net and one of your largest expenses. Inadequate coverage can bankrupt your business. This chapter covers required insurance, optional coverage, risk mitigation, and claims management.
+
+> **About the numbers.** Premiums depend on your state, drivers, vans, and claims. Figures below come from insurance brokers' published ranges where linked and are otherwise estimates. **Your DSP agreement states the coverages and limits you must carry.** Buy to that document, not to this chapter.
 
 ## Table of Contents
 
@@ -24,13 +26,12 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Required by law and Amazon
 
 **Coverage Limits:**
-- Minimum: $1 million per occurrence
-- Amazon requirement: $1 million typically
-- Recommended: $2 million per occurrence
-- Umbrella policy: Add $5-$10 million
+- Commonly reported Amazon requirement: $1 million combined single limit, with Amazon named as additional insured
+- State minimums are far lower and not enough
+- Umbrella or excess policy above that (see below)
 
 **Cost:**
-- $15,000-$40,000 per vehicle annually
+- Brokers put **all coverages together** at about $120,000-$200,000 a year for 20 vans and 40 drivers, or roughly $5,000-$10,000 per van ([SafeBridge](https://safebridgeinsurance.com/en/blog/amazon-dsp-insurance-complete-guide), a broker). Auto liability is a large part of that
 - Varies dramatically by:
   - Market/location
   - Driver records
@@ -39,7 +40,7 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
   - Deductibles
 
 **Key Factors Affecting Cost:**
-- Driver age and experience
+- Driver experience
 - MVR (Motor Vehicle Records)
 - Geographic territory
 - Miles driven annually
@@ -60,23 +61,22 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Slip and fall accidents
 - Property damage (while not driving)
 - Personal injury claims
-- Product liability
+- Products and completed operations
 - Advertising injury
 
 **Coverage Limits:**
-- $1-$2 million per occurrence
-- $2-$4 million aggregate
-- Amazon may require specific limits
+- $1 million per occurrence
+- $2 million aggregate
+- Confirm the limits in your agreement
 
 **Cost:**
-- $2,000-$5,000 annually
-- Relatively affordable
-- Often bundled with auto
+- Usually a small part of the total; get a quote
+- Often packaged with property coverage rather than auto
 
 **Common Claims:**
 - Customer slip on icy walkway
 - Damage to customer property
-- Injury while making delivery
+- Injury to someone else while making a delivery (your own drivers' injuries belong to workers' comp)
 - Package falls and injures someone
 
 ### Workers' Compensation Insurance
@@ -90,20 +90,19 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Legal defense
 
 **Requirements:**
-- Required in all states
+- Required in nearly every state. Texas lets private employers opt out, but they must notify the state and employees and lose key legal defenses ([TDI](https://www.tdi.texas.gov/wc/nonsubscriber.html)). Your DSP agreement may require it anyway
 - Must cover all employees
-- Fines for non-compliance severe
+- Severe penalties for going without where it is required
+- Four states (Ohio, North Dakota, Washington, Wyoming) sell coverage only through a state fund
 
 **Coverage Limits:**
 - Statutory (set by state)
-- No need to choose limits
-- Covers all necessary medical care
+- Medical and wage benefits are set by law; employers' liability has its own limit (commonly $1 million)
 
 **Cost:**
-- $5,000-$15,000 per driver annually
-- Calculated as % of payroll
-- Class code: 7219 or 7380 typically
-- Rate: $5-$15 per $100 of payroll
+- Rate per $100 of payroll × payroll × experience modifier
+- Class codes vary by state. Sources cite NCCI 7230 or 7231 and California 7198 for parcel delivery ([Kinetic](https://kineticcomp.com/appetite-parcel), [Audit1](https://audit1.com/class-codes/state/california.html)). The carrier or rating bureau assigns the code; a wrong one can mean a large bill at audit
+- Get the rate in writing and multiply it by your own payroll budget
 
 **Cost Factors:**
 - Claims history (experience modifier)
@@ -116,7 +115,7 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - 1.0 = Average
 - <1.0 = Better than average (discount)
 - >1.0 = Worse than average (surcharge)
-- Based on 3-year claims history
+- Based on about 3 years of claims, usually leaving out the most recent year; new businesses start without one
 - Can dramatically affect cost
 
 **Controlling Costs:**
@@ -133,17 +132,14 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Damage to packages in your care
 - Theft of packages
 - Loss of packages
-- Required by Amazon
+- Check whether your agreement requires it
 
 **Coverage Limits:**
-- $100,000 typical minimum
-- $250,000-$500,000 recommended
+- Brokers cite $25,000-$100,000
 - Amazon may specify requirements
 
 **Cost:**
-- $500-$2,000 annually
-- Relatively inexpensive
-- Often bundled with auto
+- Get a quote; usually small next to auto and workers' comp
 
 **Deductible:**
 - $1,000-$5,000 per occurrence
@@ -161,19 +157,16 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Very important protection
 
 **Coverage Limits:**
-- $5-$10 million typical
-- Relatively cheap for coverage amount
+- $5 million is the figure brokers commonly cite for DSPs
 
 **Cost:**
-- $1,000-$3,000 annually for $5M
-- $2,000-$5,000 for $10M
-- Excellent value
+- Get a quote. Prices for umbrella cover over delivery fleets are much higher than for an office business
 
 **Recommendation:**
 - **Highly recommended**
 - One serious accident can exceed primary limits
-- Protects personal assets
-- Required by some Amazon contracts
+- Adds a layer between a large claim and the business
+- May be required by your agreement
 
 ### Physical Damage (Comprehensive & Collision)
 
@@ -187,9 +180,7 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Subject to deductible
 
 **Cost:**
-- $1,000-$3,000 per vehicle annually
-- Depends on vehicle value
-- Deductible: $1,000-$5,000
+- Depends on vehicle value and deductible; get a quote
 
 **Considerations:**
 - **If Leasing:** Usually required by lessor
@@ -197,10 +188,9 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - **Older Vehicles:** May not be worth it (value vs. premium)
 
 **Recommendation:**
-- Required if leasing
-- Get for vehicles worth >$10,000
-- Skip for older, low-value vehicles
-- Use higher deductible to reduce premium
+- Usually required if leasing
+- Otherwise compare the premium with the value you could afford to lose
+- Use a higher deductible only if you hold the cash to pay it
 
 ### Business Owner's Policy (BOP)
 
@@ -216,7 +206,7 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Property at replacement value
 
 **Cost:**
-- $1,000-$3,000 annually
+- Get a quote
 - Often cheaper than separate policies
 
 **Recommendation:**
@@ -236,10 +226,10 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - $50,000-$250,000 typical
 
 **Cost:**
-- $500-$2,000 annually
+- Get a quote
 
 **Recommendation:**
-- Consider if handling significant cash
+- Consider if employees can move money, issue checks, or approve payroll
 - Optional for most DSPs
 - Good internal controls more important
 
@@ -255,11 +245,11 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - $1-$5 million typical
 
 **Cost:**
-- $1,000-$5,000 annually
+- Get a quote
 
 **Recommendation:**
 - Growing importance
-- Consider if storing customer data
+- Consider if you store employee Social Security numbers, bank details, or customer data (every employer with payroll does)
 - May become more important as cyber threats grow
 - Good data security practices critical
 
@@ -277,48 +267,44 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - $1-$2 million aggregate
 
 **Cost:**
-- $1,500-$5,000 annually
-- Depends on number of employees
+- Get a quote
+- Depends on number of employees and state
 
 **Recommendation:**
-- **Highly recommended** once you have 5+ employees
+- **Highly recommended** once you have employees
 - Employment lawsuits are common and expensive
-- Covers legal defense even if you win
+- Covers defense costs up to the policy terms, but most policies exclude or tightly cap **wage-and-hour claims**, the most common kind for delivery companies. Ask about that exclusion
 - Complements strong HR practices
 
 ## Insurance Costs
 
 ### Total Insurance Budget
 
-**Annual Insurance Costs (10-vehicle DSP):**
+**Broker-Published Ranges, All Coverages Combined** ([SafeBridge](https://safebridgeinsurance.com/en/blog/amazon-dsp-insurance-complete-guide)):
 
-| Coverage Type | Annual Cost | Notes |
+| Fleet | Annual cost | Per van |
 |--------------|-------------|-------|
-| **Commercial Auto Liability** | $150,000-$400,000 | Largest expense |
-| **General Liability** | $2,000-$5,000 | Bundled often |
-| **Workers' Compensation** | $50,000-$150,000 | Per payroll |
-| **Cargo Insurance** | $500-$2,000 | Amazon required |
-| **Commercial Umbrella** | $1,000-$3,000 | Highly recommended |
-| **Physical Damage** | $10,000-$30,000 | If comprehensive/collision |
-| **EPLI** | $1,500-$5,000 | Recommended |
-| **Total** | **$215,000-$595,000** | $21K-$60K per vehicle |
+| **10 vans** (scaled by this playbook at $5,000-$10,000 per van) | $50,000-$100,000 | $5,000-$10,000 |
+| **20 vans, 40 drivers** | $120,000-$200,000 | $6,000-$10,000 |
+| **30 vans** | $140,000-$250,000 | $4,667-$8,333 |
+
+One broker's range is a starting point, not a quote. High-cost states and poor loss history can go well above it.
 
 **As Percentage of Revenue:**
-- 10-15% of revenue typically
-- Can be higher with poor claims history
-- Can be lower with excellent safety record
+- In the [Chapter 2 model](./02-financing.md#break-even-analysis), $7,500 per van is about 4.6% of revenue ($162,000 per van per year). The full $5,000-$10,000 range is about 3-6%
 
 **Monthly Budget:**
-- $18,000-$50,000/month
-- Often paid annually or semi-annually
-- Plan cash flow accordingly
+- 10 vans: about $4,200-$8,300/month on average (annual cost ÷ 12)
+- 20 vans: about $10,000-$16,700/month on average
+- Cash timing differs: often a 20-25% down payment, then installments on the rest (assumption; ask your broker)
+- Workers' comp is audited against actual payroll after the year ends, so set money aside if payroll grew
 
 ### Cost Reduction Strategies
 
 **1. Safety Programs**
 - Driver training (Smith System, defensive driving)
 - Regular safety meetings
-- Incentive programs
+- Incentive programs that reward safe behavior, not unreported injuries
 - Reduces claims = lower premiums
 
 **2. Driver Screening**
@@ -341,7 +327,7 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 
 **5. Bundle Policies**
 - Same insurer for multiple coverages
-- Multi-policy discounts (5-15%)
+- Ask about multi-policy discounts
 - Easier claims management
 
 **6. Annual Shopping**
@@ -349,12 +335,12 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Rates vary significantly
 - Leverage quotes for negotiation
 - Don't sacrifice coverage for price
+- Too many brokers approaching the same carriers can block quotes; assign markets to each broker
 
 **7. Safety Technology**
-- Telematics/Netradyne data sharing
-- Some insurers offer discounts
-- Proves safety culture
-- May reduce rates 5-15%
+- Share telematics or camera data if your program and state law allow
+- Some insurers offer discounts; ask for the amount in writing
+- Footage can help defend a claim, and can also be used against you
 
 **8. Loss Control Consulting**
 - Some insurers provide free consulting
@@ -367,7 +353,7 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 ### Accident Prevention
 
 **Driver Selection:**
-- Comprehensive background checks
+- Background checks that follow the FCRA and state law
 - MVR review (3-5 years)
 - Road test mandatory
 - Reference checks
@@ -394,7 +380,7 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Modern, well-maintained fleet
 
 **Technology:**
-- Netradyne/Mentor cameras
+- In-van cameras and driving apps required by your program
 - Real-time coaching
 - Event review and coaching
 - GPS tracking
@@ -405,7 +391,7 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Accident reporting procedures clear
 - 24/7 contact for emergencies
 - Document everything
-- Preserve evidence
+- Preserve evidence (save video right away; it may be overwritten)
 - Contact insurer immediately
 
 **Investigation:**
@@ -448,7 +434,8 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Maintain corporate veil
 - Separate business and personal finances
 - Follow corporate formalities
-- Don't personally guarantee if avoidable
+- Avoid personal guarantees where you can
+- An LLC does not protect you from your own negligence or from unpaid payroll taxes
 
 **Adequate Insurance:**
 - Don't underinsure
@@ -458,7 +445,7 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 **Personal Umbrella:**
 - Additional personal liability coverage
 - $1-$5 million
-- Cost: $200-$500 annually
+- Usually excludes business activities, so it does not replace a business umbrella
 - Protects home, savings, etc.
 
 ## Claims Management
@@ -495,16 +482,17 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 6. **Do NOT:**
    - Admit fault
    - Argue with other party
-   - Leave scene (unless directed by police)
+   - Leave the scene until police or the law allows it
    - Discuss details on social media
    - Sign anything except police reports
 
-**Within 24 Hours:**
+**Within 24 Hours (or sooner if your policy or agreement says so):**
 - Report to insurance company
+- Notify Amazon as your agreement requires
+- If an employee was killed, call OSHA within 8 hours. For an employee's in-patient hospitalization, amputation, or eye loss, report within 24 hours ([29 CFR 1904.39](https://www.osha.gov/laws-regs/regulations/standardnumber/1904/1904.39)). Some crashes on public roads are exempt from the federal report; check the rule and your state plan
 - Complete incident report
-- Provide all documentation
 - Driver statement
-- Begin investigation
+- Begin investigation, with counsel if injuries are serious
 
 **Follow-Up:**
 - Cooperate with insurer
@@ -519,11 +507,12 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Report all injuries immediately (same day)
 - Even minor injuries
 - Document in writing
+- Never discourage, delay, or punish a report. Retaliation is illegal
 - Witness statements if applicable
 
 **Claims Process:**
-1. **First Report of Injury** (within 24 hours to insurer)
-2. **Medical Treatment** (authorized provider preferred)
+1. **First Report of Injury** (follow your state's deadline; same day is best)
+2. **Medical Treatment** (state law decides who chooses the doctor)
 3. **Wage Replacement** (if can't work)
 4. **Case Management** (insurer manages)
 5. **Return to Work** (as soon as medically cleared)
@@ -534,14 +523,12 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Gradual return
 - Keeps employee engaged
 - Reduces claim costs
-- Required in many states
+- Rules differ by state; coordinate with ADA and FMLA duties
 
-**Fraud Prevention:**
-- Investigate all claims
-- Surveillance if warranted
-- Document inconsistencies
-- Work with insurer
-- Report suspected fraud
+**Questionable Claims:**
+- Investigate the accident, not the employee's character
+- Give facts and inconsistencies to the insurer and let its investigators handle surveillance
+- Do not accuse or discipline someone for filing a claim
 
 **Cost Control:**
 - Prompt reporting
@@ -561,7 +548,7 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 1. Customer reports to Amazon
 2. Amazon investigates
 3. Amazon may charge DSP
-4. DSP submits to cargo insurance if over deductible
+4. DSP submits to cargo insurance if over deductible and covered (check the exclusion for unexplained losses)
 
 **Prevention:**
 - Careful package handling
@@ -586,25 +573,22 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 - Online search for commercial brokers
 - Interview 2-3 brokers
 
-**Amazon Insurance Programs:**
-- Group purchasing power
-- Negotiated rates
-- Pre-qualified carriers
-- May be best option
-- Ask station manager
+**Amazon-Arranged Insurance:**
+- Amazon's brochure describes negotiated deals for DSPs
+- Ask which carriers or brokers participate now and whether use is optional
+- Compare with independent quotes at the same limits
+- Ask how premiums are collected
 
 **Direct Insurers:**
-- Progressive Commercial
-- State Farm Business
-- Nationwide Business
-- May not offer best rates for DSPs
+- Some large carriers write commercial auto directly
+- Many will not take last-mile delivery fleets, so ask first
 
 ### Quote Process
 
 **Information Needed:**
 - Business details (entity type, years in business)
 - Owner information (age, experience)
-- Driver information (ages, MVRs, experience)
+- Driver information (license, MVRs, experience)
 - Vehicle information (year, make, model, value, usage)
 - Payroll details (for workers' comp)
 - Claims history (5 years)
@@ -643,13 +627,13 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 
 ## Key Takeaways
 
-✅ **Budget Appropriately:** 10-15% of revenue for insurance
+✅ **Budget Appropriately:** Start from about $5,000-$10,000 per van for all coverages, then replace it with real quotes
 
-✅ **Required Coverage:** Auto liability, general liability, workers' comp, cargo
+✅ **Core Coverage:** Auto liability, general liability, workers' comp, and whatever else your agreement lists
 
-✅ **Umbrella Policy:** Absolutely get this - best value for protection
+✅ **Umbrella Policy:** Strongly consider it, even if your agreement does not require it
 
-✅ **Safety = Savings:** Strong safety programs reduce insurance costs dramatically
+✅ **Safety = Savings:** Fewer claims lower your costs over several years
 
 ✅ **Shop Annually:** Rates vary widely, get competitive quotes
 
@@ -661,7 +645,7 @@ Insurance is your safety net and second-largest expense. Inadequate coverage can
 
 ## Next Steps
 
-Protect your business, then understand retirement obligations:
+Protect your business, then plan retirement benefits:
 
 1. Move to [Chapter 10: 401k & Retirement Obligations](./10-401k-retirement.md)
 2. Get insurance quotes from 3-5 brokers

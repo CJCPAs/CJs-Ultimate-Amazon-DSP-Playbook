@@ -12,6 +12,8 @@
 
 ---
 
+> **Before you use this form:** Ask every candidate the same job-related questions. Do not ask about health, disability, age, religion, family plans, citizenship or past workers' comp claims. State and local laws may also limit questions about pay history, criminal history and cannabis use, and when you may ask them. Have an employment attorney review it for your state.
+
 ## Pre-Interview Screening (Complete Before Interview)
 
 ### Resume/Application Review
@@ -19,10 +21,10 @@
 | Criteria | Yes | No | Notes |
 |----------|-----|-----|-------|
 | Valid driver's license | | | State: ____ Class: ____ |
-| Clean driving record (per MVR) | | | Points: ____ |
-| No DUI/DWI in past 7 years | | | |
+| Driving record meets our written standard (MVR obtained with written consent) | | | Points: ____ |
+| Meets insurer's and Amazon's DUI/DWI look-back rule | | | |
 | Prior delivery experience | | | Years: ____ |
-| Stable work history (no job hopping) | | | |
+| Work history reviewed (ask about gaps; do not assume) | | | |
 | Can work required schedule | | | |
 | Authorized to work in US | | | |
 
@@ -37,9 +39,9 @@
 | Why are you interested in this delivery driver position? | | |
 | Tell me about your driving experience (personal and professional) | | |
 | Are you comfortable driving a large cargo van? | | |
-| Can you lift packages up to 50 lbs repeatedly? | | |
+| This job requires lifting packages up to 50 lbs repeatedly. Can you do this, with or without a reasonable accommodation? | | |
 | Are you available to work 10-hour shifts including weekends? | | |
-| What is your expected hourly rate? | $ /hr | |
+| Our pay range is $___ to $___. Does that work for you? (Do not ask about past pay where state law bars it) | | |
 | When can you start? | | |
 
 **Phone Screen Score:** ___/35
@@ -57,7 +59,7 @@
 | **1. Tell me about a time you had to work under pressure to meet a deadline.** | | |
 | *Listen for: Specific example, how they handled stress, outcome* | | |
 | **2. Describe your attendance record at your last job.** | | |
-| *Listen for: Honesty, reliability, minimal absences* | | |
+| *Listen for: Honesty, reliability. Do not ask why someone was sick or on leave* | | |
 | **3. What would you do if you were running behind on deliveries?** | | |
 | *Listen for: Communication, problem-solving, doesn't cut corners on safety* | | |
 | **4. How do you stay motivated during repetitive tasks?** | | |
@@ -84,7 +86,7 @@
 
 **Section 2 Score:** ___/25
 
-### Section 3: Physical Capability & Technical Skills (20 points)
+### Section 3: Job Duties & Technical Skills (20 points)
 
 | Question | Response Notes | Score (1-5) |
 |----------|---------------|-------------|
@@ -93,9 +95,9 @@
 | **2. How comfortable are you using smartphone apps for navigation and delivery?** | | |
 | *Listen for: Tech savvy, adaptable, quick learner* | | |
 | **3. How do you handle working in extreme weather (heat, cold, rain)?** | | |
-| *Listen for: Prepared, experienced, doesn't complain* | | |
-| **4. Tell me about your physical fitness routine.** | | |
-| *Listen for: Active lifestyle, can handle physical demands* | | |
+| *Listen for: Prepared, knows to hydrate, rest and report symptoms* | | |
+| **4. The job involves frequent lifting, climbing in and out of a van, and walking all day. Can you perform these duties, with or without a reasonable accommodation?** | | |
+| *Listen for: Yes or no only. Do not ask about health or fitness. If an accommodation is raised, bring in HR* | | |
 
 **Section 3 Score:** ___/20
 
@@ -155,7 +157,7 @@
 |---------|------------|-------|------------|
 | Work Ethic & Reliability | 25 | | % |
 | Safety & Judgment | 25 | | % |
-| Physical & Technical | 20 | | % |
+| Job Duties & Technical | 20 | | % |
 | Cultural Fit | 20 | | % |
 | Road Test | 50 | | % |
 | **TOTAL** | **140** | | **%** |
@@ -184,13 +186,14 @@
 2.
 3.
 
-### Red Flags (Auto-Reject if Present):
+### Red Flags (Review Before Deciding):
 - [ ] Dishonest during interview
 - [ ] Poor driving skills (safety concern)
-- [ ] Negative attitude about past employers
-- [ ] Cannot meet schedule requirements
-- [ ] Failed drug screen
-- [ ] Unacceptable MVR
+- [ ] Cannot meet schedule requirements (consider religious or medical accommodation first)
+- [ ] Failed drug screen (where lawful; California and New York limit cannabis testing)
+- [ ] MVR does not meet the written standard
+
+*Before rejecting anyone because of a background or driving report, follow the federal [FCRA](https://www.ftc.gov/business-guidance/resources/background-checks-what-employers-need-know) steps: pre-adverse action notice with a copy of the report, time to respond, then a final notice. Some states and cities add steps.*
 
 ---
 
@@ -221,5 +224,5 @@
 
 ---
 
-*Template Version: 1.0*
-*Retain in personnel file if hired; retain for 1 year if not hired*
+*Template Version: 1.0 | Last Updated: December 2026*
+*Retain in personnel file if hired; retain for at least 1 year if not hired (longer in some states, such as 4 years in California)*

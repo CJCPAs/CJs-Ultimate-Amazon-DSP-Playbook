@@ -2,7 +2,7 @@
 
 ## Overview
 
-Efficient route execution is the difference between profitability and losses. This chapter covers route planning, optimization strategies, driver efficiency, rescue operations, and technology leverage to maximize stops per hour while maintaining quality.
+Efficient route execution is a large part of whether an Amazon Delivery Service Partner (DSP) makes money. This chapter covers route planning, optimization strategies, driver efficiency, rescue operations, and technology. Route sizes, pace figures, and time targets below are the author's estimates, not Amazon standards. Your station's routes will differ, and safety and legal breaks come before pace.
 
 ## Table of Contents
 
@@ -31,7 +31,7 @@ Efficient route execution is the difference between profitability and losses. Th
 - Easier neighborhoods
 - More time per stop
 - For new/training drivers
-- Lower scorecard impact
+- Check how your station scores nursery routes
 
 **Standard Routes:**
 - 140-180 stops
@@ -73,9 +73,9 @@ Efficient route execution is the difference between profitability and losses. Th
 - Critical for on-time metrics
 
 **Break Compliance:**
-- 30-minute lunch (required)
-- Two 15-minute breaks (varies by state)
-- Must be taken but not delay completion
+- Meal and rest break rules depend on state law and Amazon policy (some states require a 30-minute meal and paid rest breaks)
+- Provide every break your state requires, on time, and record it
+- Never let pace targets push drivers to skip breaks; missed breaks create premium pay and back-wage claims in some states
 
 **Return To Station (RTS) Time:**
 - Target: By 7:00-9:00 PM
@@ -88,7 +88,7 @@ Efficient route execution is the difference between profitability and losses. Th
 
 **Load-Out Efficiency (6:00-8:30 AM):**
 
-1. **Arrive Early** (15-30 minutes before shift)
+1. **Arrive Early** (15-30 minutes before departure; this is paid time once the driver starts required tasks)
    - Beat the crowd
    - First choice of carts
    - Time for vehicle inspection
@@ -161,7 +161,7 @@ Efficient route execution is the difference between profitability and losses. Th
 
 **Maximizing Stops Per Hour:**
 
-**At Each Stop (Goal: 3-4 minutes total):**
+**At Each Stop (about 2.5-4 minutes including the drive to the next stop):**
 - Park: 20-30 seconds
 - Locate package: 15-30 seconds
 - Walk to door: 30-60 seconds
@@ -170,11 +170,13 @@ Efficient route execution is the difference between profitability and losses. Th
 - Return to vehicle: 30-60 seconds
 - Mark delivered & navigate: 20-30 seconds
 
+These steps add up to roughly 2 minutes 20 seconds to 4 minutes 15 seconds. At 15-22 stops an hour you have 2.7-4 minutes per stop in total.
+
 **Efficiency Gains:**
 
 1. **Parking Strategy**
    - Park for multiple stops when possible
-   - Front-in for quick exit
+   - Park so you can pull forward to leave (avoid backing)
    - Safe but convenient
    - No driveway blocking
 
@@ -219,11 +221,10 @@ Efficient route execution is the difference between profitability and losses. Th
    - Avoid heavy meals
    - Protein over sugar
 
-4. **Break Strategy**
-   - Take required breaks
-   - Use strategically (when ahead)
+4. **Breaks**
+   - Take every required break at the time the law sets
    - Quick stretch/rest
-   - Don't skip (injury risk)
+   - Don't skip (injury and legal risk)
 
 ### Mental Efficiency
 
@@ -231,7 +232,7 @@ Efficient route execution is the difference between profitability and losses. Th
 
 1. **Minimize Distractions**
    - Phone on silent (except work)
-   - Music okay, calls not
+   - No handheld phone use while driving; keep volume low enough to hear traffic
    - Stay present
    - Focus on next stop
 
@@ -268,11 +269,12 @@ Efficient route execution is the difference between profitability and losses. Th
 - Maintains on-time delivery
 - Protects scorecard metrics
 - Reduces driver stress
-- Prevents overtime
+- Can reduce overtime
 - Demonstrates support
 
 **Costs:**
 - Dispatcher time
+- The rescuing driver's added hours and any overtime
 - Fuel expenses
 - Complexity/coordination
 - Potential errors
@@ -295,8 +297,8 @@ Efficient route execution is the difference between profitability and losses. Th
 
 **Amazon Flex:**
 - Independent contractors
-- Amazon arranges
-- DSP not charged
+- Amazon decides whether to use it
+- Ask how it affects your pay and scorecard
 - Limited control
 
 **Same-Day Courier:**
@@ -389,13 +391,15 @@ Efficient route execution is the difference between profitability and losses. Th
 - Mark exceptions accurately
 - Don't fight the app
 
-### Netradyne/Mentor Camera
+### In-Van Cameras and the Mentor App
+
+Two different tools are often mixed up. Cameras such as Netradyne Driver-i are mounted in the van. Mentor (by eDriving) is a phone app that scores driving. Check which ones your program currently requires.
 
 **Capabilities:**
 - Driver monitoring
 - Safety event detection
 - GPS tracking
-- Video recording
+- Video recording (cameras)
 - Real-time alerts
 
 **Using Effectively:**
@@ -404,6 +408,7 @@ Efficient route execution is the difference between profitability and losses. Th
 - Review footage for learning
 - Use data for coaching
 - Celebrate positive events
+- Tell drivers in writing what is recorded. Some states regulate biometric data (for example Illinois) and workplace monitoring
 
 ### Third-Party Tools
 
@@ -411,6 +416,7 @@ Efficient route execution is the difference between profitability and losses. Th
 - **Circuit** - Route planning and optimization
 - **Route4Me** - Alternative routing
 - **Straightaway** - Last-mile optimization
+- Confirm that Amazon permits third-party routing, and never export customer addresses to an unapproved tool
 
 **Benefits:**
 - May find better sequences
@@ -422,7 +428,7 @@ Efficient route execution is the difference between profitability and losses. Th
 - Amazon routing usually good
 - App requirements take precedence
 - Learning curve
-- Cost ($200-$500/month)
+- Cost (get a current quote)
 
 ### Communication Tools
 
@@ -496,15 +502,16 @@ Efficient route execution is the difference between profitability and losses. Th
 **Build Institutional Knowledge:**
 
 **Document:**
-- Difficult apartments (access codes, parking)
-- Gated communities (entry methods)
+- Difficult apartments (parking, best entrance)
+- Gated communities (entry process)
 - Business hours and locations
 - Parking challenges
 - Dog warnings
-- Customer preferences
+
+**Do not record** customers' access codes, names, or delivery preferences in your own documents. Keep them in Amazon's app. A leaked list of door codes is a security and liability problem.
 
 **Share:**
-- Central database
+- Central database with limited access
 - Regular updates
 - New driver orientation
 - Pre-route briefings
@@ -517,9 +524,9 @@ Efficient route execution is the difference between profitability and losses. Th
 
 ## Key Takeaways
 
-✅ **Preparation = Performance:** Time invested in organization saves multiples during execution
+✅ **Preparation = Performance:** Time invested in organization saves time during execution
 
-✅ **Stops Per Hour:** Target 15-22 SPH through efficiency, not speed
+✅ **Stops Per Hour:** Improve through organization, not speed; 15-22 SPH is an estimate, not a standard
 
 ✅ **Rescue Early:** Proactive rescues protect scorecard and morale
 
